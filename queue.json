@@ -1,0 +1,939 @@
+{
+  "about": "One motion clip prompt for every one of Compound's own reels, newest first. Each prompt shows one real subject, lit from one side, with no words, logos or faces. The nightly run adds a prompt for every new reel. The render repo named in content/clips/source.json makes the clips; .github/workflows/clips.yml copies finished ones into public/video.",
+  "style": "cinematic slow dolly shot, dark navy background, single hard key light from the left, deep shadows, shallow depth of field, photoreal, no text, no words, no logos",
+  "negative": "text, words, letters, numbers, captions, logo, watermark, people's faces, blurry, distorted, low quality, flicker",
+  "items": [
+    {
+      "id": "2026-12-16-niche-names-01",
+      "prompt": "rugged military power supply units and green circuit boards on a factory test bench, a technician's gloved hand sliding a unit into a rack"
+    },
+    {
+      "id": "2026-12-16-niche-names-02",
+      "prompt": "a modern university laboratory with steel fume hoods and black epoxy lab benches, glass beakers catching the light"
+    },
+    {
+      "id": "2026-12-16-niche-names-03",
+      "prompt": "aluminum aircraft fuselage panels and wing sections on assembly jigs in an aerospace factory, sparks from a drill"
+    },
+    {
+      "id": "2026-12-17-niche-names-01",
+      "prompt": "polished steel hydraulic seismic dampers lined up on a machine shop bench, a technician's gloved hand turning a large damper piston"
+    },
+    {
+      "id": "2026-12-17-unit-econ-01",
+      "prompt": "a warehouse store entrance with shoppers' carts returning, shot from low"
+    },
+    {
+      "id": "2026-12-17-tech-wire-02",
+      "prompt": "a vast new data center building under construction with cranes, work halted"
+    },
+    {
+      "id": "2026-12-17-tech-wire-01",
+      "prompt": "a broken padlock lying on a conveyor belt in a factory"
+    },
+    {
+      "id": "2026-12-17-teardown-02",
+      "prompt": "a huge warehouse ceiling with skylights over long aisles"
+    },
+    {
+      "id": "2026-12-17-teardown-01",
+      "prompt": "a long row of shopping carts outside a giant warehouse store at sunrise"
+    },
+    {
+      "id": "2026-12-17-tax-truths-03",
+      "prompt": "a child's backpack and lunch box on a kitchen chair, no faces"
+    },
+    {
+      "id": "2026-12-17-tax-truths-02",
+      "prompt": "a large shield standing in front of a pile of coins"
+    },
+    {
+      "id": "2026-12-17-tax-truths-01",
+      "prompt": "a staircase of stone steps lit by afternoon sun"
+    },
+    {
+      "id": "2026-12-17-tariffs-101-02",
+      "prompt": "a small cardboard parcel on a customs inspection table under a lamp"
+    },
+    {
+      "id": "2026-12-17-tariffs-101-01",
+      "prompt": "a pile of small parcels at a customs counter, a stamp coming down"
+    },
+    {
+      "id": "2026-12-17-supply-chain-02",
+      "prompt": "a single crate being unloaded at an empty factory loading dock that slowly fills with machines"
+    },
+    {
+      "id": "2026-12-17-supply-chain-01",
+      "prompt": "phone memory chips on a tray in a gleaming new factory"
+    },
+    {
+      "id": "2026-12-17-stats-sense-03",
+      "prompt": "two staircases, each step higher, joining into a lower landing"
+    },
+    {
+      "id": "2026-12-17-stats-sense-02",
+      "prompt": "a university hall with stone arches and tall windows at dusk"
+    },
+    {
+      "id": "2026-12-17-stats-sense-01",
+      "prompt": "two teams of chess pieces, the smaller team winning on each board"
+    },
+    {
+      "id": "2026-12-17-sql-60-02",
+      "prompt": "a key that doesn't fit, turning in a lock and stopping"
+    },
+    {
+      "id": "2026-12-17-sql-60-01",
+      "prompt": "a row of stacked coins of different heights with a level ruler resting across the top"
+    },
+    {
+      "id": "2026-12-17-sheet-logic-01",
+      "prompt": "a hand wiping a smudge off a glass panel with a cloth"
+    },
+    {
+      "id": "2026-12-17-say-it-sharp-02",
+      "prompt": "a pair of pruning shears trimming a bonsai tree"
+    },
+    {
+      "id": "2026-12-17-say-it-sharp-01",
+      "prompt": "a clear glass of water on a table with sunlight passing through"
+    },
+    {
+      "id": "2026-12-17-roth-ira-02",
+      "prompt": "a fence post with a measuring mark that stays still as clouds pass"
+    },
+    {
+      "id": "2026-12-17-roth-ira-01",
+      "prompt": "a velvet rope barrier at an entrance with a golden post"
+    },
+    {
+      "id": "2026-12-17-resume-lab-02",
+      "prompt": "a tailor's hand pinning a suit jacket on a mannequin"
+    },
+    {
+      "id": "2026-12-17-resume-lab-01",
+      "prompt": "a trophy being placed on a shelf next to a work apron"
+    },
+    {
+      "id": "2026-12-17-rent-or-own-03",
+      "prompt": "new suburban houses under construction with a for sale yard sign, no text"
+    },
+    {
+      "id": "2026-12-17-rent-or-own-02",
+      "prompt": "two house keys on a table, one older and worn, one new"
+    },
+    {
+      "id": "2026-12-17-rent-or-own-01",
+      "prompt": "a front door with a brass knocker on a suburban house"
+    },
+    {
+      "id": "2026-12-17-python-bits-02",
+      "prompt": "a stack of open books with three bookmarks sticking out"
+    },
+    {
+      "id": "2026-12-17-python-bits-01",
+      "prompt": "a hand counter clicker tallying marbles dropping into a bowl"
+    },
+    {
+      "id": "2026-12-17-prompt-lab-03",
+      "prompt": "a teacher's hand pointing at a simple chalk diagram on a blackboard, no words"
+    },
+    {
+      "id": "2026-12-17-prompt-lab-02",
+      "prompt": "a stack of papers with a question card placed on the very top"
+    },
+    {
+      "id": "2026-12-17-prompt-lab-01",
+      "prompt": "a ruler measuring a sheet of paper on a drafting table"
+    },
+    {
+      "id": "2026-12-17-pricing-room-02",
+      "prompt": "a warehouse shelf holding only a few giant bulk packs in neat rows"
+    },
+    {
+      "id": "2026-12-17-pricing-room-01",
+      "prompt": "a membership card on a velvet tray beside a heavy shopping cart wheel"
+    },
+    {
+      "id": "2026-12-17-paycheck-03",
+      "prompt": "a commuter train pulling into a station at sunrise"
+    },
+    {
+      "id": "2026-12-17-paycheck-02",
+      "prompt": "a tall glass jar being filled higher with coins than ever before"
+    },
+    {
+      "id": "2026-12-17-paycheck-01",
+      "prompt": "a first aid kit open on a bathroom counter beside a small coin jar"
+    },
+    {
+      "id": "2026-12-17-ops-floor-02",
+      "prompt": "two people's shoes waiting in line at a coffee counter"
+    },
+    {
+      "id": "2026-12-17-ops-floor-01",
+      "prompt": "a queue of shopping carts lined up at a checkout lane, slowly moving"
+    },
+    {
+      "id": "2026-12-17-negotiate-02",
+      "prompt": "a hand holding a door open halfway, a clock on the wall behind"
+    },
+    {
+      "id": "2026-12-17-negotiate-01",
+      "prompt": "two hands sliding a folded note across a polished meeting table"
+    },
+    {
+      "id": "2026-12-17-money-mind-02",
+      "prompt": "two travel suitcases at an airport gate, one left behind"
+    },
+    {
+      "id": "2026-12-17-money-mind-01",
+      "prompt": "a theater ticket stub and an umbrella on a rainy seat"
+    },
+    {
+      "id": "2026-12-17-money-history-02",
+      "prompt": "a single gold coin spinning on a polished wooden table"
+    },
+    {
+      "id": "2026-12-17-money-history-01",
+      "prompt": "a world globe slowly spinning with a gold coin resting on its stand"
+    },
+    {
+      "id": "2026-12-17-model-watch-01",
+      "prompt": "a stopwatch on a running track with a hand starting it"
+    },
+    {
+      "id": "2026-12-17-moats-01",
+      "prompt": "a merry go round spinning faster as more hands push it"
+    },
+    {
+      "id": "2026-12-17-mental-models-02",
+      "prompt": "an old typewriter typing a memo on yellowed paper, no readable words"
+    },
+    {
+      "id": "2026-12-17-mental-models-01",
+      "prompt": "a weathered airplane in a hangar with patched bullet holes in the wings"
+    },
+    {
+      "id": "2026-12-17-mcp-basics-02",
+      "prompt": "a tangle of different charger cables replaced by one neat cable"
+    },
+    {
+      "id": "2026-12-17-mcp-basics-01",
+      "prompt": "a single wall socket hub with many cables plugged in, glowing softly"
+    },
+    {
+      "id": "2026-12-17-markets-close-03",
+      "prompt": "a hot air balloon slowly rising over farmland at sunrise"
+    },
+    {
+      "id": "2026-12-17-markets-close-02",
+      "prompt": "a gas station pump nozzle resting in its holder at dusk"
+    },
+    {
+      "id": "2026-12-17-markets-close-01",
+      "prompt": "a half built wooden house frame on an empty lot under gray skies"
+    },
+    {
+      "id": "2026-12-17-macro-101-02",
+      "prompt": "a hot air balloon drifting down slightly but staying high"
+    },
+    {
+      "id": "2026-12-17-macro-101-01",
+      "prompt": "a brass pressure gauge needle climbing slowly"
+    },
+    {
+      "id": "2026-12-17-index-fund-01",
+      "prompt": "a heavy bank vault door half open with a velvet rope in front"
+    },
+    {
+      "id": "2026-12-17-how-web-works-03",
+      "prompt": "a refrigerator door opening with a hand checking a carton before using it"
+    },
+    {
+      "id": "2026-12-17-how-web-works-02",
+      "prompt": "a librarian's hand checking a book's stamp card against a shelf"
+    },
+    {
+      "id": "2026-12-17-how-web-works-01",
+      "prompt": "a stack of fresh newspapers on a doorstep with a dated ribbon"
+    },
+    {
+      "id": "2026-12-17-how-it-began-02",
+      "prompt": "dried fish hanging on wooden racks at a seaside market"
+    },
+    {
+      "id": "2026-12-17-how-it-began-01",
+      "prompt": "a paper mill with huge rolls of paper and a river flowing by"
+    },
+    {
+      "id": "2026-12-17-habit-lab-02",
+      "prompt": "a running shoe placed by the front door at dawn"
+    },
+    {
+      "id": "2026-12-17-habit-lab-01",
+      "prompt": "a light switch on the wall being flipped as someone walks in"
+    },
+    {
+      "id": "2026-12-17-funnel-math-02",
+      "prompt": "a scientist's gloved hand setting two identical petri dishes side by side"
+    },
+    {
+      "id": "2026-12-17-funnel-math-01",
+      "prompt": "a hand peeking under a cake tin before the timer ends"
+    },
+    {
+      "id": "2026-12-17-focus-mode-03",
+      "prompt": "a dim desk lamp slowly brightening over a chess board mid game"
+    },
+    {
+      "id": "2026-12-17-focus-mode-02",
+      "prompt": "a red kitchen timer ticking on a desk next to a closed notebook"
+    },
+    {
+      "id": "2026-12-17-focus-mode-01",
+      "prompt": "a hand switching between browser tabs on a laptop, screen blurred"
+    },
+    {
+      "id": "2026-12-17-cyber-sense-03",
+      "prompt": "a sieve catching dark stones while sand falls through"
+    },
+    {
+      "id": "2026-12-17-cyber-sense-02",
+      "prompt": "an old ring of keys being swapped for one long modern key"
+    },
+    {
+      "id": "2026-12-17-cyber-sense-01",
+      "prompt": "a long winding rope ladder hanging against a stone wall"
+    },
+    {
+      "id": "2026-12-17-credit-score-02",
+      "prompt": "a free sample stand at a market with a hand taking one"
+    },
+    {
+      "id": "2026-12-17-credit-score-01",
+      "prompt": "a fresh envelope landing in a mailbox each morning"
+    },
+    {
+      "id": "2026-12-17-cold-email-03",
+      "prompt": "a child's wooden building blocks stacked simply"
+    },
+    {
+      "id": "2026-12-17-cold-email-02",
+      "prompt": "three neat paper envelopes fanned out on a writing desk"
+    },
+    {
+      "id": "2026-12-17-cold-email-01",
+      "prompt": "a short handwritten postcard propped on a desk"
+    },
+    {
+      "id": "2026-12-17-cloud-101-03",
+      "prompt": "a deep stone vault with many identical safety deposit boxes"
+    },
+    {
+      "id": "2026-12-17-cloud-101-02",
+      "prompt": "a frost covered storage locker in a cold room, a lock on its door"
+    },
+    {
+      "id": "2026-12-17-cloud-101-01",
+      "prompt": "boxes sliding down a gravity roller conveyor into a cold storage room"
+    },
+    {
+      "id": "2026-12-17-chart-craft-02",
+      "prompt": "two separate clean glass rulers laid side by side on graph paper"
+    },
+    {
+      "id": "2026-12-17-chart-craft-01",
+      "prompt": "two clocks on a wall ticking at different speeds"
+    },
+    {
+      "id": "2026-12-17-brand-lab-02",
+      "prompt": "a corner shop's wooden counter with a small bell"
+    },
+    {
+      "id": "2026-12-17-brand-lab-01",
+      "prompt": "a market stall vendor handing a sample to a new passerby, hands only"
+    },
+    {
+      "id": "2026-12-17-bonds-101-03",
+      "prompt": "a sealed glass jar of coins with a timer resting on its lid"
+    },
+    {
+      "id": "2026-12-17-bonds-101-02",
+      "prompt": "two stacked glass blocks, one fixed and one slowly rising"
+    },
+    {
+      "id": "2026-12-17-bonds-101-01",
+      "prompt": "a savings jar with a steady drip of coins falling in"
+    },
+    {
+      "id": "2026-12-17-biz-wire-02",
+      "prompt": "a silicon wafer glinting under clean room lights, held by tweezers"
+    },
+    {
+      "id": "2026-12-17-biz-wire-01",
+      "prompt": "rows of memory chips on a production tray in a semiconductor plant"
+    },
+    {
+      "id": "2026-12-17-automate-it-02",
+      "prompt": "a key cabinet on a workshop wall, its keys being removed one by one"
+    },
+    {
+      "id": "2026-12-17-automate-it-01",
+      "prompt": "a single small key on a large empty key ring"
+    },
+    {
+      "id": "2026-12-17-ai-today-02",
+      "prompt": "a magnifying glass sweeping across a printed circuit board"
+    },
+    {
+      "id": "2026-12-17-ai-today-01",
+      "prompt": "a flashlight beam searching through the inside of a dark machine full of wires"
+    },
+    {
+      "id": "2026-12-17-ai-explained-02",
+      "prompt": "two identical pocket watches side by side, one with a different hand position"
+    },
+    {
+      "id": "2026-12-17-ai-explained-01",
+      "prompt": "a blank sign card held up by a gloved hand, nothing written"
+    },
+    {
+      "id": "2026-12-17-ai-at-work-02",
+      "prompt": "a relay baton being passed from one hand to another"
+    },
+    {
+      "id": "2026-12-17-ai-at-work-01",
+      "prompt": "a mechanical keyboard with keys being pressed rapidly, close up"
+    },
+    {
+      "id": "2026-12-17-agent-shop-02",
+      "prompt": "a mechanic swapping a single wrench in a toolbox, close up"
+    },
+    {
+      "id": "2026-12-17-agent-shop-01",
+      "prompt": "a mail sorting room with letters slid into labeled cubbies, labels blank"
+    },
+    {
+      "id": "2026-12-16-cyber-sense-01",
+      "prompt": "a smartphone on a desk connected by a USB cable to a laptop, a progress bar glowing on the laptop screen"
+    },
+    {
+      "id": "2026-12-15-unit-econ-03",
+      "prompt": "a scoreboard style mechanical counter flipping numbers in a dark room, digits blurred"
+    },
+    {
+      "id": "2026-12-15-unit-econ-02",
+      "prompt": "a small sapling in a clay pot growing beside a pile of copper coins"
+    },
+    {
+      "id": "2026-12-15-unit-econ-01",
+      "prompt": "an old brass balance scale tipping heavily to one side under gold coins"
+    },
+    {
+      "id": "2026-12-15-teardown-03",
+      "prompt": "a credit card payment terminal on a shop counter, card being tapped, no text on screen"
+    },
+    {
+      "id": "2026-12-15-teardown-02",
+      "prompt": "a sleek aluminum laptop being opened on a polished wood desk, no logo"
+    },
+    {
+      "id": "2026-12-15-teardown-01",
+      "prompt": "an empty warehouse store aisle with towering steel shelves and pallets of bulk goods"
+    },
+    {
+      "id": "2026-12-15-tax-truths-03",
+      "prompt": "a ship's wooden steering wheel turning slowly on the bridge of an old sailing boat"
+    },
+    {
+      "id": "2026-12-15-tax-truths-02",
+      "prompt": "a pair of scissors cutting a paper receipt in half on a desk"
+    },
+    {
+      "id": "2026-12-15-tax-truths-01",
+      "prompt": "a layered cake sliced into horizontal tiers on a marble stand"
+    },
+    {
+      "id": "2026-12-15-tariffs-101-03",
+      "prompt": "two tug of war ropes pulled tight between two docks"
+    },
+    {
+      "id": "2026-12-15-tariffs-101-02",
+      "prompt": "rows of labeled barcode tags hanging on a warehouse rack, tags blank"
+    },
+    {
+      "id": "2026-12-15-tariffs-101-01",
+      "prompt": "a stack of shipping crates at a port with a customs stamp being pressed on one"
+    },
+    {
+      "id": "2026-12-15-supply-chain-03",
+      "prompt": "a hydraulic press slowly squeezing a metal can"
+    },
+    {
+      "id": "2026-12-15-supply-chain-02",
+      "prompt": "a giant steel shipping container being lifted by a port crane at dusk"
+    },
+    {
+      "id": "2026-12-15-supply-chain-01",
+      "prompt": "a small ripple in a pond growing into large waves toward the shore"
+    },
+    {
+      "id": "2026-12-15-stats-sense-03",
+      "prompt": "a pendulum swinging back toward the center"
+    },
+    {
+      "id": "2026-12-15-stats-sense-02",
+      "prompt": "two umbrellas and a melting ice cream cone on a rainy sunny sidewalk"
+    },
+    {
+      "id": "2026-12-15-stats-sense-01",
+      "prompt": "a row of wooden houses of very different sizes along a street at dusk, one mansion towering"
+    },
+    {
+      "id": "2026-12-15-sql-60-03",
+      "prompt": "two empty picture frames hanging side by side on a dark wall"
+    },
+    {
+      "id": "2026-12-15-sql-60-02",
+      "prompt": "two sets of puzzle pieces sliding together, some pieces left without a match"
+    },
+    {
+      "id": "2026-12-15-sql-60-01",
+      "prompt": "a sieve straining pasta over a sink, steam rising"
+    },
+    {
+      "id": "2026-12-15-sheet-logic-03",
+      "prompt": "a lazy susan turntable rotating a set of colorful spice jars"
+    },
+    {
+      "id": "2026-12-15-sheet-logic-02",
+      "prompt": "an old library card catalog drawer sliding open, cards flipping"
+    },
+    {
+      "id": "2026-12-15-sheet-logic-01",
+      "prompt": "a padlock clicking shut on a small brass box"
+    },
+    {
+      "id": "2026-12-15-say-it-sharp-03",
+      "prompt": "two coffee cups on a cafe table with steam rising, warm afternoon"
+    },
+    {
+      "id": "2026-12-15-say-it-sharp-02",
+      "prompt": "a sculptor chiseling marble, chips falling away"
+    },
+    {
+      "id": "2026-12-15-say-it-sharp-01",
+      "prompt": "an arrow striking the center of a target in an archery range"
+    },
+    {
+      "id": "2026-12-15-roth-ira-03",
+      "prompt": "a glass jar of coins being tipped so the top layer pours out first"
+    },
+    {
+      "id": "2026-12-15-roth-ira-02",
+      "prompt": "two hands clinking matching ceramic coffee mugs over a wooden table"
+    },
+    {
+      "id": "2026-12-15-roth-ira-01",
+      "prompt": "a gardener planting a tiny oak seedling in rich soil, hands only"
+    },
+    {
+      "id": "2026-12-15-resume-lab-03",
+      "prompt": "a key sliding perfectly into a matching lock"
+    },
+    {
+      "id": "2026-12-15-resume-lab-02",
+      "prompt": "a sand timer with only a few seconds of sand left"
+    },
+    {
+      "id": "2026-12-15-resume-lab-01",
+      "prompt": "a measuring tape stretched across a workbench beside a level"
+    },
+    {
+      "id": "2026-12-15-rent-or-own-03",
+      "prompt": "a moving box half packed with books on the floor of an empty sunlit apartment"
+    },
+    {
+      "id": "2026-12-15-rent-or-own-02",
+      "prompt": "a thin trickle of water filling a big glass tank, most of it pouring out a side spout"
+    },
+    {
+      "id": "2026-12-15-rent-or-own-01",
+      "prompt": "a house key on a ring next to a leaking faucet, a paint bucket and a toolbox"
+    },
+    {
+      "id": "2026-12-15-python-bits-03",
+      "prompt": "a single empty glass jar on a shelf, then many hands reaching for it"
+    },
+    {
+      "id": "2026-12-15-python-bits-02",
+      "prompt": "brass type letters snapping into a printing press frame"
+    },
+    {
+      "id": "2026-12-15-python-bits-01",
+      "prompt": "a single conveyor line sorting colored marbles into neat rows"
+    },
+    {
+      "id": "2026-12-15-prompt-lab-03",
+      "prompt": "an hourglass with fine white sand falling slowly beside an open notebook and fountain pen"
+    },
+    {
+      "id": "2026-12-15-prompt-lab-02",
+      "prompt": "a hand laying three sample fabric swatches beside a tailor's chalk pattern on a cutting table"
+    },
+    {
+      "id": "2026-12-15-prompt-lab-01",
+      "prompt": "a neatly organized welcome folder and a brass key resting on an empty oak office desk, morning light from a tall window"
+    },
+    {
+      "id": "2026-12-15-pricing-room-03",
+      "prompt": "a jeweler's balance scale weighing a single gemstone against small brass weights"
+    },
+    {
+      "id": "2026-12-15-pricing-room-02",
+      "prompt": "a vintage brass cash register drawer sliding open with coins inside"
+    },
+    {
+      "id": "2026-12-15-pricing-room-01",
+      "prompt": "three coffee cups in small, medium and large on a cafe counter, the medium nearly as big as the large"
+    },
+    {
+      "id": "2026-12-15-paycheck-03",
+      "prompt": "an old envelope arriving months late through a brass mail slot"
+    },
+    {
+      "id": "2026-12-15-paycheck-02",
+      "prompt": "a small seedling in a terracotta pot, time lapse growing taller"
+    },
+    {
+      "id": "2026-12-15-paycheck-01",
+      "prompt": "a thick down pillow on a cushioned leather chair, slowly being plumped"
+    },
+    {
+      "id": "2026-12-15-ops-floor-03",
+      "prompt": "a hand pulling a red cord hanging above a factory assembly line"
+    },
+    {
+      "id": "2026-12-15-ops-floor-02",
+      "prompt": "a baker pulling exactly one tray of bread from a stone oven, empty racks behind"
+    },
+    {
+      "id": "2026-12-15-ops-floor-01",
+      "prompt": "a nearly clear conveyor belt in a quiet factory with only a few boxes moving"
+    },
+    {
+      "id": "2026-12-15-negotiate-03",
+      "prompt": "two hands peeling one orange together on a wooden table"
+    },
+    {
+      "id": "2026-12-15-negotiate-02",
+      "prompt": "a chess player's hand moving the first pawn forward on a marble board"
+    },
+    {
+      "id": "2026-12-15-negotiate-01",
+      "prompt": "a hand resting on a door handle, the door slightly open to a bright hallway"
+    },
+    {
+      "id": "2026-12-15-money-mind-03",
+      "prompt": "a slot machine handle being pulled again and again"
+    },
+    {
+      "id": "2026-12-15-money-mind-02",
+      "prompt": "three identical glass jars of coins being poured into one bowl"
+    },
+    {
+      "id": "2026-12-15-money-mind-01",
+      "prompt": "a dropped ice cream cone melting on summer pavement"
+    },
+    {
+      "id": "2026-12-15-money-history-03",
+      "prompt": "a printing press rolling out fresh sheets of uncut bank notes, no readable text"
+    },
+    {
+      "id": "2026-12-15-money-history-02",
+      "prompt": "an old marble bank building facade with tall columns at dawn"
+    },
+    {
+      "id": "2026-12-15-money-history-01",
+      "prompt": "gold bars stacked in a vault as a heavy steel door swings shut"
+    },
+    {
+      "id": "2026-12-15-model-watch-03",
+      "prompt": "a row of glass measuring cylinders filled to different levels with colored liquid in a laboratory"
+    },
+    {
+      "id": "2026-12-15-model-watch-02",
+      "prompt": "a chef tasting sauce from a wooden spoon over a simmering copper pot, hands only"
+    },
+    {
+      "id": "2026-12-15-model-watch-01",
+      "prompt": "a set of nesting steel mixing bowls from large to small on a kitchen counter, the smallest in front"
+    },
+    {
+      "id": "2026-12-15-moats-03",
+      "prompt": "a spider web glistening with dew, strands connecting outward"
+    },
+    {
+      "id": "2026-12-15-moats-02",
+      "prompt": "a medieval stone castle surrounded by a water moat at golden hour"
+    },
+    {
+      "id": "2026-12-15-moats-01",
+      "prompt": "a lone fortress on a hill surrounded by a wide moat and stone walls"
+    },
+    {
+      "id": "2026-12-15-mental-models-03",
+      "prompt": "a compass drawing a circle on paper"
+    },
+    {
+      "id": "2026-12-15-mental-models-02",
+      "prompt": "a line of dominoes falling one after another across a wooden floor"
+    },
+    {
+      "id": "2026-12-15-mental-models-01",
+      "prompt": "an hourglass being flipped upside down on a desk"
+    },
+    {
+      "id": "2026-12-15-mcp-basics-03",
+      "prompt": "three glowing glass orbs connected by copper wires on a black slate table"
+    },
+    {
+      "id": "2026-12-15-mcp-basics-02",
+      "prompt": "three small wooden drawers sliding open one by one in an apothecary cabinet"
+    },
+    {
+      "id": "2026-12-15-mcp-basics-01",
+      "prompt": "a universal travel power adapter plugged into a wall with several cords fanning out"
+    },
+    {
+      "id": "2026-12-15-macro-101-03",
+      "prompt": "a busy farmers market stall with hands exchanging produce and cash"
+    },
+    {
+      "id": "2026-12-15-macro-101-02",
+      "prompt": "a thermostat dial being turned gently by a hand on a wall"
+    },
+    {
+      "id": "2026-12-15-macro-101-01",
+      "prompt": "a grocery basket filled with bread, milk, eggs and vegetables on a counter"
+    },
+    {
+      "id": "2026-12-15-interview-prep-03",
+      "prompt": "a curious hand turning over a small stone to look beneath it"
+    },
+    {
+      "id": "2026-12-15-interview-prep-02",
+      "prompt": "a blueprint being unrolled on a drafting table"
+    },
+    {
+      "id": "2026-12-15-interview-prep-01",
+      "prompt": "four wooden stepping stones across a calm stream"
+    },
+    {
+      "id": "2026-12-15-index-fund-03",
+      "prompt": "a wicker basket overflowing with many different fruits on a rustic table"
+    },
+    {
+      "id": "2026-12-15-index-fund-02",
+      "prompt": "a lone marathon runner trailing behind a large pack on a road, shot from behind"
+    },
+    {
+      "id": "2026-12-15-index-fund-01",
+      "prompt": "termites slowly eating into a wooden beam, macro shot"
+    },
+    {
+      "id": "2026-12-15-how-web-works-03",
+      "prompt": "a row of small delivery vans parked at neighborhood depots"
+    },
+    {
+      "id": "2026-12-15-how-web-works-02",
+      "prompt": "a brass padlock closing on a heavy chain around a gate"
+    },
+    {
+      "id": "2026-12-15-how-web-works-01",
+      "prompt": "an old telephone switchboard with patch cables being plugged in"
+    },
+    {
+      "id": "2026-12-15-how-it-began-03",
+      "prompt": "a jar of wooden pencils on a simple pine desk with flat pack boxes behind"
+    },
+    {
+      "id": "2026-12-15-how-it-began-02",
+      "prompt": "an antique wooden weaving loom with threads moving"
+    },
+    {
+      "id": "2026-12-15-how-it-began-01",
+      "prompt": "a deck of hand-painted vintage playing cards fanned on a lacquered table"
+    },
+    {
+      "id": "2026-12-15-habit-lab-03",
+      "prompt": "a cozy reading nook with a lamp turning on, a book on the armchair"
+    },
+    {
+      "id": "2026-12-15-habit-lab-02",
+      "prompt": "a wall calendar with pages flipping, a running shoe on the floor below"
+    },
+    {
+      "id": "2026-12-15-habit-lab-01",
+      "prompt": "a light switch being flipped and a desk lamp turning on"
+    },
+    {
+      "id": "2026-12-15-funnel-math-03",
+      "prompt": "an abandoned shopping cart alone in an empty parking lot at dusk"
+    },
+    {
+      "id": "2026-12-15-funnel-math-02",
+      "prompt": "two potted plants side by side under grow lights, one thriving"
+    },
+    {
+      "id": "2026-12-15-funnel-math-01",
+      "prompt": "water dripping from a crack in a copper pipe into a bucket"
+    },
+    {
+      "id": "2026-12-15-focus-mode-03",
+      "prompt": "a ringing old telephone on a desk next to a half finished drawing"
+    },
+    {
+      "id": "2026-12-15-focus-mode-02",
+      "prompt": "a smartphone face down in a drawer slowly closing"
+    },
+    {
+      "id": "2026-12-15-focus-mode-01",
+      "prompt": "a heavy wooden door closing slowly on a busy office behind it"
+    },
+    {
+      "id": "2026-12-15-cyber-sense-03",
+      "prompt": "a hand hovering over a doorbell button on a dark porch, hesitating"
+    },
+    {
+      "id": "2026-12-15-cyber-sense-02",
+      "prompt": "a long sturdy steel chain on a weathered dock"
+    },
+    {
+      "id": "2026-12-15-cyber-sense-01",
+      "prompt": "a door with two deadbolts being locked one after the other"
+    },
+    {
+      "id": "2026-12-15-credit-score-03",
+      "prompt": "a stack of fresh envelopes in a mailbox opening at dawn"
+    },
+    {
+      "id": "2026-12-15-credit-score-02",
+      "prompt": "a nearly empty glass water jug slowly pouring into a cup, lots of room left in the jug"
+    },
+    {
+      "id": "2026-12-15-credit-score-01",
+      "prompt": "a train arriving at a platform exactly as a station clock hand ticks"
+    },
+    {
+      "id": "2026-12-15-cold-email-03",
+      "prompt": "a single small key held out in an open palm"
+    },
+    {
+      "id": "2026-12-15-cold-email-02",
+      "prompt": "a handwritten name tag being pinned on a coat lapel"
+    },
+    {
+      "id": "2026-12-15-cold-email-01",
+      "prompt": "a single envelope sealed and dropped into a red mailbox"
+    },
+    {
+      "id": "2026-12-15-cloud-101-03",
+      "prompt": "three identical lighthouses on separate rocky islands"
+    },
+    {
+      "id": "2026-12-15-cloud-101-02",
+      "prompt": "two hands each holding one end of a heavy wooden plank"
+    },
+    {
+      "id": "2026-12-15-cloud-101-01",
+      "prompt": "a huge row of server racks with blinking lights in a cool data hall"
+    },
+    {
+      "id": "2026-12-15-chart-craft-03",
+      "prompt": "a painter's palette with one bright blue blob among muted grays"
+    },
+    {
+      "id": "2026-12-15-chart-craft-02",
+      "prompt": "a round pie with uneven slices on a plate, a knife beside it"
+    },
+    {
+      "id": "2026-12-15-chart-craft-01",
+      "prompt": "wooden building blocks stacked into bars of different heights on a level floor"
+    },
+    {
+      "id": "2026-12-15-brand-lab-03",
+      "prompt": "a wall painted one bold teal color with a single chair in front"
+    },
+    {
+      "id": "2026-12-15-brand-lab-02",
+      "prompt": "a well worn favorite armchair in a warm living room"
+    },
+    {
+      "id": "2026-12-15-brand-lab-01",
+      "prompt": "a lighthouse beam sweeping across a dark sea"
+    },
+    {
+      "id": "2026-12-15-bonds-101-03",
+      "prompt": "a crisp folded bank note held by a silver money clip on a dark velvet tray"
+    },
+    {
+      "id": "2026-12-15-bonds-101-02",
+      "prompt": "a handwritten paper note folded and sealed with red wax"
+    },
+    {
+      "id": "2026-12-15-bonds-101-01",
+      "prompt": "a playground seesaw moving slowly up and down in an empty park"
+    },
+    {
+      "id": "2026-12-15-automate-it-03",
+      "prompt": "a sunrise over rows of solar panels on a quiet roof, light sweeping across"
+    },
+    {
+      "id": "2026-12-15-automate-it-02",
+      "prompt": "a vintage rubber stamp pressing over and over on a stack of paper forms, mechanical rhythm"
+    },
+    {
+      "id": "2026-12-15-automate-it-01",
+      "prompt": "a stopwatch resting on top of a tall stack of paper files, ticking"
+    },
+    {
+      "id": "2026-12-15-ai-explained-03",
+      "prompt": "a potter's hands shaping a clay bowl on a spinning wheel"
+    },
+    {
+      "id": "2026-12-15-ai-explained-02",
+      "prompt": "a theater spotlight sweeping across a row of empty velvet seats, landing on one"
+    },
+    {
+      "id": "2026-12-15-ai-explained-01",
+      "prompt": "wooden letterpress blocks being sorted into small trays by a gloved hand, close up"
+    },
+    {
+      "id": "2026-12-15-ai-at-work-03",
+      "prompt": "a fountain pen writing fast across a fresh sheet of paper on a dark desk"
+    },
+    {
+      "id": "2026-12-15-ai-at-work-02",
+      "prompt": "a person's boots stopping at the edge of a cliff overlooking a misty valley"
+    },
+    {
+      "id": "2026-12-15-ai-at-work-01",
+      "prompt": "a brand new pair of work boots on a factory floor beside a yellow hard hat"
+    },
+    {
+      "id": "2026-12-15-agent-shop-03",
+      "prompt": "a well labeled wall of hand tools on a pegboard in a clean workshop, a hand taking down a wrench"
+    },
+    {
+      "id": "2026-12-15-agent-shop-02",
+      "prompt": "a chain of brass gears turning one after another on a dark workbench, each gear driving the next"
+    },
+    {
+      "id": "2026-12-15-agent-shop-01",
+      "prompt": "a simple pocket knife next to an elaborate robot arm on a workbench"
+    }
+  ]
+}

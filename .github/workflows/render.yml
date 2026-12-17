@@ -1,0 +1,123 @@
+name: render
+
+# Weeknights only: 3 AM New York, Monday to Friday. Nothing on Saturday or Sunday.
+on:
+  schedule:
+    - cron: '0 8 * * 1-5'
+  workflow_dispatch:
+    inputs:
+      shards:
+        description: 'Parallel jobs (1 to 20)'
+        default: '20'
+      max_per_shard:
+        description: 'Clips per job, 0 for as many as fit in the time budget'
+        default: '0'
+      only:
+        description: 'Clip ids, comma separated (optional)'
+        default: ''
+
+concurrency:
+  group: render
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      todo: ${{ steps.plan.outputs.todo }}
+      shards: ${{ steps.plan.outputs.shards }}
+      matrix: ${{ steps.plan.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: plan
+        env:
+          SHARDS_IN: ${{ github.event.inputs.shards || '20' }}
+          ONLY: ${{ github.event.inputs.only || '' }}
+        run: |
+          python3 - <<'PY'
+          import json, os
+          q = json.load(open('queue.json')); m = json.load(open('manifest.json'))
+          only = [s for s in os.environ['ONLY'].split(',') if s]
+          todo = [i for i in q['items'] if i['id'] not in m and (not only or i['id'] in only)]
+          shards = max(1, min(20, int(os.environ['SHARDS_IN'] or 20), len(todo)))
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              f.write(f"todo={len(todo)}\nshards={shards}\nmatrix={json.dumps(list(range(shards)))}\n")
+          print(f"{len(todo)} clips to make across {shards} jobs")
+          PY
+
+  render:
+    needs: plan
+    if: needs.plan.outputs.todo != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        shard: ${{ fromJson(needs.plan.outputs.matrix) }}
+    name: render ${{ matrix.shard }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Cache model weights
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-animatediff-lightning-epicrealism-v1
+      - name: Install
+        run: |
+          sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install -q torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q diffusers==0.31.0 transformers==4.46.3 accelerate==1.1.1 safetensors==0.4.5 huggingface_hub==0.26.2
+      - name: Render
+        env:
+          SHARD: ${{ matrix.shard }}
+          SHARDS: ${{ needs.plan.outputs.shards }}
+          MAX_CLIPS: ${{ github.event.inputs.max_per_shard || '0' }}
+          ONLY: ${{ github.event.inputs.only || '' }}
+          BUDGET_MIN: '320'
+        run: python render.py
+      - name: Keep output
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: out-${{ matrix.shard }}
+          path: out/
+          retention-days: 3
+          if-no-files-found: ignore
+
+  collect:
+    needs: [plan, render]
+    if: always() && needs.plan.outputs.todo != '0'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: out-*
+          path: parts
+      - name: Job timings
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/jobs?per_page=100" > jobs.json || echo '{}' > jobs.json
+      - name: Merge
+        env:
+          JOBS_JSON: jobs.json
+        run: python3 collect.py
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add clips manifest.json reports
+          if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
+          git commit -q -m "Clips from run ${{ github.run_id }}"
+          for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep $((i*10)); done
+          exit 1
