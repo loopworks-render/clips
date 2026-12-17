@@ -1,5 +1,5 @@
 {
-  "about": "One motion clip prompt for every one of Compound's own reels, newest first. Each prompt shows one real subject, lit from one side, with no words, logos or faces. The nightly run adds a prompt for every new reel. The render repo named in content/clips/source.json makes the clips; .github/workflows/clips.yml copies finished ones into public/video.",
+  "about": "Motion clips to make: one id and one prompt each, newest first. Each prompt shows one real subject, lit from one side, with no words, logos or faces.",
   "style": "cinematic slow dolly shot, dark navy background, single hard key light from the left, deep shadows, shallow depth of field, photoreal, no text, no words, no logos",
   "negative": "text, words, letters, numbers, captions, logo, watermark, people's faces, blurry, distorted, low quality, flicker",
   "items": [
