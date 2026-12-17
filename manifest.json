@@ -1,1 +1,34 @@
-{}
+{
+ "2026-12-16-niche-names-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "rugged military power supply units and green circuit boards on a factory test bench, a technician's gloved hand sliding a unit into a rack",
+  "made": "2026-12-17",
+  "bytes": 73677,
+  "minutes": 5.3,
+  "sha1": "e2c04dcb68281e06df2be5d19c66e8653a086ca6"
+ },
+ "2026-12-16-niche-names-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a modern university laboratory with steel fume hoods and black epoxy lab benches, glass beakers catching the light",
+  "made": "2026-12-17",
+  "bytes": 80761,
+  "minutes": 9.2,
+  "sha1": "d77c36515a49aca78496249edf6ddc4040a36275"
+ },
+ "2026-12-16-niche-names-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "aluminum aircraft fuselage panels and wing sections on assembly jigs in an aerospace factory, sparks from a drill",
+  "made": "2026-12-17",
+  "bytes": 198415,
+  "minutes": 7.7,
+  "sha1": "af107ab7a4279675b60b24600e3a59e24da64d4d"
+ },
+ "2026-12-17-niche-names-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "polished steel hydraulic seismic dampers lined up on a machine shop bench, a technician's gloved hand turning a large damper piston",
+  "made": "2026-12-17",
+  "bytes": 114415,
+  "minutes": 4.3,
+  "sha1": "79210863fe0a77ba0d023b8227edc16fbc23ff93"
+ }
+}

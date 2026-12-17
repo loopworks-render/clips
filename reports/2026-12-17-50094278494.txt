@@ -1,0 +1,14 @@
+render run 2026-12-17T16:05:33+00:00
+TOTAL clips_added=4 avg_min_per_clip=6.6 max_wait_min=0.4 still_to_make=229 made_in_all=4
+shard 1 of 4: 59 of 233 clips; 4 cores on x86_64
+SUMMARY shard=1 clips=1 avg_min_per_clip=5.3 load_min=0.6 run_min=5.9
+shard 2 of 4: 58 of 233 clips; 4 cores on x86_64
+SUMMARY shard=2 clips=1 avg_min_per_clip=9.2 load_min=0.5 run_min=9.7
+shard 3 of 4: 58 of 233 clips; 4 cores on x86_64
+SUMMARY shard=3 clips=1 avg_min_per_clip=7.7 load_min=0.6 run_min=8.4
+shard 4 of 4: 58 of 233 clips; 4 cores on x86_64
+SUMMARY shard=4 clips=1 avg_min_per_clip=4.3 load_min=0.5 run_min=4.9
+render 2: waited 0.0 min for a runner, ended success
+render 3: waited 0.4 min for a runner, ended success
+render 0: waited 0.0 min for a runner, ended success
+render 1: waited 0.0 min for a runner, ended None
