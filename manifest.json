@@ -1,4 +1,1044 @@
 {
+ "2026-12-15-agent-shop-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a simple pocket knife next to an elaborate robot arm on a workbench",
+  "made": "2026-12-17",
+  "bytes": 87581,
+  "minutes": 9.2,
+  "sha1": "f866eb68ac74a1a038c8de9ad95fd2c6696d3f19"
+ },
+ "2026-12-15-agent-shop-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a chain of brass gears turning one after another on a dark workbench, each gear driving the next",
+  "made": "2026-12-17",
+  "bytes": 103624,
+  "minutes": 9.8,
+  "sha1": "f3c6b4ec6df6bfe8ed2e6bbd8d2710d1d2b2c03c"
+ },
+ "2026-12-15-agent-shop-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a well labeled wall of hand tools on a pegboard in a clean workshop, a hand taking down a wrench",
+  "made": "2026-12-17",
+  "bytes": 154932,
+  "minutes": 9.3,
+  "sha1": "2c968031427fbcfd7f5a296216fa488cc7a6dcbb"
+ },
+ "2026-12-15-ai-at-work-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a brand new pair of work boots on a factory floor beside a yellow hard hat",
+  "made": "2026-12-17",
+  "bytes": 95814,
+  "minutes": 9.2,
+  "sha1": "3c64e05c06e697c8dce9319863efcc231e06079b"
+ },
+ "2026-12-15-ai-at-work-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a person's boots stopping at the edge of a cliff overlooking a misty valley",
+  "made": "2026-12-17",
+  "bytes": 200874,
+  "minutes": 5.3,
+  "sha1": "f86ab427200a8298a734b52ce55018b697f543bc"
+ },
+ "2026-12-15-ai-at-work-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a fountain pen writing fast across a fresh sheet of paper on a dark desk",
+  "made": "2026-12-17",
+  "bytes": 66149,
+  "minutes": 4.7,
+  "sha1": "d2d6c1f293feb52e3ea9e366a9831057d4eed571"
+ },
+ "2026-12-15-ai-explained-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "wooden letterpress blocks being sorted into small trays by a gloved hand, close up",
+  "made": "2026-12-17",
+  "bytes": 86239,
+  "minutes": 5.7,
+  "sha1": "9eaeba7b6e67ad529d592ba8dd0a37e0ce91a042"
+ },
+ "2026-12-15-ai-explained-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a theater spotlight sweeping across a row of empty velvet seats, landing on one",
+  "made": "2026-12-17",
+  "bytes": 144337,
+  "minutes": 4.5,
+  "sha1": "9974c8c75eea385ced87472ab82295273c1ac28c"
+ },
+ "2026-12-15-ai-explained-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a potter's hands shaping a clay bowl on a spinning wheel",
+  "made": "2026-12-17",
+  "bytes": 224925,
+  "minutes": 6.5,
+  "sha1": "1ec9cba2ae115fa1bcd7ccbe8022c4270d5d2aaa"
+ },
+ "2026-12-15-automate-it-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a stopwatch resting on top of a tall stack of paper files, ticking",
+  "made": "2026-12-17",
+  "bytes": 167830,
+  "minutes": 7.7,
+  "sha1": "9b89059911a5a898eecb92fd88ee291a67ef6330"
+ },
+ "2026-12-15-automate-it-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a vintage rubber stamp pressing over and over on a stack of paper forms, mechanical rhythm",
+  "made": "2026-12-17",
+  "bytes": 79913,
+  "minutes": 6.1,
+  "sha1": "9e3c7181f2ebe6f24265ed9200dc351ebcb0dfb1"
+ },
+ "2026-12-15-automate-it-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a sunrise over rows of solar panels on a quiet roof, light sweeping across",
+  "made": "2026-12-17",
+  "bytes": 143735,
+  "minutes": 7.9,
+  "sha1": "36a1f889dee892f42cf446a7d287c39e77fd8707"
+ },
+ "2026-12-15-bonds-101-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a playground seesaw moving slowly up and down in an empty park",
+  "made": "2026-12-17",
+  "bytes": 215572,
+  "minutes": 7.8,
+  "sha1": "710197493d11fad9d0b4ebd4e0e92d7f9c769a68"
+ },
+ "2026-12-15-bonds-101-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a handwritten paper note folded and sealed with red wax",
+  "made": "2026-12-17",
+  "bytes": 90810,
+  "minutes": 7.7,
+  "sha1": "2da806c89508703654383cfbed7f69dab2db3f0b"
+ },
+ "2026-12-15-bonds-101-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a crisp folded bank note held by a silver money clip on a dark velvet tray",
+  "made": "2026-12-17",
+  "bytes": 299938,
+  "minutes": 9.2,
+  "sha1": "963ee1a43e59e20bbaa365b1ceb9f95735f1a2ab"
+ },
+ "2026-12-15-brand-lab-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a lighthouse beam sweeping across a dark sea",
+  "made": "2026-12-17",
+  "bytes": 218191,
+  "minutes": 7.7,
+  "sha1": "b7737b712c629598fb7dd579aedc12c294a288eb"
+ },
+ "2026-12-15-brand-lab-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a well worn favorite armchair in a warm living room",
+  "made": "2026-12-17",
+  "bytes": 133130,
+  "minutes": 7.7,
+  "sha1": "ff25387d26c0fa54c5d5d03d7669fe85ccfe46aa"
+ },
+ "2026-12-15-brand-lab-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a wall painted one bold teal color with a single chair in front",
+  "made": "2026-12-17",
+  "bytes": 59536,
+  "minutes": 9.3,
+  "sha1": "acb26af5b18de709261656331cb784c8e1350d95"
+ },
+ "2026-12-15-chart-craft-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "wooden building blocks stacked into bars of different heights on a level floor",
+  "made": "2026-12-17",
+  "bytes": 157356,
+  "minutes": 7.6,
+  "sha1": "a5553a23b0e859c7c5023027ae44cca4c8a182fc"
+ },
+ "2026-12-15-chart-craft-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a round pie with uneven slices on a plate, a knife beside it",
+  "made": "2026-12-17",
+  "bytes": 116578,
+  "minutes": 9.3,
+  "sha1": "02e1a13d268f3682fc6a649551afa54c7333e4ec"
+ },
+ "2026-12-15-chart-craft-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a painter's palette with one bright blue blob among muted grays",
+  "made": "2026-12-17",
+  "bytes": 77113,
+  "minutes": 9.2,
+  "sha1": "5f1ac5348e456a29c3de22fd112169bc081e93df"
+ },
+ "2026-12-15-cloud-101-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a huge row of server racks with blinking lights in a cool data hall",
+  "made": "2026-12-17",
+  "bytes": 161141,
+  "minutes": 10.0,
+  "sha1": "17b718d4d48f561d47e0951f435f608f96e2833d"
+ },
+ "2026-12-15-cloud-101-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "two hands each holding one end of a heavy wooden plank",
+  "made": "2026-12-17",
+  "bytes": 97929,
+  "minutes": 9.3,
+  "sha1": "8d37584cbfcb7ca1bbcdd5055a1e5838e4781687"
+ },
+ "2026-12-15-cloud-101-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "three identical lighthouses on separate rocky islands",
+  "made": "2026-12-17",
+  "bytes": 157570,
+  "minutes": 9.1,
+  "sha1": "eccc553e975d934e0f7a9f2bd25946cbebf9c6ed"
+ },
+ "2026-12-15-cold-email-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a single envelope sealed and dropped into a red mailbox",
+  "made": "2026-12-17",
+  "bytes": 100349,
+  "minutes": 5.4,
+  "sha1": "88469a4b5ab8d023858e125dffd473ded3f24c89"
+ },
+ "2026-12-15-cold-email-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a handwritten name tag being pinned on a coat lapel",
+  "made": "2026-12-17",
+  "bytes": 99043,
+  "minutes": 4.7,
+  "sha1": "ee1ce13b98f99226fa3ff6d5bdf1f32672ae9676"
+ },
+ "2026-12-15-cold-email-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a single small key held out in an open palm",
+  "made": "2026-12-17",
+  "bytes": 168933,
+  "minutes": 5.6,
+  "sha1": "cac10f7f2dc32caffd0da997b7080a7900fc8ed7"
+ },
+ "2026-12-15-credit-score-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a train arriving at a platform exactly as a station clock hand ticks",
+  "made": "2026-12-17",
+  "bytes": 94520,
+  "minutes": 4.5,
+  "sha1": "fee06dbfaba8ad9096f05ed27aaf203ef15fd4c8"
+ },
+ "2026-12-15-credit-score-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a nearly empty glass water jug slowly pouring into a cup, lots of room left in the jug",
+  "made": "2026-12-17",
+  "bytes": 92217,
+  "minutes": 6.5,
+  "sha1": "90f62aa5cec58fe3f6a7e47b6afc3c2f5c501048"
+ },
+ "2026-12-15-credit-score-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a stack of fresh envelopes in a mailbox opening at dawn",
+  "made": "2026-12-17",
+  "bytes": 143487,
+  "minutes": 7.8,
+  "sha1": "569ae0d2253c22b49db16c7c2be0b65c7c918eb5"
+ },
+ "2026-12-15-cyber-sense-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a door with two deadbolts being locked one after the other",
+  "made": "2026-12-17",
+  "bytes": 64577,
+  "minutes": 6.1,
+  "sha1": "7307180f931ad90d6608d92db9103f10b6c48787"
+ },
+ "2026-12-15-cyber-sense-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a long sturdy steel chain on a weathered dock",
+  "made": "2026-12-17",
+  "bytes": 247183,
+  "minutes": 7.8,
+  "sha1": "fd2c19a5161182e854b5df84b0ef5bb06d14e186"
+ },
+ "2026-12-15-cyber-sense-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a hand hovering over a doorbell button on a dark porch, hesitating",
+  "made": "2026-12-17",
+  "bytes": 69021,
+  "minutes": 7.8,
+  "sha1": "abdbc032e7c750ec55f5b1480802ff155f4cf797"
+ },
+ "2026-12-15-focus-mode-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a heavy wooden door closing slowly on a busy office behind it",
+  "made": "2026-12-17",
+  "bytes": 80511,
+  "minutes": 7.7,
+  "sha1": "94b60c686a9b7a23aa8b9eae49453847dacbacb3"
+ },
+ "2026-12-15-focus-mode-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a smartphone face down in a drawer slowly closing",
+  "made": "2026-12-17",
+  "bytes": 54962,
+  "minutes": 9.2,
+  "sha1": "c5816539d3ad9b6b246212660549197dca4a1c5b"
+ },
+ "2026-12-15-focus-mode-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a ringing old telephone on a desk next to a half finished drawing",
+  "made": "2026-12-17",
+  "bytes": 93760,
+  "minutes": 7.7,
+  "sha1": "4f1cc809f59386620f86fe3c0555afa3216ab4fe"
+ },
+ "2026-12-15-funnel-math-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "water dripping from a crack in a copper pipe into a bucket",
+  "made": "2026-12-17",
+  "bytes": 78791,
+  "minutes": 7.7,
+  "sha1": "3a4540e3ba997262f07766f36806db001494b203"
+ },
+ "2026-12-15-funnel-math-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "two potted plants side by side under grow lights, one thriving",
+  "made": "2026-12-17",
+  "bytes": 103387,
+  "minutes": 9.2,
+  "sha1": "6276fcacf7bc603acdcfddda12507fc138738149"
+ },
+ "2026-12-15-funnel-math-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "an abandoned shopping cart alone in an empty parking lot at dusk",
+  "made": "2026-12-17",
+  "bytes": 114780,
+  "minutes": 7.6,
+  "sha1": "c840550219da8c76d5e209f2d0981df27a315beb"
+ },
+ "2026-12-15-habit-lab-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a light switch being flipped and a desk lamp turning on",
+  "made": "2026-12-17",
+  "bytes": 58326,
+  "minutes": 9.3,
+  "sha1": "107143a7cddbaefdfbc96d4f77d806b0a9e12b9a"
+ },
+ "2026-12-15-habit-lab-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a wall calendar with pages flipping, a running shoe on the floor below",
+  "made": "2026-12-17",
+  "bytes": 86969,
+  "minutes": 9.2,
+  "sha1": "7a3879f219c3cacc81f88f54e26b6cf444247d8c"
+ },
+ "2026-12-15-habit-lab-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a cozy reading nook with a lamp turning on, a book on the armchair",
+  "made": "2026-12-17",
+  "bytes": 75669,
+  "minutes": 9.8,
+  "sha1": "687180512b1f38d7a2f77512fb33a42fc9ce07f7"
+ },
+ "2026-12-15-how-it-began-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a deck of hand-painted vintage playing cards fanned on a lacquered table",
+  "made": "2026-12-17",
+  "bytes": 189952,
+  "minutes": 9.3,
+  "sha1": "7dd109aa34ef5db2f8b49b6560099779a7e4997d"
+ },
+ "2026-12-15-how-it-began-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "an antique wooden weaving loom with threads moving",
+  "made": "2026-12-17",
+  "bytes": 435550,
+  "minutes": 9.1,
+  "sha1": "7c0d4656ee72f6916579bbf11a10a7aa0324675b"
+ },
+ "2026-12-15-how-it-began-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a jar of wooden pencils on a simple pine desk with flat pack boxes behind",
+  "made": "2026-12-17",
+  "bytes": 97825,
+  "minutes": 5.5,
+  "sha1": "a5e1b70fda8bbbb4439261acde11996faaaee000"
+ },
+ "2026-12-15-how-web-works-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "an old telephone switchboard with patch cables being plugged in",
+  "made": "2026-12-17",
+  "bytes": 109534,
+  "minutes": 4.7,
+  "sha1": "be9cadbbad0ea01a5feee329543afcf5f41e815e"
+ },
+ "2026-12-15-how-web-works-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a brass padlock closing on a heavy chain around a gate",
+  "made": "2026-12-17",
+  "bytes": 87248,
+  "minutes": 5.4,
+  "sha1": "554328facdebd52beca55a92c02285245872389e"
+ },
+ "2026-12-15-how-web-works-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a row of small delivery vans parked at neighborhood depots",
+  "made": "2026-12-17",
+  "bytes": 241044,
+  "minutes": 4.6,
+  "sha1": "b4c2d0af162fb2327ec416e1c82c9ab6c6b7fa71"
+ },
+ "2026-12-15-index-fund-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "termites slowly eating into a wooden beam, macro shot",
+  "made": "2026-12-17",
+  "bytes": 331270,
+  "minutes": 6.0,
+  "sha1": "ba257242453b85bae52c9d3ba8866b0ca3fc9eed"
+ },
+ "2026-12-15-index-fund-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a lone marathon runner trailing behind a large pack on a road, shot from behind",
+  "made": "2026-12-17",
+  "bytes": 156675,
+  "minutes": 7.8,
+  "sha1": "3659e387fe5044e4cd11b22bf68a7fc129d9c67a"
+ },
+ "2026-12-15-index-fund-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a wicker basket overflowing with many different fruits on a rustic table",
+  "made": "2026-12-17",
+  "bytes": 238224,
+  "minutes": 6.1,
+  "sha1": "c893745f8229d98e1427f56e5cfa62c6de2a3bbe"
+ },
+ "2026-12-15-interview-prep-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "four wooden stepping stones across a calm stream",
+  "made": "2026-12-17",
+  "bytes": 274639,
+  "minutes": 7.8,
+  "sha1": "1c6d2fe442803cac1268e799c8db0d668aeee1c2"
+ },
+ "2026-12-15-interview-prep-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a blueprint being unrolled on a drafting table",
+  "made": "2026-12-17",
+  "bytes": 74082,
+  "minutes": 7.8,
+  "sha1": "353c450aeee20e958df3efda431e0b0cd5d17a6f"
+ },
+ "2026-12-15-interview-prep-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a curious hand turning over a small stone to look beneath it",
+  "made": "2026-12-17",
+  "bytes": 106030,
+  "minutes": 7.7,
+  "sha1": "82a27ec7882fa93ff7df9dd780719d3313168941"
+ },
+ "2026-12-15-macro-101-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a grocery basket filled with bread, milk, eggs and vegetables on a counter",
+  "made": "2026-12-17",
+  "bytes": 75434,
+  "minutes": 9.2,
+  "sha1": "d82ea767cbc5027683fa21e66f8057a8d1cc2dbb"
+ },
+ "2026-12-15-macro-101-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a thermostat dial being turned gently by a hand on a wall",
+  "made": "2026-12-17",
+  "bytes": 87361,
+  "minutes": 7.7,
+  "sha1": "a33b58e652479739093ebe27eab2ae1568c92437"
+ },
+ "2026-12-15-macro-101-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a busy farmers market stall with hands exchanging produce and cash",
+  "made": "2026-12-17",
+  "bytes": 252066,
+  "minutes": 7.7,
+  "sha1": "fe57504bad510c2506f15a96112eb82d4ddbcf81"
+ },
+ "2026-12-15-mcp-basics-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a universal travel power adapter plugged into a wall with several cords fanning out",
+  "made": "2026-12-17",
+  "bytes": 66294,
+  "minutes": 9.3,
+  "sha1": "3ff39551d52aa4596118a22cdc4e1c8002cb580a"
+ },
+ "2026-12-15-mcp-basics-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "three small wooden drawers sliding open one by one in an apothecary cabinet",
+  "made": "2026-12-17",
+  "bytes": 135186,
+  "minutes": 7.7,
+  "sha1": "9c08201dee610e0f304a9e83efca33b622f84462"
+ },
+ "2026-12-15-mcp-basics-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "three glowing glass orbs connected by copper wires on a black slate table",
+  "made": "2026-12-17",
+  "bytes": 66971,
+  "minutes": 9.3,
+  "sha1": "45d70e1adac0dd4776db3af0dfd94215fee1119b"
+ },
+ "2026-12-15-mental-models-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "an hourglass being flipped upside down on a desk",
+  "made": "2026-12-17",
+  "bytes": 65180,
+  "minutes": 9.2,
+  "sha1": "4ec7bf7fc8eb3552245ae9377a50c542d808ba7e"
+ },
+ "2026-12-15-mental-models-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a line of dominoes falling one after another across a wooden floor",
+  "made": "2026-12-17",
+  "bytes": 123343,
+  "minutes": 9.8,
+  "sha1": "380b9326f397e12a094c8404fe56f90c5d0e37d9"
+ },
+ "2026-12-15-mental-models-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a compass drawing a circle on paper",
+  "made": "2026-12-17",
+  "bytes": 308029,
+  "minutes": 9.3,
+  "sha1": "02bff39bd5c16a888025c55f50b2560650e4af71"
+ },
+ "2026-12-15-moats-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a lone fortress on a hill surrounded by a wide moat and stone walls",
+  "made": "2026-12-17",
+  "bytes": 317778,
+  "minutes": 9.1,
+  "sha1": "fed5dc216cd4c45f8b5c6e7538da475f082c201b"
+ },
+ "2026-12-15-moats-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a medieval stone castle surrounded by a water moat at golden hour",
+  "made": "2026-12-17",
+  "bytes": 157341,
+  "minutes": 5.6,
+  "sha1": "0305da02c3486dad5c239cf6accd33291e55a906"
+ },
+ "2026-12-15-moats-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a spider web glistening with dew, strands connecting outward",
+  "made": "2026-12-17",
+  "bytes": 284717,
+  "minutes": 4.7,
+  "sha1": "139ee33f9a6b469c8e6f5e56311591b4a9d610c1"
+ },
+ "2026-12-15-model-watch-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a set of nesting steel mixing bowls from large to small on a kitchen counter, the smallest in front",
+  "made": "2026-12-17",
+  "bytes": 73231,
+  "minutes": 5.4,
+  "sha1": "a4feeb17c7f4db881f9fb31af826322683ed1d5a"
+ },
+ "2026-12-15-model-watch-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a chef tasting sauce from a wooden spoon over a simmering copper pot, hands only",
+  "made": "2026-12-17",
+  "bytes": 122596,
+  "minutes": 4.6,
+  "sha1": "1e13b8670f1708d79f1d5c38b5ab2c1ac2652109"
+ },
+ "2026-12-15-model-watch-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a row of glass measuring cylinders filled to different levels with colored liquid in a laboratory",
+  "made": "2026-12-17",
+  "bytes": 397729,
+  "minutes": 5.9,
+  "sha1": "db7e27e2b0c71d9154d23176bc969a0418aefd14"
+ },
+ "2026-12-15-money-history-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "gold bars stacked in a vault as a heavy steel door swings shut",
+  "made": "2026-12-17",
+  "bytes": 253206,
+  "minutes": 7.8,
+  "sha1": "6199916a56c907dddff8a50162cf1862c12c6cb6"
+ },
+ "2026-12-15-money-history-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "an old marble bank building facade with tall columns at dawn",
+  "made": "2026-12-17",
+  "bytes": 64120,
+  "minutes": 6.2,
+  "sha1": "9ef691dcc4a6dd4767fe3f80e27c1d254a14c39b"
+ },
+ "2026-12-15-money-history-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a printing press rolling out fresh sheets of uncut bank notes, no readable text",
+  "made": "2026-12-17",
+  "bytes": 267095,
+  "minutes": 7.8,
+  "sha1": "bc8fdf29825c5361558b475acb09aadb821c7dc6"
+ },
+ "2026-12-15-money-mind-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a dropped ice cream cone melting on summer pavement",
+  "made": "2026-12-17",
+  "bytes": 272723,
+  "minutes": 7.8,
+  "sha1": "f2f9bbb3b7ad5833fd124a8d8363d7cc7385a901"
+ },
+ "2026-12-15-money-mind-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "three identical glass jars of coins being poured into one bowl",
+  "made": "2026-12-17",
+  "bytes": 99013,
+  "minutes": 7.7,
+  "sha1": "b9106e452ff8a5aef719d755e1946c8702155c54"
+ },
+ "2026-12-15-money-mind-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a slot machine handle being pulled again and again",
+  "made": "2026-12-17",
+  "bytes": 77170,
+  "minutes": 9.2,
+  "sha1": "6efbc0d72a8878eec85ee52d0fb2e02f69fe6c46"
+ },
+ "2026-12-15-negotiate-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a hand resting on a door handle, the door slightly open to a bright hallway",
+  "made": "2026-12-17",
+  "bytes": 64500,
+  "minutes": 7.7,
+  "sha1": "b1fd855354f823ba44ddc92be2acc3cbbeadaa89"
+ },
+ "2026-12-15-negotiate-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a chess player's hand moving the first pawn forward on a marble board",
+  "made": "2026-12-17",
+  "bytes": 101688,
+  "minutes": 7.7,
+  "sha1": "cae8c82e0812cd6e4d165cd004c3a483d72c5cf6"
+ },
+ "2026-12-15-negotiate-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "two hands peeling one orange together on a wooden table",
+  "made": "2026-12-17",
+  "bytes": 147591,
+  "minutes": 9.3,
+  "sha1": "226c4d0513cc5b90d10b75d7ee71be22d0198d74"
+ },
+ "2026-12-15-ops-floor-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a nearly clear conveyor belt in a quiet factory with only a few boxes moving",
+  "made": "2026-12-17",
+  "bytes": 119595,
+  "minutes": 7.6,
+  "sha1": "e20a14e893a227b5bc9a7eaf3e76617855412383"
+ },
+ "2026-12-15-ops-floor-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a baker pulling exactly one tray of bread from a stone oven, empty racks behind",
+  "made": "2026-12-17",
+  "bytes": 175630,
+  "minutes": 9.3,
+  "sha1": "6a5a3ac89e4323d13718aa7b22a400a70535a5b8"
+ },
+ "2026-12-15-ops-floor-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a hand pulling a red cord hanging above a factory assembly line",
+  "made": "2026-12-17",
+  "bytes": 127767,
+  "minutes": 9.2,
+  "sha1": "9822ec30fd0b8861957dfbb7b9c0a534ac0095aa"
+ },
+ "2026-12-15-paycheck-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a thick down pillow on a cushioned leather chair, slowly being plumped",
+  "made": "2026-12-17",
+  "bytes": 97109,
+  "minutes": 9.8,
+  "sha1": "d55631e535077405122c08eed99a9685c1495b10"
+ },
+ "2026-12-15-paycheck-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a small seedling in a terracotta pot, time lapse growing taller",
+  "made": "2026-12-17",
+  "bytes": 103658,
+  "minutes": 9.3,
+  "sha1": "a28dbe2abb480df213ccabfb88c0923bb523f50c"
+ },
+ "2026-12-15-paycheck-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "an old envelope arriving months late through a brass mail slot",
+  "made": "2026-12-17",
+  "bytes": 142579,
+  "minutes": 9.2,
+  "sha1": "3f262044e7ed8157288c427c99b63308f0ac2868"
+ },
+ "2026-12-15-pricing-room-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "three coffee cups in small, medium and large on a cafe counter, the medium nearly as big as the large",
+  "made": "2026-12-17",
+  "bytes": 73095,
+  "minutes": 5.6,
+  "sha1": "0b657edf41fb8d48141382e3547543f565f72270"
+ },
+ "2026-12-15-pricing-room-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a vintage brass cash register drawer sliding open with coins inside",
+  "made": "2026-12-17",
+  "bytes": 99868,
+  "minutes": 4.7,
+  "sha1": "dfa1c541b1bd99ad032361a6eb926779a934f582"
+ },
+ "2026-12-15-pricing-room-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a jeweler's balance scale weighing a single gemstone against small brass weights",
+  "made": "2026-12-17",
+  "bytes": 89194,
+  "minutes": 5.6,
+  "sha1": "6ed475ad187b87e0c3b1cf14bf24306523ab8043"
+ },
+ "2026-12-15-prompt-lab-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a neatly organized welcome folder and a brass key resting on an empty oak office desk, morning light from a tall window",
+  "made": "2026-12-17",
+  "bytes": 74931,
+  "minutes": 4.6,
+  "sha1": "6a9552a68e38f35cc06f1e2b0029c5a4ca590b5b"
+ },
+ "2026-12-15-prompt-lab-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a hand laying three sample fabric swatches beside a tailor's chalk pattern on a cutting table",
+  "made": "2026-12-17",
+  "bytes": 146442,
+  "minutes": 5.7,
+  "sha1": "56ecc2a1e002d2c02b767c3f75cc8390234b9d16"
+ },
+ "2026-12-15-prompt-lab-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "an hourglass with fine white sand falling slowly beside an open notebook and fountain pen",
+  "made": "2026-12-17",
+  "bytes": 101742,
+  "minutes": 7.7,
+  "sha1": "81e04bfe39b0b1dee8936fd36acdb141b7377492"
+ },
+ "2026-12-15-python-bits-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a single conveyor line sorting colored marbles into neat rows",
+  "made": "2026-12-17",
+  "bytes": 314754,
+  "minutes": 6.2,
+  "sha1": "7034e35c106df168fdfc203f8a220b96fc541711"
+ },
+ "2026-12-15-python-bits-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "brass type letters snapping into a printing press frame",
+  "made": "2026-12-17",
+  "bytes": 71033,
+  "minutes": 7.7,
+  "sha1": "5cca4f16a59db66fde8c06522de1976a6f6c6e46"
+ },
+ "2026-12-15-python-bits-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a single empty glass jar on a shelf, then many hands reaching for it",
+  "made": "2026-12-17",
+  "bytes": 72980,
+  "minutes": 7.8,
+  "sha1": "aa28608ed57a7280cb52f096de45fbb8e62cafc3"
+ },
+ "2026-12-15-rent-or-own-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a house key on a ring next to a leaking faucet, a paint bucket and a toolbox",
+  "made": "2026-12-17",
+  "bytes": 115544,
+  "minutes": 7.6,
+  "sha1": "16b54a2a394419d21691aa2b156da8ab1035e7c2"
+ },
+ "2026-12-15-rent-or-own-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a thin trickle of water filling a big glass tank, most of it pouring out a side spout",
+  "made": "2026-12-17",
+  "bytes": 164549,
+  "minutes": 9.2,
+  "sha1": "58649c94e371c2f7f035583d096fdc840c6a3426"
+ },
+ "2026-12-15-rent-or-own-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a moving box half packed with books on the floor of an empty sunlit apartment",
+  "made": "2026-12-17",
+  "bytes": 94640,
+  "minutes": 7.7,
+  "sha1": "a886d20be3c8f6667994ff5418c674e820430a4b"
+ },
+ "2026-12-15-resume-lab-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a measuring tape stretched across a workbench beside a level",
+  "made": "2026-12-17",
+  "bytes": 60605,
+  "minutes": 7.7,
+  "sha1": "f1ab430a90b2176277396c711bdd0290ce02d4cc"
+ },
+ "2026-12-15-resume-lab-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a sand timer with only a few seconds of sand left",
+  "made": "2026-12-17",
+  "bytes": 141959,
+  "minutes": 9.3,
+  "sha1": "42af16485b092032b049e7e57984535e97e2fd1a"
+ },
+ "2026-12-15-resume-lab-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a key sliding perfectly into a matching lock",
+  "made": "2026-12-17",
+  "bytes": 57307,
+  "minutes": 7.6,
+  "sha1": "9e4a9aa565a73ce270eb6f17001ee0ab9a9c972a"
+ },
+ "2026-12-15-roth-ira-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a gardener planting a tiny oak seedling in rich soil, hands only",
+  "made": "2026-12-17",
+  "bytes": 86673,
+  "minutes": 9.3,
+  "sha1": "28360bb03f34658d23b0e7623d05470eca45052c"
+ },
+ "2026-12-15-roth-ira-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "two hands clinking matching ceramic coffee mugs over a wooden table",
+  "made": "2026-12-17",
+  "bytes": 116736,
+  "minutes": 9.2,
+  "sha1": "c8a4033110dc0eeeb24ea917f535e415fa5f3bfc"
+ },
+ "2026-12-15-roth-ira-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a glass jar of coins being tipped so the top layer pours out first",
+  "made": "2026-12-17",
+  "bytes": 100436,
+  "minutes": 9.8,
+  "sha1": "73065d1aba77a9b1f5831175c26f99d48777ae0f"
+ },
+ "2026-12-15-say-it-sharp-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "an arrow striking the center of a target in an archery range",
+  "made": "2026-12-17",
+  "bytes": 74521,
+  "minutes": 9.3,
+  "sha1": "be711032b1010740585a7e971b550a1e6624f903"
+ },
+ "2026-12-15-say-it-sharp-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a sculptor chiseling marble, chips falling away",
+  "made": "2026-12-17",
+  "bytes": 68090,
+  "minutes": 9.0,
+  "sha1": "4d1e7eaebb71e7e70cab73008f2e401b20b961f3"
+ },
+ "2026-12-15-say-it-sharp-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "two coffee cups on a cafe table with steam rising, warm afternoon",
+  "made": "2026-12-17",
+  "bytes": 137234,
+  "minutes": 5.5,
+  "sha1": "db496299d0fc2a8b1d5aea2752e078a3cfbaa936"
+ },
+ "2026-12-15-sheet-logic-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a padlock clicking shut on a small brass box",
+  "made": "2026-12-17",
+  "bytes": 74401,
+  "minutes": 4.7,
+  "sha1": "29b9889b6e52d291cee5bb836190abafd274d87c"
+ },
+ "2026-12-15-sheet-logic-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "an old library card catalog drawer sliding open, cards flipping",
+  "made": "2026-12-17",
+  "bytes": 86891,
+  "minutes": 5.5,
+  "sha1": "5b9ab51d7c3b5a5502e0b018d2193fe1ffc6c080"
+ },
+ "2026-12-15-sheet-logic-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a lazy susan turntable rotating a set of colorful spice jars",
+  "made": "2026-12-17",
+  "bytes": 86920,
+  "minutes": 4.5,
+  "sha1": "8df5aae8fcd97637a1e5cadb147d87fee938180e"
+ },
+ "2026-12-15-sql-60-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a sieve straining pasta over a sink, steam rising",
+  "made": "2026-12-17",
+  "bytes": 176727,
+  "minutes": 5.8,
+  "sha1": "43ec453ac5920e241bbdc0ab3a130238a2019f97"
+ },
+ "2026-12-15-sql-60-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "two sets of puzzle pieces sliding together, some pieces left without a match",
+  "made": "2026-12-17",
+  "bytes": 139250,
+  "minutes": 7.7,
+  "sha1": "99e08ecea41ffbf2e3a576d12a65623199e3f549"
+ },
+ "2026-12-15-sql-60-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "two empty picture frames hanging side by side on a dark wall",
+  "made": "2026-12-17",
+  "bytes": 71706,
+  "minutes": 6.2,
+  "sha1": "ae8157a5e6d81e17c977531f34b29047a3272c7d"
+ },
+ "2026-12-15-stats-sense-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a row of wooden houses of very different sizes along a street at dusk, one mansion towering",
+  "made": "2026-12-17",
+  "bytes": 183986,
+  "minutes": 7.7,
+  "sha1": "f8fed96c5e9fcfb775e8c24a98cd6cdc217bce3b"
+ },
+ "2026-12-15-stats-sense-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "two umbrellas and a melting ice cream cone on a rainy sunny sidewalk",
+  "made": "2026-12-17",
+  "bytes": 254589,
+  "minutes": 7.8,
+  "sha1": "31914a6a715a75c4257eba6655e5c6b3b0ad7017"
+ },
+ "2026-12-15-stats-sense-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a pendulum swinging back toward the center",
+  "made": "2026-12-17",
+  "bytes": 68191,
+  "minutes": 7.7,
+  "sha1": "e44bffc8c6ae855315fb3f0670046f4354066166"
+ },
+ "2026-12-15-supply-chain-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a small ripple in a pond growing into large waves toward the shore",
+  "made": "2026-12-17",
+  "bytes": 354811,
+  "minutes": 9.2,
+  "sha1": "daebcb988309ad6e54dd4669b18c3c0a5ca696ba"
+ },
+ "2026-12-15-supply-chain-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a giant steel shipping container being lifted by a port crane at dusk",
+  "made": "2026-12-17",
+  "bytes": 130942,
+  "minutes": 7.6,
+  "sha1": "cab96abc3bfe442c3ce38ecd00c1061fd01d922c"
+ },
+ "2026-12-15-supply-chain-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a hydraulic press slowly squeezing a metal can",
+  "made": "2026-12-17",
+  "bytes": 108288,
+  "minutes": 7.7,
+  "sha1": "9555871c828da8c4f61fd80dd0e1b187d7c1a17a"
+ },
+ "2026-12-15-tariffs-101-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a stack of shipping crates at a port with a customs stamp being pressed on one",
+  "made": "2026-12-17",
+  "bytes": 120187,
+  "minutes": 9.3,
+  "sha1": "0968c8339709ff2552e833f0388b8aa7ac659036"
+ },
+ "2026-12-15-tariffs-101-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "rows of labeled barcode tags hanging on a warehouse rack, tags blank",
+  "made": "2026-12-17",
+  "bytes": 156286,
+  "minutes": 7.7,
+  "sha1": "0edc6a4d80e6071f188e1ae190938df5cc32c66a"
+ },
+ "2026-12-15-tariffs-101-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "two tug of war ropes pulled tight between two docks",
+  "made": "2026-12-17",
+  "bytes": 139980,
+  "minutes": 9.3,
+  "sha1": "a150e23bc7b1a12dc637eb4ad8cfc9ac4b38aa8a"
+ },
+ "2026-12-15-tax-truths-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a layered cake sliced into horizontal tiers on a marble stand",
+  "made": "2026-12-17",
+  "bytes": 65387,
+  "minutes": 9.2,
+  "sha1": "9bf77bce6d34903b82949deac6310013533204fd"
+ },
+ "2026-12-15-tax-truths-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a pair of scissors cutting a paper receipt in half on a desk",
+  "made": "2026-12-17",
+  "bytes": 118937,
+  "minutes": 10.0,
+  "sha1": "cb5500346e42b284fdd156a298cbb420bef3ea3d"
+ },
+ "2026-12-15-tax-truths-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a ship's wooden steering wheel turning slowly on the bridge of an old sailing boat",
+  "made": "2026-12-17",
+  "bytes": 137890,
+  "minutes": 9.3,
+  "sha1": "e09a87ec5ffb18b40b361a76ec8d523942bd293f"
+ },
+ "2026-12-15-teardown-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "an empty warehouse store aisle with towering steel shelves and pallets of bulk goods",
+  "made": "2026-12-17",
+  "bytes": 305133,
+  "minutes": 9.1,
+  "sha1": "1ed253cb2d804e40c044016cde8168d079c3bfdc"
+ },
+ "2026-12-15-teardown-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a sleek aluminum laptop being opened on a polished wood desk, no logo",
+  "made": "2026-12-17",
+  "bytes": 93226,
+  "minutes": 5.5,
+  "sha1": "31166bdd6c1b06fbbcbf59e41d184d9ebbea6d2d"
+ },
+ "2026-12-15-teardown-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a credit card payment terminal on a shop counter, card being tapped, no text on screen",
+  "made": "2026-12-17",
+  "bytes": 103327,
+  "minutes": 4.8,
+  "sha1": "2f980564f17620ee86f92b27c5926bd481d7c640"
+ },
+ "2026-12-15-unit-econ-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "an old brass balance scale tipping heavily to one side under gold coins",
+  "made": "2026-12-17",
+  "bytes": 86967,
+  "minutes": 5.3,
+  "sha1": "28bc1df539cf5720c960b329ab21849e1d8ef577"
+ },
+ "2026-12-15-unit-econ-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a small sapling in a clay pot growing beside a pile of copper coins",
+  "made": "2026-12-17",
+  "bytes": 83722,
+  "minutes": 4.5,
+  "sha1": "bd23ee1188f7437b57b345975f15da6c9f6bb8f4"
+ },
+ "2026-12-15-unit-econ-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a scoreboard style mechanical counter flipping numbers in a dark room, digits blurred",
+  "made": "2026-12-17",
+  "bytes": 89379,
+  "minutes": 5.9,
+  "sha1": "b694aff84c9807f37c06f27a31f32f2016d4129f"
+ },
+ "2026-12-16-cyber-sense-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a smartphone on a desk connected by a USB cable to a laptop, a progress bar glowing on the laptop screen",
+  "made": "2026-12-17",
+  "bytes": 74522,
+  "minutes": 7.8,
+  "sha1": "49613c212030ca1d3b004bf5dee48b8aacdf2c2f"
+ },
  "2026-12-16-niche-names-01": {
   "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
   "prompt": "rugged military power supply units and green circuit boards on a factory test bench, a technician's gloved hand sliding a unit into a rack",
@@ -23,6 +1063,486 @@
   "minutes": 7.7,
   "sha1": "af107ab7a4279675b60b24600e3a59e24da64d4d"
  },
+ "2026-12-17-agent-shop-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a mail sorting room with letters slid into labeled cubbies, labels blank",
+  "made": "2026-12-17",
+  "bytes": 125026,
+  "minutes": 6.0,
+  "sha1": "5082a80520112c67a40d33c65a4d6d2a0518f2f9"
+ },
+ "2026-12-17-agent-shop-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a mechanic swapping a single wrench in a toolbox, close up",
+  "made": "2026-12-17",
+  "bytes": 140227,
+  "minutes": 7.7,
+  "sha1": "da4a5c71496ff77b7e58ec605e093fc2f822a0d0"
+ },
+ "2026-12-17-ai-at-work-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a mechanical keyboard with keys being pressed rapidly, close up",
+  "made": "2026-12-17",
+  "bytes": 129136,
+  "minutes": 7.8,
+  "sha1": "de933021daf621225bf3a85a7346c7218c8fcde5"
+ },
+ "2026-12-17-ai-at-work-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a relay baton being passed from one hand to another",
+  "made": "2026-12-17",
+  "bytes": 127056,
+  "minutes": 7.8,
+  "sha1": "ca3b7a11d3d428acff6e4e12f9825b52bc5873b7"
+ },
+ "2026-12-17-ai-explained-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a blank sign card held up by a gloved hand, nothing written",
+  "made": "2026-12-17",
+  "bytes": 75819,
+  "minutes": 9.3,
+  "sha1": "f4f784113fc2e73b6a08b4bb333596321f9fa5e2"
+ },
+ "2026-12-17-ai-explained-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "two identical pocket watches side by side, one with a different hand position",
+  "made": "2026-12-17",
+  "bytes": 97718,
+  "minutes": 7.6,
+  "sha1": "862876d3257035176306f4984ab4f91c370a7bf6"
+ },
+ "2026-12-17-ai-today-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a flashlight beam searching through the inside of a dark machine full of wires",
+  "made": "2026-12-17",
+  "bytes": 245481,
+  "minutes": 7.7,
+  "sha1": "3422012afd75b932c5b4f5e84841bfa2172c9dd6"
+ },
+ "2026-12-17-ai-today-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a magnifying glass sweeping across a printed circuit board",
+  "made": "2026-12-17",
+  "bytes": 55604,
+  "minutes": 9.3,
+  "sha1": "92e892cc49bca3d2b4bb6226ae59f7fdcf8f7cc9"
+ },
+ "2026-12-17-automate-it-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a single small key on a large empty key ring",
+  "made": "2026-12-17",
+  "bytes": 79338,
+  "minutes": 7.7,
+  "sha1": "09f037852e9a8daa2f3ed01cbab0197f832323d8"
+ },
+ "2026-12-17-automate-it-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a key cabinet on a workshop wall, its keys being removed one by one",
+  "made": "2026-12-17",
+  "bytes": 82415,
+  "minutes": 9.4,
+  "sha1": "c37fde899e1ff628a9c7434ca90370d5c0cf47d0"
+ },
+ "2026-12-17-biz-wire-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "rows of memory chips on a production tray in a semiconductor plant",
+  "made": "2026-12-17",
+  "bytes": 384633,
+  "minutes": 9.2,
+  "sha1": "bdac69e522b764afb2d6f3d2596a4fe8559fa0d0"
+ },
+ "2026-12-17-biz-wire-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a silicon wafer glinting under clean room lights, held by tweezers",
+  "made": "2026-12-17",
+  "bytes": 77842,
+  "minutes": 9.9,
+  "sha1": "80585ee4a4ad72379e4861352a641b3b91889f07"
+ },
+ "2026-12-17-bonds-101-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a savings jar with a steady drip of coins falling in",
+  "made": "2026-12-17",
+  "bytes": 91705,
+  "minutes": 9.3,
+  "sha1": "ef0fa72d2302ec27f7b611cd1581c1258f835e6f"
+ },
+ "2026-12-17-bonds-101-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "two stacked glass blocks, one fixed and one slowly rising",
+  "made": "2026-12-17",
+  "bytes": 98957,
+  "minutes": 9.2,
+  "sha1": "4b455ba421d657bff741504429e5a94a846fa0c4"
+ },
+ "2026-12-17-bonds-101-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a sealed glass jar of coins with a timer resting on its lid",
+  "made": "2026-12-17",
+  "bytes": 81435,
+  "minutes": 5.4,
+  "sha1": "d8f6cfe773968f446d95c7754d715581dca261d1"
+ },
+ "2026-12-17-brand-lab-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a market stall vendor handing a sample to a new passerby, hands only",
+  "made": "2026-12-17",
+  "bytes": 256590,
+  "minutes": 4.7,
+  "sha1": "8fee010552b9a638aa70eaddffbe6e9b44de4290"
+ },
+ "2026-12-17-brand-lab-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a corner shop's wooden counter with a small bell",
+  "made": "2026-12-17",
+  "bytes": 74201,
+  "minutes": 5.1,
+  "sha1": "0c2dbacb9c495a5a3f915b9a32564917924f4faf"
+ },
+ "2026-12-17-chart-craft-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "two clocks on a wall ticking at different speeds",
+  "made": "2026-12-17",
+  "bytes": 97596,
+  "minutes": 4.5,
+  "sha1": "42f044823d43ca057a3bfa2907b1a12a478b5904"
+ },
+ "2026-12-17-chart-craft-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "two separate clean glass rulers laid side by side on graph paper",
+  "made": "2026-12-17",
+  "bytes": 125874,
+  "minutes": 5.9,
+  "sha1": "145ea4c4cbc1a9397dafd1c2167f87e045c4bc61"
+ },
+ "2026-12-17-cloud-101-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "boxes sliding down a gravity roller conveyor into a cold storage room",
+  "made": "2026-12-17",
+  "bytes": 136366,
+  "minutes": 7.7,
+  "sha1": "60e4c784e7ae6d05aa1d210d6985305b35ac1c65"
+ },
+ "2026-12-17-cloud-101-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a frost covered storage locker in a cold room, a lock on its door",
+  "made": "2026-12-17",
+  "bytes": 110954,
+  "minutes": 6.3,
+  "sha1": "74caaa731a8fbac1430fab388ccee63ffafc51c7"
+ },
+ "2026-12-17-cloud-101-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a deep stone vault with many identical safety deposit boxes",
+  "made": "2026-12-17",
+  "bytes": 213583,
+  "minutes": 7.7,
+  "sha1": "1c7eb539fb9d0ea8d7605b19344a7604f1643d5b"
+ },
+ "2026-12-17-cold-email-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a short handwritten postcard propped on a desk",
+  "made": "2026-12-17",
+  "bytes": 68258,
+  "minutes": 7.8,
+  "sha1": "c2bb3b5cb9357ee6ef77eb51ca3762397920ce9f"
+ },
+ "2026-12-17-cold-email-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "three neat paper envelopes fanned out on a writing desk",
+  "made": "2026-12-17",
+  "bytes": 100766,
+  "minutes": 7.8,
+  "sha1": "be1888e60b3653577f13d5d54a0f79e2a7f4f600"
+ },
+ "2026-12-17-cold-email-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a child's wooden building blocks stacked simply",
+  "made": "2026-12-17",
+  "bytes": 91180,
+  "minutes": 9.2,
+  "sha1": "9e0023bfcba6230ef686b01e5aed7c6576bdb59a"
+ },
+ "2026-12-17-credit-score-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a fresh envelope landing in a mailbox each morning",
+  "made": "2026-12-17",
+  "bytes": 89812,
+  "minutes": 7.7,
+  "sha1": "ddfe783c977db032cbd12ef2e2b9c29b20d500a0"
+ },
+ "2026-12-17-credit-score-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a free sample stand at a market with a hand taking one",
+  "made": "2026-12-17",
+  "bytes": 166199,
+  "minutes": 7.6,
+  "sha1": "31ed2c156fe30abbdb8f4128ea0202b5e3eaf49f"
+ },
+ "2026-12-17-cyber-sense-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a long winding rope ladder hanging against a stone wall",
+  "made": "2026-12-17",
+  "bytes": 166303,
+  "minutes": 9.3,
+  "sha1": "9fd506a0fef94bf378ec520d9376f862fa707504"
+ },
+ "2026-12-17-cyber-sense-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "an old ring of keys being swapped for one long modern key",
+  "made": "2026-12-17",
+  "bytes": 105543,
+  "minutes": 7.7,
+  "sha1": "b0526928c5feb21b89120143f8ee3de3d4bfce06"
+ },
+ "2026-12-17-cyber-sense-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a sieve catching dark stones while sand falls through",
+  "made": "2026-12-17",
+  "bytes": 387140,
+  "minutes": 9.4,
+  "sha1": "a02b8e8cdbdccecb5118181ba82879c692427749"
+ },
+ "2026-12-17-focus-mode-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a hand switching between browser tabs on a laptop, screen blurred",
+  "made": "2026-12-17",
+  "bytes": 96121,
+  "minutes": 9.2,
+  "sha1": "bf29a6708d04ee457c96f013f40d141c512c0427"
+ },
+ "2026-12-17-focus-mode-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a red kitchen timer ticking on a desk next to a closed notebook",
+  "made": "2026-12-17",
+  "bytes": 79189,
+  "minutes": 10.0,
+  "sha1": "eb0639679b77e7023befae8fbf4f15cd5a24a2ef"
+ },
+ "2026-12-17-focus-mode-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a dim desk lamp slowly brightening over a chess board mid game",
+  "made": "2026-12-17",
+  "bytes": 67902,
+  "minutes": 9.3,
+  "sha1": "ae9d64cf9c71a92bef40f6cc200cd1d7391757b2"
+ },
+ "2026-12-17-funnel-math-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a hand peeking under a cake tin before the timer ends",
+  "made": "2026-12-17",
+  "bytes": 148158,
+  "minutes": 9.2,
+  "sha1": "173e55a817c439efc0872b2fb7ff91d1de5ddc64"
+ },
+ "2026-12-17-funnel-math-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a scientist's gloved hand setting two identical petri dishes side by side",
+  "made": "2026-12-17",
+  "bytes": 108242,
+  "minutes": 5.5,
+  "sha1": "b5eb05cab08b11e4232bb3f3529bc85c0a749670"
+ },
+ "2026-12-17-habit-lab-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a light switch on the wall being flipped as someone walks in",
+  "made": "2026-12-17",
+  "bytes": 117661,
+  "minutes": 4.7,
+  "sha1": "5fbad3995b86c3bc6846df8de59a5342a8ce8636"
+ },
+ "2026-12-17-habit-lab-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a running shoe placed by the front door at dawn",
+  "made": "2026-12-17",
+  "bytes": 63143,
+  "minutes": 5.1,
+  "sha1": "3a4555eea9c1afbc4d3871068e7e1b093089cb92"
+ },
+ "2026-12-17-how-it-began-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a paper mill with huge rolls of paper and a river flowing by",
+  "made": "2026-12-17",
+  "bytes": 216756,
+  "minutes": 4.5,
+  "sha1": "055ce955804571f43627c36685c3d125d1ef822a"
+ },
+ "2026-12-17-how-it-began-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "dried fish hanging on wooden racks at a seaside market",
+  "made": "2026-12-17",
+  "bytes": 497898,
+  "minutes": 5.6,
+  "sha1": "ec551a2fb63b985df85d39f5279b715fc0ec3c20"
+ },
+ "2026-12-17-how-web-works-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a stack of fresh newspapers on a doorstep with a dated ribbon",
+  "made": "2026-12-17",
+  "bytes": 176016,
+  "minutes": 7.7,
+  "sha1": "2540c5c625d10c4bcf2c0870ab8ec0fa205c04e8"
+ },
+ "2026-12-17-how-web-works-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a librarian's hand checking a book's stamp card against a shelf",
+  "made": "2026-12-17",
+  "bytes": 124030,
+  "minutes": 6.3,
+  "sha1": "e471a5cbe19bd0d34ca7cd2252b33c05d6ff1bff"
+ },
+ "2026-12-17-how-web-works-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a refrigerator door opening with a hand checking a carton before using it",
+  "made": "2026-12-17",
+  "bytes": 60648,
+  "minutes": 7.8,
+  "sha1": "76dc634ed544dc7a8df7e17d117aeffbab39f474"
+ },
+ "2026-12-17-index-fund-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a heavy bank vault door half open with a velvet rope in front",
+  "made": "2026-12-17",
+  "bytes": 178380,
+  "minutes": 7.8,
+  "sha1": "1ae40f2ecd333011d25b660931417dd2d2f44ec2"
+ },
+ "2026-12-17-macro-101-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a brass pressure gauge needle climbing slowly",
+  "made": "2026-12-17",
+  "bytes": 98725,
+  "minutes": 7.8,
+  "sha1": "027938f60640c58a51871be02d5881a13d915c4f"
+ },
+ "2026-12-17-macro-101-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a hot air balloon drifting down slightly but staying high",
+  "made": "2026-12-17",
+  "bytes": 141847,
+  "minutes": 9.2,
+  "sha1": "b20a61a14f92cdbdf3c77b850062844da16f93a3"
+ },
+ "2026-12-17-markets-close-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a half built wooden house frame on an empty lot under gray skies",
+  "made": "2026-12-17",
+  "bytes": 102815,
+  "minutes": 7.7,
+  "sha1": "3159e57fafccac78ef741c19f7a30d58d61b4f0c"
+ },
+ "2026-12-17-markets-close-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a gas station pump nozzle resting in its holder at dusk",
+  "made": "2026-12-17",
+  "bytes": 224282,
+  "minutes": 7.8,
+  "sha1": "91402bf74792b142b25298a77d42fe00d6ac5d71"
+ },
+ "2026-12-17-markets-close-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a hot air balloon slowly rising over farmland at sunrise",
+  "made": "2026-12-17",
+  "bytes": 117700,
+  "minutes": 9.3,
+  "sha1": "308f328191d30b734482c897074850ef6c274301"
+ },
+ "2026-12-17-mcp-basics-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a single wall socket hub with many cables plugged in, glowing softly",
+  "made": "2026-12-17",
+  "bytes": 84540,
+  "minutes": 7.7,
+  "sha1": "b93145f25d8f5d6a6662d281914a59eb26a91269"
+ },
+ "2026-12-17-mcp-basics-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a tangle of different charger cables replaced by one neat cable",
+  "made": "2026-12-17",
+  "bytes": 112226,
+  "minutes": 9.3,
+  "sha1": "aabed94aa0f8a7707023608bf26f06ce13d8c640"
+ },
+ "2026-12-17-mental-models-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a weathered airplane in a hangar with patched bullet holes in the wings",
+  "made": "2026-12-17",
+  "bytes": 82568,
+  "minutes": 9.2,
+  "sha1": "f55043adbadfe756ff8a00d7deb962b118c7453b"
+ },
+ "2026-12-17-mental-models-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "an old typewriter typing a memo on yellowed paper, no readable words",
+  "made": "2026-12-17",
+  "bytes": 111483,
+  "minutes": 10.0,
+  "sha1": "16f46869858895c6ec34cd64ca3f6f9eef0e220f"
+ },
+ "2026-12-17-moats-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a merry go round spinning faster as more hands push it",
+  "made": "2026-12-17",
+  "bytes": 312525,
+  "minutes": 9.2,
+  "sha1": "9123cecf1fa69cce292b9ff264f8fc5411d7d0d6"
+ },
+ "2026-12-17-model-watch-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a stopwatch on a running track with a hand starting it",
+  "made": "2026-12-17",
+  "bytes": 190203,
+  "minutes": 9.3,
+  "sha1": "1034bcf01abde8518940503285b6979e1104a996"
+ },
+ "2026-12-17-money-history-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a world globe slowly spinning with a gold coin resting on its stand",
+  "made": "2026-12-17",
+  "bytes": 116726,
+  "minutes": 5.4,
+  "sha1": "042f1c9e41ac5cce51cd76c0ecc573ac837c1b9d"
+ },
+ "2026-12-17-money-history-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a single gold coin spinning on a polished wooden table",
+  "made": "2026-12-17",
+  "bytes": 72546,
+  "minutes": 4.8,
+  "sha1": "e92704d2743ac25da3a6c378211623dfc3312e2f"
+ },
+ "2026-12-17-money-mind-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a theater ticket stub and an umbrella on a rainy seat",
+  "made": "2026-12-17",
+  "bytes": 72534,
+  "minutes": 5.0,
+  "sha1": "0013fe1922ff73ee93c3749e3eb07499b481f256"
+ },
+ "2026-12-17-money-mind-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "two travel suitcases at an airport gate, one left behind",
+  "made": "2026-12-17",
+  "bytes": 163226,
+  "minutes": 4.4,
+  "sha1": "081b60c5102390b9586f82487caec63c7476e8f1"
+ },
+ "2026-12-17-negotiate-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "two hands sliding a folded note across a polished meeting table",
+  "made": "2026-12-17",
+  "bytes": 120985,
+  "minutes": 6.1,
+  "sha1": "eb3845cdbcc93b0e28ece0e915996c2090973382"
+ },
+ "2026-12-17-negotiate-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a hand holding a door open halfway, a clock on the wall behind",
+  "made": "2026-12-17",
+  "bytes": 205572,
+  "minutes": 7.7,
+  "sha1": "7914df4f8899d259e6d523d011fa94f573bc23f4"
+ },
  "2026-12-17-niche-names-01": {
   "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
   "prompt": "polished steel hydraulic seismic dampers lined up on a machine shop bench, a technician's gloved hand turning a large damper piston",
@@ -30,5 +1550,317 @@
   "bytes": 114415,
   "minutes": 4.3,
   "sha1": "79210863fe0a77ba0d023b8227edc16fbc23ff93"
+ },
+ "2026-12-17-ops-floor-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a queue of shopping carts lined up at a checkout lane, slowly moving",
+  "made": "2026-12-17",
+  "bytes": 232519,
+  "minutes": 6.3,
+  "sha1": "0f4d6f48b065166c33e62c5fbb1181745d288335"
+ },
+ "2026-12-17-ops-floor-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "two people's shoes waiting in line at a coffee counter",
+  "made": "2026-12-17",
+  "bytes": 84851,
+  "minutes": 7.7,
+  "sha1": "6726a0677309ed4757ec0a61535c0a22b18062a5"
+ },
+ "2026-12-17-paycheck-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a first aid kit open on a bathroom counter beside a small coin jar",
+  "made": "2026-12-17",
+  "bytes": 67351,
+  "minutes": 7.8,
+  "sha1": "d3273e6b524621cd05e2bb2d233f6208a591fe41"
+ },
+ "2026-12-17-paycheck-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a tall glass jar being filled higher with coins than ever before",
+  "made": "2026-12-17",
+  "bytes": 92430,
+  "minutes": 7.8,
+  "sha1": "6c9810592cd42e0ea7e93fd0e52353deba1b2643"
+ },
+ "2026-12-17-paycheck-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a commuter train pulling into a station at sunrise",
+  "made": "2026-12-17",
+  "bytes": 182433,
+  "minutes": 9.2,
+  "sha1": "2203cb46e6fd9f640f0e415f79614b27d833d1e2"
+ },
+ "2026-12-17-pricing-room-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a membership card on a velvet tray beside a heavy shopping cart wheel",
+  "made": "2026-12-17",
+  "bytes": 104086,
+  "minutes": 7.6,
+  "sha1": "a593cbb7795142cf3bdc5317f03064a1d5f8eb75"
+ },
+ "2026-12-17-pricing-room-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a warehouse shelf holding only a few giant bulk packs in neat rows",
+  "made": "2026-12-17",
+  "bytes": 144668,
+  "minutes": 7.9,
+  "sha1": "6068243b47a81ca8f75b91918eed600a94c1bac7"
+ },
+ "2026-12-17-prompt-lab-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a ruler measuring a sheet of paper on a drafting table",
+  "made": "2026-12-17",
+  "bytes": 115192,
+  "minutes": 9.3,
+  "sha1": "de935c039a529d4ac344924d563eac1954c500c4"
+ },
+ "2026-12-17-prompt-lab-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a stack of papers with a question card placed on the very top",
+  "made": "2026-12-17",
+  "bytes": 71865,
+  "minutes": 7.6,
+  "sha1": "3779635ad5dd40cf26bfeb9a7834a2573a224c0f"
+ },
+ "2026-12-17-prompt-lab-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a teacher's hand pointing at a simple chalk diagram on a blackboard, no words",
+  "made": "2026-12-17",
+  "bytes": 91551,
+  "minutes": 9.3,
+  "sha1": "910d788209f9b42c3b72b550bc8d6e3f67febf13"
+ },
+ "2026-12-17-python-bits-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a hand counter clicker tallying marbles dropping into a bowl",
+  "made": "2026-12-17",
+  "bytes": 144798,
+  "minutes": 9.2,
+  "sha1": "3a37b8bfc202f46e45a086d633918a4f6458004e"
+ },
+ "2026-12-17-python-bits-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a stack of open books with three bookmarks sticking out",
+  "made": "2026-12-17",
+  "bytes": 121176,
+  "minutes": 9.8,
+  "sha1": "98f2b863a1e92d14b65dba76da772721c363a40a"
+ },
+ "2026-12-17-rent-or-own-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a front door with a brass knocker on a suburban house",
+  "made": "2026-12-17",
+  "bytes": 104896,
+  "minutes": 9.3,
+  "sha1": "6c3bfe1b8d78c52e9d44f2b9ce1c84c348775963"
+ },
+ "2026-12-17-rent-or-own-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "two house keys on a table, one older and worn, one new",
+  "made": "2026-12-17",
+  "bytes": 105362,
+  "minutes": 9.3,
+  "sha1": "4767e95053ccf886f86bbbc478a4d9d5f3587fa9"
+ },
+ "2026-12-17-rent-or-own-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "new suburban houses under construction with a for sale yard sign, no text",
+  "made": "2026-12-17",
+  "bytes": 137428,
+  "minutes": 5.3,
+  "sha1": "d80a70d50b64f17b67017a249e3452f9e85a2ec5"
+ },
+ "2026-12-17-resume-lab-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a trophy being placed on a shelf next to a work apron",
+  "made": "2026-12-17",
+  "bytes": 107811,
+  "minutes": 4.7,
+  "sha1": "f83286b95ccb369c1e9186659e3fa37223b3b117"
+ },
+ "2026-12-17-resume-lab-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a tailor's hand pinning a suit jacket on a mannequin",
+  "made": "2026-12-17",
+  "bytes": 124311,
+  "minutes": 5.0,
+  "sha1": "95ecc529ff3283e249a846f0398bcaf9aef4cd0a"
+ },
+ "2026-12-17-roth-ira-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a velvet rope barrier at an entrance with a golden post",
+  "made": "2026-12-17",
+  "bytes": 73841,
+  "minutes": 4.5,
+  "sha1": "6500f02cb3209ace85dfe7079bb28baf6a5b1f3c"
+ },
+ "2026-12-17-roth-ira-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a fence post with a measuring mark that stays still as clouds pass",
+  "made": "2026-12-17",
+  "bytes": 66669,
+  "minutes": 6.3,
+  "sha1": "3b6d9b158668b85d666c9a1c0ac5d35b38a388b0"
+ },
+ "2026-12-17-say-it-sharp-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a clear glass of water on a table with sunlight passing through",
+  "made": "2026-12-17",
+  "bytes": 133522,
+  "minutes": 7.7,
+  "sha1": "a69bb85d9b5c6275ac9c7421904e21e6f9940f41"
+ },
+ "2026-12-17-say-it-sharp-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a pair of pruning shears trimming a bonsai tree",
+  "made": "2026-12-17",
+  "bytes": 106543,
+  "minutes": 6.3,
+  "sha1": "48094f677f99ccd5db1043f37b99b402af1b81cc"
+ },
+ "2026-12-17-sheet-logic-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a hand wiping a smudge off a glass panel with a cloth",
+  "made": "2026-12-17",
+  "bytes": 87096,
+  "minutes": 7.8,
+  "sha1": "d924e553cbb4e20c8f4a9ae6af44208e8bc7d4da"
+ },
+ "2026-12-17-sql-60-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a row of stacked coins of different heights with a level ruler resting across the top",
+  "made": "2026-12-17",
+  "bytes": 206246,
+  "minutes": 7.8,
+  "sha1": "6f0f446f08db38b8f08716e80a330f2158a0bccb"
+ },
+ "2026-12-17-sql-60-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a key that doesn't fit, turning in a lock and stopping",
+  "made": "2026-12-17",
+  "bytes": 76056,
+  "minutes": 7.8,
+  "sha1": "48b225c4c32864eff258b4c4b812a09f3530884f"
+ },
+ "2026-12-17-stats-sense-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "two teams of chess pieces, the smaller team winning on each board",
+  "made": "2026-12-17",
+  "bytes": 71544,
+  "minutes": 9.3,
+  "sha1": "38614b9c02fab11f83232ba1603a3f9ff7d04d48"
+ },
+ "2026-12-17-stats-sense-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a university hall with stone arches and tall windows at dusk",
+  "made": "2026-12-17",
+  "bytes": 96445,
+  "minutes": 7.7,
+  "sha1": "d1e53b5d1d461abf86e7418a33c5a2e070f328aa"
+ },
+ "2026-12-17-stats-sense-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "two staircases, each step higher, joining into a lower landing",
+  "made": "2026-12-17",
+  "bytes": 161197,
+  "minutes": 7.8,
+  "sha1": "8f1fa894e2e5011a7124e5f27005be96af8901cb"
+ },
+ "2026-12-17-supply-chain-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "phone memory chips on a tray in a gleaming new factory",
+  "made": "2026-12-17",
+  "bytes": 277205,
+  "minutes": 9.3,
+  "sha1": "33eb635ac83d7819d9c97e8817296d3b52cdbab3"
+ },
+ "2026-12-17-supply-chain-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a single crate being unloaded at an empty factory loading dock that slowly fills with machines",
+  "made": "2026-12-17",
+  "bytes": 304816,
+  "minutes": 7.7,
+  "sha1": "a323ea6a59af3196dc9a43b1bab20be9921a7584"
+ },
+ "2026-12-17-tariffs-101-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a pile of small parcels at a customs counter, a stamp coming down",
+  "made": "2026-12-17",
+  "bytes": 158983,
+  "minutes": 9.4,
+  "sha1": "dffd010677ecbb11699edb08aef7b28e1c904971"
+ },
+ "2026-12-17-tariffs-101-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a small cardboard parcel on a customs inspection table under a lamp",
+  "made": "2026-12-17",
+  "bytes": 88862,
+  "minutes": 9.2,
+  "sha1": "4ebbd52ed3d8ff79c077267d284e636423194c79"
+ },
+ "2026-12-17-tax-truths-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a staircase of stone steps lit by afternoon sun",
+  "made": "2026-12-17",
+  "bytes": 142438,
+  "minutes": 9.9,
+  "sha1": "37df3b825827d861dcfc3027eb765cf644a4fafc"
+ },
+ "2026-12-17-tax-truths-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a large shield standing in front of a pile of coins",
+  "made": "2026-12-17",
+  "bytes": 76787,
+  "minutes": 9.3,
+  "sha1": "cacda1024023fb6136d7373d1b1c63f6d25ef99d"
+ },
+ "2026-12-17-tax-truths-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a child's backpack and lunch box on a kitchen chair, no faces",
+  "made": "2026-12-17",
+  "bytes": 85316,
+  "minutes": 9.3,
+  "sha1": "268067b9fc31f85c145188dd4ec7165b96bbf9a8"
+ },
+ "2026-12-17-teardown-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a long row of shopping carts outside a giant warehouse store at sunrise",
+  "made": "2026-12-17",
+  "bytes": 281604,
+  "minutes": 5.5,
+  "sha1": "e12c5b89ab48265a8e81d45cde67f8c12f2ee443"
+ },
+ "2026-12-17-teardown-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a huge warehouse ceiling with skylights over long aisles",
+  "made": "2026-12-17",
+  "bytes": 194773,
+  "minutes": 4.8,
+  "sha1": "8b9760ed6fe64069bafd4d326ba27d31343d8874"
+ },
+ "2026-12-17-tech-wire-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a broken padlock lying on a conveyor belt in a factory",
+  "made": "2026-12-17",
+  "bytes": 331231,
+  "minutes": 5.2,
+  "sha1": "df500fed8064d0cfac518805ea2e5b61b5b05c39"
+ },
+ "2026-12-17-tech-wire-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a vast new data center building under construction with cranes, work halted",
+  "made": "2026-12-17",
+  "bytes": 139766,
+  "minutes": 4.5,
+  "sha1": "957ce8335cdc5e793258d3939f54018f309c0dfe"
+ },
+ "2026-12-17-unit-econ-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a warehouse store entrance with shoppers' carts returning, shot from low",
+  "made": "2026-12-17",
+  "bytes": 185843,
+  "minutes": 6.1,
+  "sha1": "73514ff544e1e35052d168643acd595a2d69c901"
  }
 }
