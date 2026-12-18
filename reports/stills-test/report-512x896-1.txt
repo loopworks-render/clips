@@ -1,0 +1,4 @@
+stills shard 1 of 1: 1 reels; 4 cores on x86_64; 512x896, 1 steps, 2 per shot
+model loaded in 22s
+test: 12 stills, 620 KB
+made 12 stills, 24.6s each on average
