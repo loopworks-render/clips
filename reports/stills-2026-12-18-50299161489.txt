@@ -1,0 +1,398 @@
+317 reels got stills
+
+stills shard 1 of 20: 16 reels; 4 cores on x86_64; 512x896, 1 steps, 2 per shot
+model loaded in 0s
+2026-12-18-markets-close-02: 8 stills, strip 318 KB
+2026-12-18-tariffs-101-01: 8 stills, strip 268 KB
+2026-12-18-negotiate-01: 8 stills, strip 175 KB
+2026-12-18-interview-prep-01: 10 stills, strip 259 KB
+2026-12-18-agent-shop-01: 8 stills, strip 278 KB
+2026-12-17-stats-sense-03: 10 stills, strip 283 KB
+2026-12-17-pricing-room-02: 8 stills, strip 414 KB
+2026-12-17-markets-close-02: 12 stills, strip 410 KB
+2026-12-17-credit-score-02: 8 stills, strip 152 KB
+2026-12-17-ai-today-01: 8 stills, strip 296 KB
+2026-12-15-supply-chain-03: 12 stills, strip 384 KB
+2026-12-15-resume-lab-01: 8 stills, strip 230 KB
+2026-12-15-negotiate-02: 8 stills, strip 203 KB
+2026-12-15-macro-101-03: 8 stills, strip 411 KB
+2026-12-15-funnel-math-01: 10 stills, strip 346 KB
+2026-12-15-brand-lab-02: 10 stills, strip 321 KB
+made 144 stills, 23.6s each on average
+
+stills shard 2 of 20: 16 reels; 4 cores on x86_64; 512x896, 1 steps, 2 per shot
+model loaded in 1s
+2026-12-18-biz-wire-01: 10 stills, strip 267 KB
+2026-12-18-money-mind-02: 8 stills, strip 240 KB
+2026-12-18-ops-floor-01: 12 stills, strip 369 KB
+2026-12-18-negotiate-02: 10 stills, strip 291 KB
+2026-12-18-pricing-room-02: 10 stills, strip 374 KB
+2026-12-17-stats-sense-02: 8 stills, strip 293 KB
+2026-12-17-pricing-room-01: 8 stills, strip 281 KB
+2026-12-17-markets-close-01: 8 stills, strip 266 KB
+2026-12-17-credit-score-01: 10 stills, strip 300 KB
+2026-12-17-ai-explained-02: 8 stills, strip 317 KB
+2026-12-15-supply-chain-02: 10 stills, strip 350 KB
+2026-12-15-rent-or-own-03: 8 stills, strip 256 KB
+2026-12-15-negotiate-01: 8 stills, strip 182 KB
+2026-12-15-macro-101-02: 8 stills, strip 318 KB
+2026-12-15-focus-mode-03: 8 stills, strip 309 KB
+2026-12-15-brand-lab-01: 8 stills, strip 261 KB
+made 142 stills, 34.7s each on average
+
+stills shard 11 of 20: 16 reels; 4 cores on x86_64; 512x896, 1 steps, 2 per shot
+model loaded in 1s
+2026-12-18-say-it-sharp-02: 10 stills, strip 207 KB
+2026-12-18-index-fund-01: 8 stills, strip 420 KB
+2026-12-18-niche-names-02: 10 stills, strip 358 KB
+2026-12-18-niche-names-03: 8 stills, strip 292 KB
+2026-12-17-tech-wire-01: 12 stills, strip 290 KB
+2026-12-17-resume-lab-02: 10 stills, strip 298 KB
+2026-12-17-money-mind-01: 10 stills, strip 332 KB
+2026-12-17-habit-lab-02: 8 stills, strip 228 KB
+2026-12-17-brand-lab-02: 8 stills, strip 198 KB
+2026-12-15-unit-econ-01: 8 stills, strip 316 KB
+2026-12-15-sheet-logic-02: 10 stills, strip 346 KB
+2026-12-15-pricing-room-03: 8 stills, strip 287 KB
+2026-12-15-model-watch-01: 8 stills, strip 236 KB
+2026-12-15-how-web-works-02: 8 stills, strip 228 KB
+2026-12-15-cold-email-03: 10 stills, strip 205 KB
+2026-12-15-ai-explained-01: 8 stills, strip 196 KB
+made 144 stills, 34.8s each on average
+
+stills shard 12 of 20: 16 reels; 4 cores on x86_64; 512x896, 1 steps, 2 per shot
+model loaded in 1s
+2026-12-18-moats-01: 12 stills, strip 426 KB
+2026-12-18-credit-score-01: 10 stills, strip 406 KB
+2026-12-18-roth-ira-02: 10 stills, strip 360 KB
+2026-12-18-chart-craft-01: 8 stills, strip 287 KB
+2026-12-17-teardown-02: 12 stills, strip 558 KB
+2026-12-17-resume-lab-01: 8 stills, strip 179 KB
+2026-12-17-money-history-02: 8 stills, strip 256 KB
+2026-12-17-habit-lab-01: 8 stills, strip 312 KB
+2026-12-17-brand-lab-01: 8 stills, strip 346 KB
+2026-12-15-teardown-03: 8 stills, strip 282 KB
+2026-12-15-sheet-logic-01: 12 stills, strip 438 KB
+2026-12-15-pricing-room-02: 8 stills, strip 201 KB
+2026-12-15-moats-03: 10 stills, strip 622 KB
+2026-12-15-how-web-works-01: 12 stills, strip 468 KB
+2026-12-15-cold-email-02: 8 stills, strip 248 KB
+2026-12-15-ai-at-work-03: 8 stills, strip 179 KB
+made 150 stills, 34.6s each on average
+
+stills shard 13 of 20: 16 reels; 4 cores on x86_64; 512x896, 1 steps, 2 per shot
+model loaded in 1s
+2026-12-18-how-web-works-01: 12 stills, strip 399 KB
+2026-12-18-sql-60-01: 8 stills, strip 244 KB
+2026-12-18-macro-101-02: 8 stills, strip 368 KB
+2026-12-18-ai-explained-01: 8 stills, strip 307 KB
+2026-12-17-teardown-01: 8 stills, strip 348 KB
+2026-12-17-rent-or-own-03: 8 stills, strip 205 KB
+2026-12-17-money-history-01: 12 stills, strip 509 KB
+2026-12-17-funnel-math-02: 8 stills, strip 269 KB
+2026-12-17-bonds-101-03: 8 stills, strip 249 KB
+2026-12-15-teardown-02: 8 stills, strip 257 KB
+2026-12-15-say-it-sharp-03: 10 stills, strip 242 KB
+2026-12-15-pricing-room-01: 10 stills, strip 346 KB
+2026-12-15-moats-02: 8 stills, strip 292 KB
+2026-12-15-how-it-began-03: 10 stills, strip 391 KB
+2026-12-15-cold-email-01: 8 stills, strip 286 KB
+2026-12-15-ai-at-work-02: 8 stills, strip 264 KB
+made 142 stills, 20.7s each on average
+
+stills shard 14 of 20: 16 reels; 4 cores on x86_64; 512x896, 1 steps, 2 per shot
+model loaded in 1s
+2026-12-18-funnel-math-01: 12 stills, strip 534 KB
+2026-12-18-model-watch-02: 10 stills, strip 288 KB
+2026-12-18-model-watch-01: 8 stills, strip 249 KB
+2026-12-18-rent-or-own-01: 12 stills, strip 326 KB
+2026-12-17-tax-truths-03: 8 stills, strip 280 KB
+2026-12-17-rent-or-own-02: 8 stills, strip 455 KB
+2026-12-17-model-watch-01: 8 stills, strip 227 KB
+2026-12-17-funnel-math-01: 10 stills, strip 301 KB
+2026-12-17-bonds-101-02: 12 stills, strip 405 KB
+2026-12-15-teardown-01: 8 stills, strip 361 KB
+2026-12-15-say-it-sharp-02: 8 stills, strip 263 KB
+2026-12-15-paycheck-03: 8 stills, strip 240 KB
+2026-12-15-moats-01: 8 stills, strip 285 KB
+2026-12-15-how-it-began-02: 10 stills, strip 354 KB
+2026-12-15-cloud-101-03: 12 stills, strip 498 KB
+2026-12-15-ai-at-work-01: 8 stills, strip 201 KB
+made 150 stills, 42.0s each on average
+
+stills shard 15 of 20: 16 reels; 4 cores on x86_64; 512x896, 1 steps, 2 per shot
+model loaded in 1s
+2026-12-18-paycheck-01: 8 stills, strip 206 KB
+2026-12-18-tax-truths-02: 8 stills, strip 300 KB
+2026-12-18-interview-prep-02: 8 stills, strip 295 KB
+2026-12-18-money-history-01: 12 stills, strip 299 KB
+2026-12-17-tax-truths-02: 8 stills, strip 295 KB
+2026-12-17-rent-or-own-01: 8 stills, strip 286 KB
+2026-12-17-moats-01: 12 stills, strip 453 KB
+2026-12-17-focus-mode-03: 8 stills, strip 184 KB
+2026-12-17-bonds-101-01: 8 stills, strip 305 KB
+2026-12-15-tax-truths-03: 8 stills, strip 249 KB
+2026-12-15-say-it-sharp-01: 10 stills, strip 351 KB
+2026-12-15-paycheck-02: 10 stills, strip 340 KB
+2026-12-15-mental-models-03: 8 stills, strip 258 KB
+2026-12-15-how-it-began-01: 10 stills, strip 429 KB
+2026-12-15-cloud-101-02: 8 stills, strip 283 KB
+2026-12-15-agent-shop-03: 10 stills, strip 295 KB
+made 144 stills, 21.2s each on average
+
+stills shard 16 of 20: 16 reels; 4 cores on x86_64; 512x896, 1 steps, 2 per shot
+model loaded in 1s
+2026-12-18-moats-02: 8 stills, strip 290 KB
+2026-12-18-mcp-basics-01: 10 stills, strip 250 KB
+2026-12-18-say-it-sharp-01: 8 stills, strip 268 KB
+2026-12-18-pricing-room-01: 8 stills, strip 292 KB
+2026-12-17-tax-truths-01: 12 stills, strip 453 KB
+2026-12-17-python-bits-02: 10 stills, strip 448 KB
+2026-12-17-mental-models-02: 12 stills, strip 391 KB
+2026-12-17-focus-mode-02: 8 stills, strip 234 KB
+2026-12-17-biz-wire-02: 8 stills, strip 366 KB
+2026-12-15-tax-truths-02: 8 stills, strip 180 KB
+2026-12-15-roth-ira-03: 10 stills, strip 440 KB
+2026-12-15-paycheck-01: 10 stills, strip 263 KB
+2026-12-15-mental-models-02: 12 stills, strip 441 KB
+2026-12-15-habit-lab-03: 8 stills, strip 201 KB
+2026-12-15-cloud-101-01: 8 stills, strip 298 KB
+2026-12-15-agent-shop-02: 10 stills, strip 299 KB
+made 150 stills, 34.8s each on average
+
+stills shard 17 of 20: 16 reels; 4 cores on x86_64; 512x896, 1 steps, 2 per shot
+model loaded in 1s
+2026-12-18-mental-models-01: 8 stills, strip 282 KB
+2026-12-18-roth-ira-01: 8 stills, strip 217 KB
+2026-12-18-how-it-began-01: 12 stills, strip 458 KB
+2026-12-18-prompt-lab-02: 8 stills, strip 204 KB
+2026-12-17-tariffs-101-02: 8 stills, strip 226 KB
+2026-12-17-python-bits-01: 8 stills, strip 366 KB
+2026-12-17-mental-models-01: 10 stills, strip 281 KB
+2026-12-17-focus-mode-01: 8 stills, strip 221 KB
+2026-12-17-biz-wire-01: 8 stills, strip 362 KB
+2026-12-15-tax-truths-01: 8 stills, strip 338 KB
+2026-12-15-roth-ira-02: 8 stills, strip 205 KB
+2026-12-15-ops-floor-03: 10 stills, strip 379 KB
+2026-12-15-mental-models-01: 8 stills, strip 299 KB
+2026-12-15-habit-lab-02: 8 stills, strip 301 KB
+2026-12-15-chart-craft-03: 8 stills, strip 327 KB
+2026-12-15-agent-shop-01: 10 stills, strip 360 KB
+made 138 stills, 42.0s each on average
+
+stills shard 18 of 20: 15 reels; 4 cores on x86_64; 512x896, 1 steps, 2 per shot
+model loaded in 1s
+2026-12-18-automate-it-01: 10 stills, strip 356 KB
+2026-12-18-stats-sense-01: 8 stills, strip 126 KB
+2026-12-18-cold-email-01: 8 stills, strip 162 KB
+2026-12-18-automate-it-02: 8 stills, strip 328 KB
+2026-12-17-tariffs-101-01: 12 stills, strip 493 KB
+2026-12-17-prompt-lab-03: 8 stills, strip 252 KB
+2026-12-17-mcp-basics-02: 8 stills, strip 352 KB
+2026-12-17-cyber-sense-03: 12 stills, strip 477 KB
+2026-12-17-automate-it-02: 8 stills, strip 228 KB
+2026-12-15-tariffs-101-03: 10 stills, strip 404 KB
+2026-12-15-roth-ira-01: 8 stills, strip 350 KB
+2026-12-15-ops-floor-02: 8 stills, strip 287 KB
+2026-12-15-mcp-basics-03: 10 stills, strip 323 KB
+2026-12-15-habit-lab-01: 8 stills, strip 199 KB
+2026-12-15-chart-craft-02: 8 stills, strip 325 KB
+made 134 stills, 21.3s each on average
+
+stills shard 19 of 20: 15 reels; 4 cores on x86_64; 512x896, 1 steps, 2 per shot
+model loaded in 1s
+2026-12-18-unit-econ-02: 8 stills, strip 289 KB
+2026-12-18-niche-names-05: 8 stills, strip 231 KB
+2026-12-18-how-web-works-02: 8 stills, strip 235 KB
+2026-12-18-macro-101-01: 10 stills, strip 296 KB
+2026-12-17-supply-chain-02: 12 stills, strip 394 KB
+2026-12-17-prompt-lab-02: 8 stills, strip 233 KB
+2026-12-17-mcp-basics-01: 8 stills, strip 337 KB
+2026-12-17-cyber-sense-02: 10 stills, strip 340 KB
+2026-12-17-automate-it-01: 12 stills, strip 303 KB
+2026-12-15-tariffs-101-02: 10 stills, strip 379 KB
+2026-12-15-resume-lab-03: 10 stills, strip 297 KB
+2026-12-15-ops-floor-01: 8 stills, strip 320 KB
+2026-12-15-mcp-basics-02: 10 stills, strip 374 KB
+2026-12-15-funnel-math-03: 8 stills, strip 246 KB
+2026-12-15-chart-craft-01: 8 stills, strip 244 KB
+made 138 stills, 23.8s each on average
+
+stills shard 20 of 20: 15 reels; 4 cores on x86_64; 512x896, 1 steps, 2 per shot
+model loaded in 1s
+2026-12-18-focus-mode-01: 10 stills, strip 277 KB
+2026-12-18-unit-econ-01: 8 stills, strip 235 KB
+2026-12-18-habit-lab-02: 12 stills, strip 400 KB
+2026-12-18-ai-at-work-01: 8 stills, strip 241 KB
+2026-12-17-supply-chain-01: 10 stills, strip 375 KB
+2026-12-17-prompt-lab-01: 8 stills, strip 207 KB
+2026-12-17-markets-close-03: 8 stills, strip 225 KB
+2026-12-17-cyber-sense-01: 8 stills, strip 235 KB
+2026-12-17-ai-today-02: 8 stills, strip 292 KB
+2026-12-15-tariffs-101-01: 8 stills, strip 307 KB
+2026-12-15-resume-lab-02: 8 stills, strip 178 KB
+2026-12-15-negotiate-03: 10 stills, strip 271 KB
+2026-12-15-mcp-basics-01: 8 stills, strip 366 KB
+2026-12-15-funnel-math-02: 8 stills, strip 251 KB
+2026-12-15-brand-lab-03: 8 stills, strip 294 KB
+made 130 stills, 20.3s each on average
+
+stills shard 3 of 20: 16 reels; 4 cores on x86_64; 512x896, 1 steps, 2 per shot
+model loaded in 1s
+2026-12-18-tech-wire-01: 12 stills, strip 516 KB
+2026-12-18-python-bits-01: 8 stills, strip 249 KB
+2026-12-18-teardown-01: 8 stills, strip 297 KB
+2026-12-18-ops-floor-02: 10 stills, strip 408 KB
+2026-12-18-tax-truths-01: 8 stills, strip 229 KB
+2026-12-17-stats-sense-01: 10 stills, strip 327 KB
+2026-12-17-paycheck-03: 8 stills, strip 267 KB
+2026-12-17-macro-101-02: 8 stills, strip 306 KB
+2026-12-17-cold-email-03: 12 stills, strip 281 KB
+2026-12-17-ai-explained-01: 8 stills, strip 201 KB
+2026-12-15-supply-chain-01: 10 stills, strip 390 KB
+2026-12-15-rent-or-own-02: 10 stills, strip 316 KB
+2026-12-15-money-mind-03: 8 stills, strip 277 KB
+2026-12-15-macro-101-01: 10 stills, strip 405 KB
+2026-12-15-focus-mode-02: 10 stills, strip 286 KB
+2026-12-15-bonds-101-03: 8 stills, strip 256 KB
+made 148 stills, 34.8s each on average
+
+stills shard 4 of 20: 16 reels; 4 cores on x86_64; 512x896, 1 steps, 2 per shot
+model loaded in 1s
+2026-12-18-ai-today-03: 8 stills, strip 244 KB
+2026-12-18-bonds-101-01: 8 stills, strip 179 KB
+2026-12-18-focus-mode-02: 8 stills, strip 261 KB
+2026-12-18-ai-at-work-02: 8 stills, strip 289 KB
+2026-12-18-agent-shop-02: 12 stills, strip 279 KB
+2026-12-17-sql-60-02: 8 stills, strip 243 KB
+2026-12-17-paycheck-02: 12 stills, strip 376 KB
+2026-12-17-macro-101-01: 12 stills, strip 437 KB
+2026-12-17-cold-email-02: 10 stills, strip 305 KB
+2026-12-17-ai-at-work-02: 8 stills, strip 289 KB
+2026-12-15-stats-sense-03: 10 stills, strip 224 KB
+2026-12-15-rent-or-own-01: 8 stills, strip 199 KB
+2026-12-15-money-mind-02: 8 stills, strip 284 KB
+2026-12-15-interview-prep-03: 8 stills, strip 211 KB
+2026-12-15-focus-mode-01: 10 stills, strip 286 KB
+2026-12-15-bonds-101-02: 10 stills, strip 403 KB
+made 148 stills, 34.7s each on average
+
+stills shard 5 of 20: 16 reels; 4 cores on x86_64; 512x896, 1 steps, 2 per shot
+model loaded in 1s
+2026-12-18-biz-wire-02: 8 stills, strip 438 KB
+2026-12-18-paycheck-02: 10 stills, strip 226 KB
+2026-12-18-ai-explained-02: 12 stills, strip 403 KB
+2026-12-18-index-fund-02: 8 stills, strip 345 KB
+2026-12-16-niche-names-01: 8 stills, strip 282 KB
+2026-12-17-sql-60-01: 8 stills, strip 303 KB
+2026-12-17-paycheck-01: 8 stills, strip 283 KB
+2026-12-17-index-fund-01: 8 stills, strip 295 KB
+2026-12-17-cold-email-01: 8 stills, strip 150 KB
+2026-12-17-ai-at-work-01: 8 stills, strip 290 KB
+2026-12-15-stats-sense-02: 8 stills, strip 173 KB
+2026-12-15-python-bits-03: 8 stills, strip 231 KB
+2026-12-15-money-mind-01: 8 stills, strip 270 KB
+2026-12-15-interview-prep-02: 8 stills, strip 255 KB
+2026-12-15-cyber-sense-03: 10 stills, strip 281 KB
+2026-12-15-bonds-101-01: 10 stills, strip 335 KB
+made 138 stills, 20.6s each on average
+
+stills shard 6 of 20: 16 reels; 4 cores on x86_64; 512x896, 1 steps, 2 per shot
+model loaded in 1s
+2026-12-18-tech-wire-02: 8 stills, strip 231 KB
+2026-12-18-supply-chain-01: 12 stills, strip 369 KB
+2026-12-18-prompt-lab-01: 8 stills, strip 314 KB
+2026-12-18-habit-lab-01: 8 stills, strip 179 KB
+2026-12-16-niche-names-02: 12 stills, strip 310 KB
+2026-12-17-sheet-logic-01: 8 stills, strip 262 KB
+2026-12-17-ops-floor-02: 8 stills, strip 230 KB
+2026-12-17-how-web-works-03: 8 stills, strip 192 KB
+2026-12-17-cloud-101-03: 10 stills, strip 382 KB
+2026-12-17-agent-shop-02: 10 stills, strip 311 KB
+2026-12-15-stats-sense-01: 8 stills, strip 297 KB
+2026-12-15-python-bits-02: 8 stills, strip 215 KB
+2026-12-15-money-history-03: 8 stills, strip 312 KB
+2026-12-15-interview-prep-01: 10 stills, strip 292 KB
+2026-12-15-cyber-sense-02: 8 stills, strip 282 KB
+2026-12-15-automate-it-03: 10 stills, strip 302 KB
+made 144 stills, 34.5s each on average
+
+stills shard 7 of 20: 16 reels; 4 cores on x86_64; 512x896, 1 steps, 2 per shot
+model loaded in 0s
+2026-12-18-ai-today-02: 8 stills, strip 316 KB
+2026-12-18-brand-lab-01: 8 stills, strip 437 KB
+2026-12-18-resume-lab-01: 8 stills, strip 227 KB
+2026-12-18-mcp-basics-02: 8 stills, strip 182 KB
+2026-12-16-niche-names-03: 10 stills, strip 331 KB
+2026-12-17-say-it-sharp-02: 10 stills, strip 219 KB
+2026-12-17-ops-floor-01: 12 stills, strip 468 KB
+2026-12-17-how-web-works-02: 12 stills, strip 336 KB
+2026-12-17-cloud-101-02: 12 stills, strip 380 KB
+2026-12-17-agent-shop-01: 12 stills, strip 411 KB
+2026-12-15-sql-60-03: 8 stills, strip 202 KB
+2026-12-15-python-bits-01: 10 stills, strip 386 KB
+2026-12-15-money-history-02: 10 stills, strip 386 KB
+2026-12-15-index-fund-03: 8 stills, strip 321 KB
+2026-12-15-cyber-sense-01: 8 stills, strip 199 KB
+2026-12-15-automate-it-02: 8 stills, strip 247 KB
+made 152 stills, 22.9s each on average
+
+stills shard 8 of 20: 16 reels; 4 cores on x86_64; 512x896, 1 steps, 2 per shot
+model loaded in 1s
+2026-12-18-markets-close-01: 12 stills, strip 325 KB
+2026-12-18-funnel-math-02: 8 stills, strip 337 KB
+2026-12-18-niche-names-04: 10 stills, strip 405 KB
+2026-12-18-niche-names-01: 10 stills, strip 400 KB
+2026-12-17-niche-names-01: 12 stills, strip 407 KB
+2026-12-17-say-it-sharp-01: 8 stills, strip 255 KB
+2026-12-17-negotiate-02: 12 stills, strip 304 KB
+2026-12-17-how-web-works-01: 12 stills, strip 410 KB
+2026-12-17-cloud-101-01: 12 stills, strip 351 KB
+2026-12-16-cyber-sense-01: 10 stills, strip 334 KB
+2026-12-15-sql-60-02: 8 stills, strip 335 KB
+2026-12-15-prompt-lab-03: 12 stills, strip 364 KB
+2026-12-15-money-history-01: 10 stills, strip 387 KB
+2026-12-15-index-fund-02: 8 stills, strip 269 KB
+2026-12-15-credit-score-03: 10 stills, strip 215 KB
+2026-12-15-automate-it-01: 8 stills, strip 293 KB
+made 162 stills, 21.0s each on average
+
+stills shard 9 of 20: 16 reels; 4 cores on x86_64; 512x896, 1 steps, 2 per shot
+model loaded in 1s
+2026-12-18-bonds-101-02: 10 stills, strip 394 KB
+2026-12-18-cyber-sense-02: 8 stills, strip 203 KB
+2026-12-18-cold-email-02: 8 stills, strip 166 KB
+2026-12-18-money-mind-01: 8 stills, strip 231 KB
+2026-12-17-unit-econ-01: 8 stills, strip 295 KB
+2026-12-17-roth-ira-02: 8 stills, strip 178 KB
+2026-12-17-negotiate-01: 8 stills, strip 162 KB
+2026-12-17-how-it-began-02: 10 stills, strip 483 KB
+2026-12-17-chart-craft-02: 8 stills, strip 290 KB
+2026-12-15-unit-econ-03: 8 stills, strip 383 KB
+2026-12-15-sql-60-01: 8 stills, strip 405 KB
+2026-12-15-prompt-lab-02: 8 stills, strip 225 KB
+2026-12-15-model-watch-03: 8 stills, strip 252 KB
+2026-12-15-index-fund-01: 8 stills, strip 435 KB
+2026-12-15-credit-score-02: 8 stills, strip 225 KB
+2026-12-15-ai-explained-03: 12 stills, strip 435 KB
+made 136 stills, 34.7s each on average
+
+stills shard 10 of 20: 16 reels; 4 cores on x86_64; 512x896, 1 steps, 2 per shot
+model loaded in 0s
+2026-12-18-ai-today-01: 8 stills, strip 275 KB
+2026-12-18-cloud-101-01: 8 stills, strip 239 KB
+2026-12-18-teardown-02: 8 stills, strip 354 KB
+2026-12-18-cyber-sense-01: 10 stills, strip 325 KB
+2026-12-17-tech-wire-02: 8 stills, strip 326 KB
+2026-12-17-roth-ira-01: 8 stills, strip 186 KB
+2026-12-17-money-mind-02: 8 stills, strip 263 KB
+2026-12-17-how-it-began-01: 12 stills, strip 394 KB
+2026-12-17-chart-craft-01: 8 stills, strip 206 KB
+2026-12-15-unit-econ-02: 10 stills, strip 306 KB
+2026-12-15-sheet-logic-03: 10 stills, strip 387 KB
+2026-12-15-prompt-lab-01: 8 stills, strip 280 KB
+2026-12-15-model-watch-02: 10 stills, strip 224 KB
+2026-12-15-how-web-works-03: 10 stills, strip 371 KB
+2026-12-15-credit-score-01: 8 stills, strip 315 KB
+2026-12-15-ai-explained-02: 8 stills, strip 328 KB
+made 142 stills, 34.7s each on average
