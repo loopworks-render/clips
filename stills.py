@@ -16,8 +16,9 @@ BUDGET_MIN = float(os.environ.get("BUDGET_MIN", "320"))
 ONLY = [s for s in os.environ.get("ONLY", "").split(",") if s]
 TEST = os.environ.get("TEST") == "1"
 VARIANTS = int(os.environ.get("VARIANTS", "2"))
-W, H = int(os.environ.get("W", "576")), int(os.environ.get("H", "1024"))
-STEPS = int(os.environ.get("STEPS", "2"))
+W, H = int(os.environ.get("W", "512")), int(os.environ.get("H", "896"))
+STEPS = int(os.environ.get("STEPS", "1"))
+TW, TH = 480, 840
 STYLE = ("cinematic still, shot on 35mm, photoreal, dramatic single key light from the left, deep shadows, "
          "rich contrast, shallow depth of field, no text, no words, no letters, no logos, no watermark")
 NEG = "text, words, letters, caption, logo, watermark, signature, blurry, deformed hands, extra fingers, cartoon, illustration"
@@ -84,8 +85,16 @@ def main():
                 n_img += 1
                 t_img += dt_
             files.append(row)
-        part[rid] = files
-        log(f"{rid}: {sum(len(r) for r in files)} stills, {sum((d / f).stat().st_size for r in files for f in r) // 1024} KB")
+        # One strip image per reel (fewer files to serve): every still side by side, beat by beat.
+        from PIL import Image
+        tiles = [Image.open(d / f).convert("RGB").resize((TW, TH), Image.LANCZOS) for r in files for f in r]
+        strip = Image.new("RGB", (TW * len(tiles), TH))
+        for i, t in enumerate(tiles):
+            strip.paste(t, (i * TW, 0))
+        (OUT / "e").mkdir(exist_ok=True)
+        strip.save(OUT / "e" / f"{rid}.webp", "WEBP", quality=64, method=5)
+        part[rid] = {"b": [len(r) for r in files], "w": TW, "h": TH}
+        log(f"{rid}: {len(tiles)} stills, strip {(OUT / 'e' / f'{rid}.webp').stat().st_size // 1024} KB")
     (OUT / "stills-part.json").write_text(json.dumps(part) + "\n")
     if n_img:
         log(f"made {n_img} stills, {t_img / n_img:.1f}s each on average")

@@ -1,0 +1,131 @@
+name: stills
+
+# B-roll stills for every reel's beats. Weeknights only: 3:30 AM New York, Monday to Friday. Nothing on Saturday or Sunday.
+on:
+  schedule:
+    - cron: '30 8 * * 1-5'
+  workflow_dispatch:
+    inputs:
+      shards:
+        description: 'Parallel jobs (1 to 20)'
+        default: '20'
+      only:
+        description: 'Reel ids, comma separated (optional)'
+        default: ''
+
+concurrency:
+  group: stills
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      todo: ${{ steps.plan.outputs.todo }}
+      shards: ${{ steps.plan.outputs.shards }}
+      matrix: ${{ steps.plan.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: plan
+        env:
+          SHARDS_IN: ${{ github.event.inputs.shards || '20' }}
+          ONLY: ${{ github.event.inputs.only || '' }}
+        run: |
+          python3 - <<'PY'
+          import json, os
+          q = json.load(open('queue.json'))
+          have = json.load(open('stills.json')) if os.path.exists('stills.json') else {}
+          only = [s for s in os.environ['ONLY'].split(',') if s]
+          todo = [i for i in q['items'] if i.get('shots') and i['id'] not in have and (not only or i['id'] in only)]
+          shards = max(1, min(20, int(os.environ['SHARDS_IN'] or 20), len(todo)))
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              f.write(f"todo={len(todo)}\nshards={shards}\nmatrix={json.dumps(list(range(shards)))}\n")
+          print(f"{len(todo)} reels need stills, across {shards} jobs")
+          PY
+
+  render:
+    needs: plan
+    if: needs.plan.outputs.todo != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        shard: ${{ fromJson(needs.plan.outputs.matrix) }}
+    name: stills ${{ matrix.shard }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Cache model weights
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-sd-turbo-v1
+      - name: Install
+        run: |
+          pip install -q torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q diffusers==0.31.0 transformers==4.46.3 accelerate==1.1.1 safetensors==0.4.5 huggingface_hub==0.26.2 pillow
+      - name: Render
+        env:
+          SHARD: ${{ matrix.shard }}
+          SHARDS: ${{ needs.plan.outputs.shards }}
+          ONLY: ${{ github.event.inputs.only || '' }}
+          BUDGET_MIN: '320'
+        run: python stills.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: stills-${{ matrix.shard }}
+          path: |
+            out/e/
+            out/stills-part.json
+            out/stills-report.txt
+          if-no-files-found: warn
+
+  collect:
+    needs: [plan, render]
+    if: always() && needs.plan.outputs.todo != '0'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: parts
+          pattern: stills-*
+      - name: Merge and commit
+        run: |
+          mkdir -p edit reports
+          python3 - <<'PY'
+          import glob, json, os, shutil, datetime
+          have = json.load(open('stills.json')) if os.path.exists('stills.json') else {}
+          n = 0
+          rep = []
+          for d in sorted(glob.glob('parts/stills-*')):
+              p = os.path.join(d, 'stills-part.json')
+              if os.path.exists(p):
+                  part = json.load(open(p))
+                  for rid, v in part.items():
+                      src = os.path.join(d, 'e', rid + '.webp')
+                      if os.path.exists(src):
+                          shutil.copy(src, os.path.join('edit', rid + '.webp'))
+                          have[rid] = v
+                          n += 1
+              r = os.path.join(d, 'stills-report.txt')
+              if os.path.exists(r):
+                  rep.append(open(r).read())
+          json.dump(have, open('stills.json', 'w'), indent=1, sort_keys=True)
+          stamp = datetime.datetime.utcnow().strftime('%Y-%m-%d')
+          open(f"reports/stills-{stamp}-{os.environ['GITHUB_RUN_ID']}.txt", 'w').write(f"{n} reels got stills\n\n" + "\n".join(rep))
+          print(n, 'reels got stills')
+          PY
+          git config user.name "rdholiver-cloud"
+          git config user.email "249350551+rdholiver-cloud@users.noreply.github.com"
+          git add edit stills.json reports
+          git commit -q -m "B-roll stills" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 10; done
