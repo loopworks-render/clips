@@ -1862,5 +1862,677 @@
   "bytes": 185843,
   "minutes": 6.1,
   "sha1": "73514ff544e1e35052d168643acd595a2d69c901"
+ },
+ "2026-12-18-agent-shop-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "four identical sewing machines stitching strips of fabric side by side on a long wooden table, daylight from a window on the right",
+  "made": "2026-12-18",
+  "bytes": 78463,
+  "minutes": 10.1,
+  "sha1": "d22eaa14ad266bbc6bb54138b960a1bd4a868c41"
+ },
+ "2026-12-18-agent-shop-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a potter's hands reshaping the rim of a clay bowl on a slowly spinning wheel, pausing, then pinching it again, lit from one side",
+  "made": "2026-12-18",
+  "bytes": 74905,
+  "minutes": 10.8,
+  "sha1": "2fdc5e234d84f497202cc7d149f84550f53da9fa"
+ },
+ "2026-12-18-ai-at-work-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a worn leather office chair beside a desk lamp casting a long shadow across an empty wooden desk at dusk",
+  "made": "2026-12-18",
+  "bytes": 74314,
+  "minutes": 4.4,
+  "sha1": "a5e5522278e5e801169968cf8a20949c0f7415af"
+ },
+ "2026-12-18-ai-at-work-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a mechanical kitchen timer and a small stack of coins on a linen tablecloth, soft morning light from the left",
+  "made": "2026-12-18",
+  "bytes": 81143,
+  "minutes": 10.8,
+  "sha1": "e93c5dde84731d3f48e3764a1af54f880858c7cb"
+ },
+ "2026-12-18-ai-explained-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a long library shelf of old books where the volumes in the middle slowly sink into shadow while both ends stay sharp, lit from one side",
+  "made": "2026-12-18",
+  "bytes": 226152,
+  "minutes": 9.3,
+  "sha1": "1c73531b70fee3fa50da108ab56694041e0269e0"
+ },
+ "2026-12-18-ai-explained-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a stack of pre-cut pine boards on a workbench, one board slid off the top and the next waiting in place, sunlight from a side window",
+  "made": "2026-12-18",
+  "bytes": 95933,
+  "minutes": 4.5,
+  "sha1": "6259f5aed898b1f27bd76c9eb2891470a4e94642"
+ },
+ "2026-12-18-ai-today-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "an old brass padlock on a wooden table, its shackle slowly easing open, lit from the left by a single warm lamp",
+  "made": "2026-12-18",
+  "bytes": 80280,
+  "minutes": 9.9,
+  "sha1": "ac5fd66f8e05feeef669885de67fff0c29dc2cc8"
+ },
+ "2026-12-18-ai-today-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a worn paper globe turning slowly on a brass stand, half in shadow, lit hard from one side by a desk lamp",
+  "made": "2026-12-18",
+  "bytes": 76049,
+  "minutes": 5.4,
+  "sha1": "1a6efb69c3430006c0f13bb02ff4211390ab805f"
+ },
+ "2026-12-18-ai-today-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a small white robotic arm on a lab bench slowly lowering a glass slide toward a microscope stage, lit from the left",
+  "made": "2026-12-18",
+  "bytes": 71775,
+  "minutes": 10.7,
+  "sha1": "6a188a30532f81aecc567f597b83eb2ed6c33c34"
+ },
+ "2026-12-18-automate-it-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a stack of paper envelopes sliding off a wooden desk into a wire tray, warm window light falling from the left",
+  "made": "2026-12-18",
+  "bytes": 132306,
+  "minutes": 7.8,
+  "sha1": "0904eccb87b14dbb7f38d7d4610413ec21bcd9be"
+ },
+ "2026-12-18-automate-it-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "an old brass alarm clock on a workbench, its second hand sweeping slowly, lit by a single lamp from the right",
+  "made": "2026-12-18",
+  "bytes": 94895,
+  "minutes": 7.8,
+  "sha1": "43bebdecae1377efbcc3dbc5b3daa8d0dcd75026"
+ },
+ "2026-12-18-biz-wire-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a wooden judge gavel resting on a sound block beside a thin stack of paper, lit from the right by a narrow window beam",
+  "made": "2026-12-18",
+  "bytes": 55219,
+  "minutes": 7.7,
+  "sha1": "9ee2742fd8adff416d3373c8565bdde914b51498"
+ },
+ "2026-12-18-biz-wire-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a row of small brass clockwork gears turning in sequence on a wooden desk, each one driving the next, lit from the right",
+  "made": "2026-12-18",
+  "bytes": 134537,
+  "minutes": 4.4,
+  "sha1": "7891074bd121af32e696af8cf55c5aaca28673fe"
+ },
+ "2026-12-18-bonds-101-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a steel seesaw scale on a concrete floor tipping slowly as a heavy iron weight slides outward on one arm, lit from the left",
+  "made": "2026-12-18",
+  "bytes": 76834,
+  "minutes": 10.5,
+  "sha1": "0f04f3c806185ccb4198e56416c6255f6704a8d6"
+ },
+ "2026-12-18-bonds-101-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a neat stack of engraved paper bond certificates tied with string on a marble ledge, cool light raking from the right",
+  "made": "2026-12-18",
+  "bytes": 161437,
+  "minutes": 4.5,
+  "sha1": "33200640f1971770be402a9093b7dc081c493632"
+ },
+ "2026-12-18-brand-lab-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "an old balance scale with a tall stack of river stones on one pan and a short stack on the other, side light from the left",
+  "made": "2026-12-18",
+  "bytes": 62905,
+  "minutes": 5.4,
+  "sha1": "2b77a509041fd1deab3588a540e5fca809676df1"
+ },
+ "2026-12-18-chart-craft-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "wooden blocks of different heights lined up from tallest to shortest on a concrete floor, late sun from the left",
+  "made": "2026-12-18",
+  "bytes": 147656,
+  "minutes": 5.1,
+  "sha1": "23c702c8860ffcf29244cbca3b951a67a1e3cda0"
+ },
+ "2026-12-18-cloud-101-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a quiet rack of server hardware with small green status lights glowing in a dark room, cool light falling from one side",
+  "made": "2026-12-18",
+  "bytes": 112688,
+  "minutes": 9.9,
+  "sha1": "986a751c2efe9d6cd8b734cbb99a249009609d7e"
+ },
+ "2026-12-18-cold-email-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a folded handwritten note tucked under a ceramic coffee cup on a windowsill, lit softly from the left",
+  "made": "2026-12-18",
+  "bytes": 66314,
+  "minutes": 7.8,
+  "sha1": "5f89207bd6f77875c2d736b2d1e785a66c37bd4d"
+ },
+ "2026-12-18-cold-email-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a red mailbox flag being raised at the end of a gravel driveway at dawn, lit from the low sun on one side",
+  "made": "2026-12-18",
+  "bytes": 86324,
+  "minutes": 4.4,
+  "sha1": "4f3a9367c9c9cb1db9a87e6feb12cbfb08d98c33"
+ },
+ "2026-12-18-credit-score-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a heavy brass house key resting on a dark oak table, a thin beam of side light sliding slowly across its teeth",
+  "made": "2026-12-18",
+  "bytes": 96115,
+  "minutes": 5.2,
+  "sha1": "ec68498707b1a08e885afd27910161488e5ce844"
+ },
+ "2026-12-18-cyber-sense-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a heavy steel padlock closing on a metal mailbox latch, frost on the metal, cold blue light from the right",
+  "made": "2026-12-18",
+  "bytes": 105125,
+  "minutes": 9.9,
+  "sha1": "a8fa9e8efba6e1fbda3d317389264c5a57245626"
+ },
+ "2026-12-18-cyber-sense-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a stack of blank plastic cards fanned out on a dark wooden table, one card sliding off the edge, cold light from the right",
+  "made": "2026-12-18",
+  "bytes": 120205,
+  "minutes": 4.4,
+  "sha1": "f72c08bd34be02cdcb741b30b4a3a0335e2214fc"
+ },
+ "2026-12-18-focus-mode-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a closed paper envelope resting on a wooden desk as warm morning light from one window slowly slides across it",
+  "made": "2026-12-18",
+  "bytes": 72578,
+  "minutes": 4.4,
+  "sha1": "622af8bc9b6595037f440d06d8c5bc050c34d02b"
+ },
+ "2026-12-18-focus-mode-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a smartphone lying face down on a linen tablecloth, vibrating slightly so a spoon beside it trembles, lit from the side",
+  "made": "2026-12-18",
+  "bytes": 132099,
+  "minutes": 10.8,
+  "sha1": "d383495f72e397d41be0d81b7e17bee0eaf5eac4"
+ },
+ "2026-12-18-funnel-math-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "water poured from a glass pitcher through a stack of three metal funnels into a small jar, lit from the right",
+  "made": "2026-12-18",
+  "bytes": 116832,
+  "minutes": 7.8,
+  "sha1": "ec7db92d47afbcdcdfc21fd53ff91bd750058d35"
+ },
+ "2026-12-18-funnel-math-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "two glass jars on a wooden shelf, one with many small copper coins and one with fewer large silver coins, lit from the left",
+  "made": "2026-12-18",
+  "bytes": 132033,
+  "minutes": 5.2,
+  "sha1": "4a9a555b57ab6a0feddc87808242e7b5fd1c4135"
+ },
+ "2026-12-18-habit-lab-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a pair of wireless earbuds resting on a gym bench next to a steel dumbbell, lit from one side by a high window",
+  "made": "2026-12-18",
+  "bytes": 75843,
+  "minutes": 5.5,
+  "sha1": "b1afc1c42bb5bc5526c37eb77304e5e526111904"
+ },
+ "2026-12-18-habit-lab-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a paper wall calendar with its top page lifting in a breeze from an open window, lit by morning sun from the left",
+  "made": "2026-12-18",
+  "bytes": 66115,
+  "minutes": 4.5,
+  "sha1": "b6135ec34bd58ea0537254928549cda82f04e747"
+ },
+ "2026-12-18-how-it-began-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a painted wooden pull-along duck toy rolling slowly across a pine workbench covered in wood shavings, warm light from the left",
+  "made": "2026-12-18",
+  "bytes": 97779,
+  "minutes": 5.3,
+  "sha1": "7ad7ca95488106582f77351d452053ac58db58e7"
+ },
+ "2026-12-18-how-web-works-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a railway track switch lever shifting a rail toward a new branch line in a quiet rail yard, golden light from the right",
+  "made": "2026-12-18",
+  "bytes": 157179,
+  "minutes": 9.2,
+  "sha1": "ba0cc0d7f08c90b8e2eb2ebf5dbd736df688e330"
+ },
+ "2026-12-18-how-web-works-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a single cookie on a ceramic plate beside a half-open wooden door, soft lamp light from the right",
+  "made": "2026-12-18",
+  "bytes": 51211,
+  "minutes": 9.2,
+  "sha1": "7602dcf4e08ed529f50f7e3defb5a0010b7f07a4"
+ },
+ "2026-12-18-index-fund-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a tall glass jar of mixed marbles where ten large ones crowd the top, lit from the left on a stone counter",
+  "made": "2026-12-18",
+  "bytes": 133852,
+  "minutes": 5.3,
+  "sha1": "275c1b7ba4b0bcb72e9b9e5f8bec9a1076677a08"
+ },
+ "2026-12-18-index-fund-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a ring of empty wooden chairs around a long oak table in a quiet room, late sun falling across it from one window",
+  "made": "2026-12-18",
+  "bytes": 70621,
+  "minutes": 4.5,
+  "sha1": "0380485889cd6449d4c23e3e3fb0202285a5513d"
+ },
+ "2026-12-18-interview-prep-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a polished leather briefcase standing upright on a hardwood floor as afternoon light falls across it from a tall window",
+  "made": "2026-12-18",
+  "bytes": 91842,
+  "minutes": 10.0,
+  "sha1": "c54a5e4a9637765c4b2ab4fdf77bf7e8c3d849e6"
+ },
+ "2026-12-18-interview-prep-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "two ceramic coffee cups set across from each other on a small round cafe table, steam rising, lit from a window on the right",
+  "made": "2026-12-18",
+  "bytes": 168080,
+  "minutes": 7.8,
+  "sha1": "14e4a33043b0720e0fe348dbacc6bcca09f627e4"
+ },
+ "2026-12-18-macro-101-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a row of empty wooden office chairs in a long hallway, one chair turned sideways, low morning sun from the left",
+  "made": "2026-12-18",
+  "bytes": 77185,
+  "minutes": 9.2,
+  "sha1": "b63a671b7734d9458c4f003da11aa15bf02efec1"
+ },
+ "2026-12-18-macro-101-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a wire shopping basket holding a single orange and a loaf of bread on a kitchen counter, warm window light from the left",
+  "made": "2026-12-18",
+  "bytes": 88363,
+  "minutes": 9.2,
+  "sha1": "994f49f9a0aef18c8635148caa9d421d002ed7f4"
+ },
+ "2026-12-18-markets-close-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a heavy stone bank column in early morning, a long shadow sliding slowly across its fluted surface from a low sun on one side",
+  "made": "2026-12-18",
+  "bytes": 79214,
+  "minutes": 5.1,
+  "sha1": "c242b3a7c575032121eb976031bc1bb216cc44c2"
+ },
+ "2026-12-18-markets-close-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a single memory chip lying on a bare green circuit board, a narrow beam of light gliding across its gold contacts from the right",
+  "made": "2026-12-18",
+  "bytes": 329956,
+  "minutes": 10.0,
+  "sha1": "603fd981048c6d2d74c6bd70c2a99503f26ae5e7"
+ },
+ "2026-12-18-mcp-basics-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a heavy steel padlock hanging closed on the door of a small brick shed at night, a single lamp lighting it from the left",
+  "made": "2026-12-18",
+  "bytes": 176043,
+  "minutes": 5.4,
+  "sha1": "8c61baf7a7a672bc3534c3c9e15320873d0e6acd"
+ },
+ "2026-12-18-mcp-basics-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a plastic hotel key card slid across a marble counter and pushed back untouched, soft lamp light from the left",
+  "made": "2026-12-18",
+  "bytes": 86616,
+  "minutes": 5.3,
+  "sha1": "e171d2d4b851d8aaca5da5ca054eb3a9b57519d5"
+ },
+ "2026-12-18-mental-models-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a paper boat resting tipped on its side in a shallow puddle on cobblestones, low sunlight from the left",
+  "made": "2026-12-18",
+  "bytes": 487512,
+  "minutes": 5.4,
+  "sha1": "8e8c081765788a16de88f1721ff942a6518a6ea6"
+ },
+ "2026-12-18-moats-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a polished steel surgical instrument resting on a folded blue cloth, cool light from one side picking out its edges",
+  "made": "2026-12-18",
+  "bytes": 100241,
+  "minutes": 5.1,
+  "sha1": "3eb70d03c88103dc4176a8ca7f0ca119a0cc4831"
+ },
+ "2026-12-18-moats-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a lone bulldozer pushing soil across a vast earthen landfill slope at sunrise, low sun from the left, dust drifting",
+  "made": "2026-12-18",
+  "bytes": 136950,
+  "minutes": 5.4,
+  "sha1": "c84257a728e181020b75fabdd5a533c15b579af8"
+ },
+ "2026-12-18-model-watch-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a long freight train of identical boxcars rolling slowly through an empty rail yard at dusk, low sun from the left",
+  "made": "2026-12-18",
+  "bytes": 178199,
+  "minutes": 8.8,
+  "sha1": "1360444d3fa0143f649923f9ba1164cb3b590ef5"
+ },
+ "2026-12-18-model-watch-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a brass key jamming in an old lock, then a second key sliding in and turning smoothly, lit from the right",
+  "made": "2026-12-18",
+  "bytes": 124450,
+  "minutes": 8.3,
+  "sha1": "0f1eae08ba51552c2c0cbe34bedaba9d15f176dd"
+ },
+ "2026-12-18-money-history-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "an old brass thermometer mounted on a brick wall, its red column slowly sinking, lit hard from the left at dusk",
+  "made": "2026-12-18",
+  "bytes": 100970,
+  "minutes": 7.9,
+  "sha1": "0ec4a84ad50cffef250c6fee433c32c7f5e8077c"
+ },
+ "2026-12-18-money-mind-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a plain ceramic coffee mug on a weathered wooden table, steam curling slowly upward, lit by window light from one side",
+  "made": "2026-12-18",
+  "bytes": 75629,
+  "minutes": 4.4,
+  "sha1": "eda19d0dbf5133f01eb9c062b28e97bd6653d5e3"
+ },
+ "2026-12-18-money-mind-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a painted wooden carnival wheel slowing to a stop in a dim room, a single warm spotlight from the left",
+  "made": "2026-12-18",
+  "bytes": 223038,
+  "minutes": 7.8,
+  "sha1": "3a78cfb5836f172ae6b32faf660962410d9af4ad"
+ },
+ "2026-12-18-negotiate-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a small stack of coins being nudged one by one across a dark wooden table, lit by a single lamp from the left",
+  "made": "2026-12-18",
+  "bytes": 79776,
+  "minutes": 10.0,
+  "sha1": "0f5600c09b026f5c27129a35f8dab1c5ec44774e"
+ },
+ "2026-12-18-negotiate-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "three identical brass weights set side by side on a slate countertop, lit from one side so long shadows stretch out",
+  "made": "2026-12-18",
+  "bytes": 76693,
+  "minutes": 7.8,
+  "sha1": "bf2ad9951c0315a0f290f426c13bdc1a0d4728bd"
+ },
+ "2026-12-18-niche-names-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a dark green military periscope standing upright on a steel workbench, its glass prism catching a beam of light from the left",
+  "made": "2026-12-18",
+  "bytes": 69625,
+  "minutes": 5.0,
+  "sha1": "8ccba6dcb37b575dcbb89e9afa1ab6f7be9ee4af"
+ },
+ "2026-12-18-niche-names-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a gold plated satellite clock module on a dark bench, its copper wiring glinting as a slow beam of light sweeps in from the left",
+  "made": "2026-12-18",
+  "bytes": 121742,
+  "minutes": 5.3,
+  "sha1": "0a232eb01295b43612c6a38883f6ea767817b464"
+ },
+ "2026-12-18-niche-names-03": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a white battery powered surgical drill resting on a stainless steel tray, cold light falling across it from the left",
+  "made": "2026-12-18",
+  "bytes": 76264,
+  "minutes": 5.3,
+  "sha1": "e9fdda43f50a7d3589915ce98e33790a945afe09"
+ },
+ "2026-12-18-niche-names-04": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a bright orange handheld two way radio standing on a mossy log in a pine forest, low sunlight striking it from one side",
+  "made": "2026-12-18",
+  "bytes": 158104,
+  "minutes": 5.1,
+  "sha1": "d0dbe63df82fc0bee1ad1128c2cbb764b5b2bf70"
+ },
+ "2026-12-18-niche-names-05": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a fine ultrasonic nozzle spraying a soft cone of mist onto a thin metal stent turning on a spindle, lit from the right",
+  "made": "2026-12-18",
+  "bytes": 68797,
+  "minutes": 9.2,
+  "sha1": "9614d3d3f70a734c5a4f29eef8e8a1d9f52aaf43"
+ },
+ "2026-12-18-ops-floor-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a steel stamping press on a factory floor pausing mid-stroke, a beam of light from a high side window catching metal dust",
+  "made": "2026-12-18",
+  "bytes": 136931,
+  "minutes": 7.8,
+  "sha1": "6c958fc9f9c3543f90eec347c2cadf5dea50c1f7"
+ },
+ "2026-12-18-ops-floor-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a narrow wooden funnel with dry rice pouring through it into a glass jar, grains backing up above the neck, side lit",
+  "made": "2026-12-18",
+  "bytes": 89168,
+  "minutes": 4.3,
+  "sha1": "218562a305b4ac714f767f5eedc24f05f358c423"
+ },
+ "2026-12-18-paycheck-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a white envelope sliding across a walnut desk with crisp paper bills fanning out of it, warm light from one side",
+  "made": "2026-12-18",
+  "bytes": 122985,
+  "minutes": 7.8,
+  "sha1": "7f2acef082ab07b9f02a21f821d5dda8bac87f89"
+ },
+ "2026-12-18-paycheck-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a paper paycheck stub pinned under a smooth river stone on a metal desk, harsh side light casting a long shadow",
+  "made": "2026-12-18",
+  "bytes": 56260,
+  "minutes": 4.4,
+  "sha1": "b383b0831a105d1b0836d80ffd5b323f5331d40e"
+ },
+ "2026-12-18-pricing-room-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a vintage brass cash register drawer sliding open on a wooden shop counter, warm light from a window on the right",
+  "made": "2026-12-18",
+  "bytes": 68027,
+  "minutes": 5.4,
+  "sha1": "5a8b46f93be3cec8e90f53bae3651373ad6b631a"
+ },
+ "2026-12-18-pricing-room-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a heavy iron ship anchor resting on wet sand at low tide, lit by a low sun from one side",
+  "made": "2026-12-18",
+  "bytes": 277583,
+  "minutes": 7.8,
+  "sha1": "34ac25a67667fd4a8897956b79ecce20460f79f0"
+ },
+ "2026-12-18-prompt-lab-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a long oak drawer with wooden dividers sliding into place one by one, each section holding a different kind of brass hardware, lit from the left",
+  "made": "2026-12-18",
+  "bytes": 117452,
+  "minutes": 5.6,
+  "sha1": "b01872515adda118d4bfb74a24338faaa2384781"
+ },
+ "2026-12-18-prompt-lab-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a steel tuning fork struck once on the edge of a walnut desk, humming as it slowly settles, warm light from the right",
+  "made": "2026-12-18",
+  "bytes": 98261,
+  "minutes": 5.1,
+  "sha1": "89bec3b38c8523a0c66098cf0c1bb98518588ddf"
+ },
+ "2026-12-18-python-bits-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a brass mechanical tally counter on a workbench, its number wheels turning one notch, hard light from the right casting a long shadow",
+  "made": "2026-12-18",
+  "bytes": 72818,
+  "minutes": 4.4,
+  "sha1": "7ec01d7646afb477b62b89053499f35cf86a29a9"
+ },
+ "2026-12-18-rent-or-own-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a wooden model house on a workbench with a small brass padlock beside it slowly falling open, lit from the left",
+  "made": "2026-12-18",
+  "bytes": 105766,
+  "minutes": 8.6,
+  "sha1": "a88877784f2197f8d9ea0e0182faa4d3b9814283"
+ },
+ "2026-12-18-resume-lab-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a single sheet of white paper feeding slowly into an old metal document scanner, lit from one side in a dim office",
+  "made": "2026-12-18",
+  "bytes": 121185,
+  "minutes": 5.3,
+  "sha1": "16ae06e4f9e546e133665d80b823affb671ab181"
+ },
+ "2026-12-18-roth-ira-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a mechanical desk calendar with paper pages flipping slowly in a draft, warm lamp light from the right",
+  "made": "2026-12-18",
+  "bytes": 94408,
+  "minutes": 5.4,
+  "sha1": "9fe47c0f64afc5efceba3bc908d8d06e02f4e12f"
+ },
+ "2026-12-18-roth-ira-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a canvas apron hanging on a hook beside a small glass jar of coins, morning light coming from one side",
+  "made": "2026-12-18",
+  "bytes": 65115,
+  "minutes": 5.2,
+  "sha1": "c0481b04df09c5641b907acc36bff02b523aa0a9"
+ },
+ "2026-12-18-say-it-sharp-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a heavy old dictionary lying open on a table beside a single short pencil, lit by a desk lamp from the right",
+  "made": "2026-12-18",
+  "bytes": 70973,
+  "minutes": 5.4,
+  "sha1": "b3279b30107571323f5cc623b9eb55f88577f23b"
+ },
+ "2026-12-18-say-it-sharp-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a fountain pen lying across a sheet of blank cream paper, its nib catching hard light from one side",
+  "made": "2026-12-18",
+  "bytes": 55149,
+  "minutes": 5.3,
+  "sha1": "61a231e7a1c27076091a4462628371f1e29fb456"
+ },
+ "2026-12-18-sql-60-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a heavy brass key sliding into an old wooden drawer lock, warm light from the left raking across the grain",
+  "made": "2026-12-18",
+  "bytes": 154399,
+  "minutes": 9.2,
+  "sha1": "7da6fb02dd8f766c26a63878bd6699df9f6ae56d"
+ },
+ "2026-12-18-stats-sense-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "two glass jars of marbles on a wooden table, one marble rolling between them, side light from a window on the right",
+  "made": "2026-12-18",
+  "bytes": 78468,
+  "minutes": 7.7,
+  "sha1": "4f18b9b27c19b951e2d38622c574963ee6fb80f8"
+ },
+ "2026-12-18-supply-chain-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a long conveyor belt in a quiet warehouse carrying cardboard boxes into shadow, strong light from the right",
+  "made": "2026-12-18",
+  "bytes": 198279,
+  "minutes": 5.6,
+  "sha1": "df089f2781d14427d5ad89acca6eb93b14befa99"
+ },
+ "2026-12-18-tariffs-101-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a shipping container being lifted off a dock by a crane hook at dusk, the steel box swaying, low light from the left",
+  "made": "2026-12-18",
+  "bytes": 146323,
+  "minutes": 9.9,
+  "sha1": "99c36fc04a279dfd35527d9ac5fdbdae34647e48"
+ },
+ "2026-12-18-tax-truths-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "an hourglass on a slate shelf with the last grains of sand falling, a single sharp beam of light from the right",
+  "made": "2026-12-18",
+  "bytes": 86130,
+  "minutes": 4.4,
+  "sha1": "fac22e115e7ea72087c73b8b92778eac71d84136"
+ },
+ "2026-12-18-tax-truths-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a stack of paper tax forms on a desk with a steel paperclip and a fountain pen, cold light from a side window",
+  "made": "2026-12-18",
+  "bytes": 220854,
+  "minutes": 7.8,
+  "sha1": "c57405791ac050a07fa3e393ec945b3a103e0ec4"
+ },
+ "2026-12-18-teardown-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a plain red paper fry carton standing on a brick windowsill, late afternoon sun slanting in from the right",
+  "made": "2026-12-18",
+  "bytes": 74737,
+  "minutes": 4.4,
+  "sha1": "40e015224cfe528b97ae24d4ae7c90fe30de3289"
+ },
+ "2026-12-18-teardown-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a quiet city street at night seen from the curb, one car pulling away with headlights sweeping across wet asphalt, lit from the left",
+  "made": "2026-12-18",
+  "bytes": 313677,
+  "minutes": 9.9,
+  "sha1": "700275cd488c960a504c27ae50e6f79bdcee44c0"
+ },
+ "2026-12-18-tech-wire-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a single brass pipe joint on a workbench with one thin wisp of steam escaping from a loose seam, lit from the left",
+  "made": "2026-12-18",
+  "bytes": 108331,
+  "minutes": 4.3,
+  "sha1": "7ba9cbbd38be4f4a5a1522fdefa96d156d2f0ea5"
+ },
+ "2026-12-18-tech-wire-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a grey metal filing cabinet with one drawer pulled halfway open in a dim room, a single shaft of light falling from the right",
+  "made": "2026-12-18",
+  "bytes": 71939,
+  "minutes": 5.6,
+  "sha1": "d55f222e42e201ba2ebbbe7fbdf1580b2c708239"
+ },
+ "2026-12-18-unit-econ-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "two stacks of brass weights on an old balance scale settling level, lit by a single lamp from the left",
+  "made": "2026-12-18",
+  "bytes": 70232,
+  "minutes": 4.4,
+  "sha1": "fbd6683d6a907de8b46b171e248fa684221fbd4c"
+ },
+ "2026-12-18-unit-econ-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a glass jar on a kitchen counter slowly filling from a steady trickle of coins, morning light from the right",
+  "made": "2026-12-18",
+  "bytes": 80106,
+  "minutes": 9.1,
+  "sha1": "51dbfdbd92c3358bfd77cfd408dcd3f7614f0b43"
  }
 }
