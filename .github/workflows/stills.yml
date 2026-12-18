@@ -102,7 +102,7 @@ jobs:
         run: |
           mkdir -p edit reports
           python3 - <<'PY'
-          import glob, json, os, shutil, datetime
+          import glob, json, os, shutil, datetime, hashlib
           have = json.load(open('stills.json')) if os.path.exists('stills.json') else {}
           n = 0
           rep = []
@@ -114,6 +114,7 @@ jobs:
                       src = os.path.join(d, 'e', rid + '.webp')
                       if os.path.exists(src):
                           shutil.copy(src, os.path.join('edit', rid + '.webp'))
+                          v['sha1'] = hashlib.sha1(open(src, 'rb').read()).hexdigest()
                           have[rid] = v
                           n += 1
               r = os.path.join(d, 'stills-report.txt')
