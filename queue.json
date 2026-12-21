@@ -3342,6 +3342,112 @@
         "Low angle shot of a small wheeled robot rolling through a tall hedge maze, turning on its own at each junction",
         "Macro shot of a green sapling sprouting from dark soil beside a garden trowel, morning light across the dirt"
       ]
+    },
+    {
+      "id": "2026-12-21-markets-close-01",
+      "prompt": "a single brass scale on a dark stone ledge slowly tipping as one small weight settles, lit by a narrow beam from the left",
+      "shots": [
+        "Wide shot of an empty stock exchange trading floor with rows of dark desks and one lamp lit",
+        "Close-up of an old leather rulebook lying open on a wooden desk beside a brass paperweight",
+        "Overhead shot of a hand stamping a thick stack of paper with a heavy rubber stamp",
+        "Low angle shot of a tall government building with stone columns at dawn",
+        "Macro shot of a desk calendar with a long run of days ringed in pencil",
+        "Close-up of a hand resting on a computer mouse beside a coffee cup on a trader desk"
+      ]
+    },
+    {
+      "id": "2026-12-21-ai-today-01",
+      "prompt": "a single magnifying glass resting on a thick stack of printed pages, its lens catching a narrow beam of light from the right",
+      "shots": [
+        "Overhead shot of an office desk covered in printed pages with a red pen and a laptop closed",
+        "Wide shot of a large open plan office with rows of desks under morning window light",
+        "Close-up of a hand holding a red pen over a printed page full of marks",
+        "Macro shot of a chess clock with one side ticking down on a dark table"
+      ]
+    },
+    {
+      "id": "2026-12-21-tech-wire-01",
+      "prompt": "a smartphone standing upright on a workbench, its camera lens catching a thin beam of light from the left as a hand reaches toward it",
+      "shots": [
+        "Close-up of a hand holding a smartphone up toward a tangle of cables on a workbench",
+        "Overhead shot of a thumb tapping a blank glowing phone screen on a wooden table",
+        "Close-up of a phone camera lens pointed at a home internet router with small lights",
+        "Wide shot of a person at a kitchen table holding a phone up to a cabinet hinge",
+        "Macro shot of a small blurry label on a device under a bright desk lamp"
+      ]
+    },
+    {
+      "id": "2026-12-21-biz-wire-01",
+      "prompt": "a tall stack of gold coins rising on a dark marble desk as one more coin drops onto the top, lit from the right",
+      "shots": [
+        "Wide shot of a grand stock exchange facade with tall columns at dusk",
+        "Close-up of a heavy brass bell on a wooden stand under a spotlight",
+        "Overhead shot of a large stack of crisp banknotes beside a smaller stack on a desk",
+        "Low angle shot of glass office towers reaching into a clear sky",
+        "Macro shot of a single coin balanced on its edge on a dark table"
+      ]
+    },
+    {
+      "id": "2026-12-21-ai-today-02",
+      "prompt": "a small robot arm on a lab bench setting down a single test tube while a second empty slot waits beside it, lit from the left",
+      "shots": [
+        "Overhead shot of a lab notebook lying open beside a laptop on a cluttered research bench",
+        "Close-up of a hand holding a clipboard checklist next to a row of glass beakers",
+        "Wide shot of a quiet research lab at night with one desk lamp on",
+        "Macro shot of a pocket watch lying on a printed chart"
+      ]
+    },
+    {
+      "id": "2026-12-21-tech-wire-02",
+      "prompt": "a single brass keyhole in a dark wooden door with a thin beam of light escaping through it from the right",
+      "shots": [
+        "Close-up of a row of blank paper file folder tabs on a dark desk",
+        "Wide shot of a long dim office corridor with one door slightly open",
+        "Macro shot of a magnifying glass over a small blank paper label",
+        "Overhead shot of a laptop closed on a desk beside a padlock and a coffee cup"
+      ]
+    },
+    {
+      "id": "2026-12-21-biz-wire-02",
+      "prompt": "two coins resting side by side on a dark glass table, one stamped flat and one standing on its edge, lit from the left",
+      "shots": [
+        "Close-up of a thumb hovering over a blank phone screen in a crowded Tokyo train car",
+        "Wide shot of a busy Tokyo street crossing at night with tall lit buildings",
+        "Overhead shot of a phone lying beside a laptop and a paper receipt on a desk",
+        "Macro shot of a stack of yen coins on a wooden counter"
+      ]
+    },
+    {
+      "id": "2026-12-21-markets-close-02",
+      "prompt": "a heavy steel bank vault door slowly swinging shut in a dim marble hall, a narrow beam of light from the left on its bolts",
+      "shots": [
+        "Wide shot of a bank branch hall with closed teller windows and one light on",
+        "Close-up of a hand holding a phone with a blank dark screen over a cafe counter",
+        "Overhead shot of a bank card sliding into an ATM slot on a city street",
+        "Macro shot of a stack of banknotes inside a small open metal cash box",
+        "Close-up of two different bank cards lying side by side on a wooden table"
+      ]
+    },
+    {
+      "id": "2026-12-21-niche-names-01",
+      "prompt": "a thick stack of printed investment research reports on a dark wooden desk, a narrow beam of light from the right across the top page",
+      "shots": [
+        "Close-up of printed stock research pages with dense tables fanned on a desk",
+        "Wide shot of a quiet printing press hall with rolls of paper",
+        "Overhead shot of a reading lamp over a leather binder of printed reports",
+        "Macro shot of a fountain pen resting on a printed table of numbers",
+        "Low angle shot of a Manhattan office tower at dusk"
+      ]
+    },
+    {
+      "id": "2026-12-21-niche-names-02",
+      "prompt": "a cast iron smoker grill on a wooden deck at dusk with a thin curl of smoke, lit by low sunlight from the left",
+      "shots": [
+        "Close-up of a meat grinder and butcher knives on a steel prep table in a hunting cabin",
+        "Wide shot of a fishing boat on a calm lake at sunrise with rods racked",
+        "Overhead shot of a hunting backpack, a range finder and a water bottle on a forest floor",
+        "Low angle shot of a retail store aisle stacked with outdoor gear boxes"
+      ]
     }
   ]
 }
