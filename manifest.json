@@ -2534,5 +2534,85 @@
   "bytes": 80106,
   "minutes": 9.1,
   "sha1": "51dbfdbd92c3358bfd77cfd408dcd3f7614f0b43"
+ },
+ "2026-12-21-ai-today-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a single magnifying glass resting on a thick stack of printed pages, its lens catching a narrow beam of light from the right",
+  "made": "2026-12-21",
+  "bytes": 280282,
+  "minutes": 5.3,
+  "sha1": "907b0e39c740934355e01ef664e6f6e138e69dc9"
+ },
+ "2026-12-21-ai-today-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a small robot arm on a lab bench setting down a single test tube while a second empty slot waits beside it, lit from the left",
+  "made": "2026-12-21",
+  "bytes": 59267,
+  "minutes": 6.2,
+  "sha1": "9322ed221ce6069a840a8472402008a1b0e68dc7"
+ },
+ "2026-12-21-biz-wire-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a tall stack of gold coins rising on a dark marble desk as one more coin drops onto the top, lit from the right",
+  "made": "2026-12-21",
+  "bytes": 119142,
+  "minutes": 9.1,
+  "sha1": "508d15b63082a2ca4749e86935e78c9ef0644866"
+ },
+ "2026-12-21-biz-wire-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "two coins resting side by side on a dark glass table, one stamped flat and one standing on its edge, lit from the left",
+  "made": "2026-12-21",
+  "bytes": 101517,
+  "minutes": 7.8,
+  "sha1": "c0a343475a67e9747a518dcd72a52b5af1ca157f"
+ },
+ "2026-12-21-markets-close-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a single brass scale on a dark stone ledge slowly tipping as one small weight settles, lit by a narrow beam from the left",
+  "made": "2026-12-21",
+  "bytes": 139342,
+  "minutes": 9.2,
+  "sha1": "a240c37628a96f60c34f7435d8391d4e3c39b1e4"
+ },
+ "2026-12-21-markets-close-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a heavy steel bank vault door slowly swinging shut in a dim marble hall, a narrow beam of light from the left on its bolts",
+  "made": "2026-12-21",
+  "bytes": 64430,
+  "minutes": 4.5,
+  "sha1": "b67e9215752ff5fb8494b8d5fbd22fac80bbef43"
+ },
+ "2026-12-21-niche-names-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a thick stack of printed investment research reports on a dark wooden desk, a narrow beam of light from the right across the top page",
+  "made": "2026-12-21",
+  "bytes": 180298,
+  "minutes": 5.6,
+  "sha1": "dcf12794afa6c319dfe14d3f87646cdc6c60c64c"
+ },
+ "2026-12-21-niche-names-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a cast iron smoker grill on a wooden deck at dusk with a thin curl of smoke, lit by low sunlight from the left",
+  "made": "2026-12-21",
+  "bytes": 162476,
+  "minutes": 9.1,
+  "sha1": "d8ef15f2cf41f788b1d394df6d46eb9d1709a1f0"
+ },
+ "2026-12-21-tech-wire-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a smartphone standing upright on a workbench, its camera lens catching a thin beam of light from the left as a hand reaches toward it",
+  "made": "2026-12-21",
+  "bytes": 80891,
+  "minutes": 5.2,
+  "sha1": "6d70050fcdfc6c63b6bef3ecf84b2c2c44a92d0c"
+ },
+ "2026-12-21-tech-wire-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a single brass keyhole in a dark wooden door with a thin beam of light escaping through it from the right",
+  "made": "2026-12-21",
+  "bytes": 68830,
+  "minutes": 6.3,
+  "sha1": "0306b4610935dc537827036623827ce92398a99e"
  }
 }

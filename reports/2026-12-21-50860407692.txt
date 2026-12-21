@@ -1,0 +1,32 @@
+render run 2026-12-21T17:52:11+00:00
+TOTAL clips_added=10 avg_min_per_clip=6.8 max_wait_min=0.3 still_to_make=0 made_in_all=327
+shard 1 of 10: 1 of 10 clips; 4 cores on x86_64
+SUMMARY shard=1 clips=1 avg_min_per_clip=9.2 load_min=0.2 run_min=9.5
+shard 2 of 10: 1 of 10 clips; 4 cores on x86_64
+SUMMARY shard=2 clips=1 avg_min_per_clip=5.3 load_min=0.2 run_min=5.5
+shard 3 of 10: 1 of 10 clips; 4 cores on x86_64
+SUMMARY shard=3 clips=1 avg_min_per_clip=5.2 load_min=0.2 run_min=5.4
+shard 4 of 10: 1 of 10 clips; 4 cores on x86_64
+SUMMARY shard=4 clips=1 avg_min_per_clip=9.1 load_min=0.2 run_min=9.3
+shard 5 of 10: 1 of 10 clips; 4 cores on x86_64
+SUMMARY shard=5 clips=1 avg_min_per_clip=6.2 load_min=0.2 run_min=6.4
+shard 6 of 10: 1 of 10 clips; 4 cores on x86_64
+SUMMARY shard=6 clips=1 avg_min_per_clip=6.3 load_min=0.2 run_min=6.6
+shard 7 of 10: 1 of 10 clips; 4 cores on x86_64
+SUMMARY shard=7 clips=1 avg_min_per_clip=7.8 load_min=0.2 run_min=8.1
+shard 8 of 10: 1 of 10 clips; 4 cores on x86_64
+SUMMARY shard=8 clips=1 avg_min_per_clip=4.5 load_min=0.2 run_min=4.7
+shard 9 of 10: 1 of 10 clips; 4 cores on x86_64
+SUMMARY shard=9 clips=1 avg_min_per_clip=5.6 load_min=0.2 run_min=5.9
+shard 10 of 10: 1 of 10 clips; 4 cores on x86_64
+SUMMARY shard=10 clips=1 avg_min_per_clip=9.1 load_min=0.2 run_min=9.4
+render 3: waited 0.1 min for a runner, ended success
+render 4: waited 0.1 min for a runner, ended success
+render 0: waited 0.1 min for a runner, ended success
+render 5: waited 0.1 min for a runner, ended success
+render 8: waited 0.1 min for a runner, ended success
+render 1: waited 0.1 min for a runner, ended success
+render 6: waited 0.1 min for a runner, ended success
+render 7: waited 0.3 min for a runner, ended success
+render 9: waited 0.1 min for a runner, ended success
+render 2: waited 0.1 min for a runner, ended success
