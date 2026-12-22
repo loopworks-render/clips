@@ -2614,5 +2614,85 @@
   "bytes": 68830,
   "minutes": 6.3,
   "sha1": "0306b4610935dc537827036623827ce92398a99e"
+ },
+ "2026-12-22-ai-at-work-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a long paper ledger with neat columns on a desk as a pencil moves down it on its own, lit by a narrow beam from the right",
+  "made": "2026-12-22",
+  "bytes": 74046,
+  "minutes": 5.2,
+  "sha1": "4ed35c1e6766f995fe257e9f78f8f811acbb27aa"
+ },
+ "2026-12-22-ai-today-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a heavy iron padlock hanging from a thick chain across a lab door, a narrow beam of light falling across it from the right",
+  "made": "2026-12-22",
+  "bytes": 78119,
+  "minutes": 9.1,
+  "sha1": "a46771ff3dd61e4dbe01116380dbad215121e73e"
+ },
+ "2026-12-22-automate-it-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a single envelope sliding out of a neat stack of mail on a wooden desk, lit by a narrow beam from the right",
+  "made": "2026-12-22",
+  "bytes": 76854,
+  "minutes": 9.3,
+  "sha1": "d3b22b3fe2ee620249f2699fe2d8b1052fd1890e"
+ },
+ "2026-12-22-biz-wire-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a single brick being set on top of a short stack of bricks on a bank counter, lit by a narrow beam from the right",
+  "made": "2026-12-22",
+  "bytes": 79694,
+  "minutes": 7.8,
+  "sha1": "831cbf92184ac9285a867aaa7e827f24f76f9083"
+ },
+ "2026-12-22-cyber-sense-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a smartphone face down on a dark wooden table with a faint glow leaking from its edges, lit from the left",
+  "made": "2026-12-22",
+  "bytes": 110873,
+  "minutes": 7.7,
+  "sha1": "ed358ecd00bc30437e60537973b0d53b0bca66ba"
+ },
+ "2026-12-22-markets-close-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a tall stone central bank building at dawn with light striking its columns from the left",
+  "made": "2026-12-22",
+  "bytes": 177536,
+  "minutes": 8.3,
+  "sha1": "178c86de51bb368377391a5abbfa62ef9b2666fd"
+ },
+ "2026-12-22-money-mind-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a single paper price tag on a string slowly turning on a store shelf, lit by a narrow beam from the left",
+  "made": "2026-12-22",
+  "bytes": 95385,
+  "minutes": 5.4,
+  "sha1": "3b4e2d349bfb965c14af8f064c8a28fadf584dc3"
+ },
+ "2026-12-22-niche-names-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a spool of orange fiber optic cable on a factory floor with a thin beam of light from the right catching its glossy coils",
+  "made": "2026-12-22",
+  "bytes": 252323,
+  "minutes": 5.4,
+  "sha1": "406d010feb0782b20863b4a7b5523dff3c2930eb"
+ },
+ "2026-12-22-niche-names-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a yellow survey buoy bobbing on a gray sea at dawn, a narrow beam of low sun striking it from the left",
+  "made": "2026-12-22",
+  "bytes": 411986,
+  "minutes": 5.5,
+  "sha1": "7787dd9ea133244f26e30f3b5ada02c103951b63"
+ },
+ "2026-12-22-tech-wire-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a single circuit board under a magnifying lamp with one tiny chip glowing faintly red, lit from the left",
+  "made": "2026-12-22",
+  "bytes": 178127,
+  "minutes": 7.8,
+  "sha1": "cc7452fa0dd35935a6a89c4714d88a87236e4f8e"
  }
 }
