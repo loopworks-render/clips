@@ -3448,6 +3448,113 @@
         "Overhead shot of a hunting backpack, a range finder and a water bottle on a forest floor",
         "Low angle shot of a retail store aisle stacked with outdoor gear boxes"
       ]
+    },
+    {
+      "id": "2026-12-22-ai-today-01",
+      "prompt": "a heavy iron padlock hanging from a thick chain across a lab door, a narrow beam of light falling across it from the right",
+      "shots": [
+        "Wide shot of a quiet server hall at night with one row of lights on",
+        "Close-up of a hand turning a large brass dial down on a control panel",
+        "Overhead shot of a desk calendar with fourteen days crossed out in pencil",
+        "Macro shot of a glass hourglass with sand halfway down on a dark table"
+      ]
+    },
+    {
+      "id": "2026-12-22-tech-wire-01",
+      "prompt": "a single circuit board under a magnifying lamp with one tiny chip glowing faintly red, lit from the left",
+      "shots": [
+        "Close-up of a soldering iron touching a green circuit board in a dark workshop",
+        "Wide shot of a security operations room with rows of empty desks and one lamp lit",
+        "Macro shot of a broken padlock lying open on a steel table",
+        "Overhead shot of a hand holding a small router next to a laptop on a desk"
+      ]
+    },
+    {
+      "id": "2026-12-22-markets-close-01",
+      "prompt": "a tall stone central bank building at dawn with light striking its columns from the left",
+      "shots": [
+        "Wide shot of a marble bank lobby with an empty teller counter",
+        "Close-up of a thick stack of banknotes held by a paper band on a desk",
+        "Overhead shot of a printed rulebook lying open beside a fountain pen",
+        "Macro shot of a desk calendar page turned to a new year",
+        "Low angle shot of glass skyscrapers in a financial district at dusk",
+        "Close-up of a heavy vault door handle with bolts on a steel door"
+      ]
+    },
+    {
+      "id": "2026-12-22-biz-wire-01",
+      "prompt": "a single brick being set on top of a short stack of bricks on a bank counter, lit by a narrow beam from the right",
+      "shots": [
+        "Wide shot of a small town bank branch on a quiet main street",
+        "Close-up of house keys on a mortgage paper folder on a kitchen table",
+        "Overhead shot of a calculator and a printed spreadsheet on a banker desk",
+        "Low angle shot of a big city bank tower at sunset",
+        "Macro shot of a stack of coins split into three smaller stacks"
+      ]
+    },
+    {
+      "id": "2026-12-22-money-mind-01",
+      "prompt": "a single paper price tag on a string slowly turning on a store shelf, lit by a narrow beam from the left",
+      "shots": [
+        "Close-up of a thumb tapping a blank glowing phone screen at a kitchen counter",
+        "Overhead shot of a pair of headphones in an open box on a wooden table",
+        "Macro shot of a price tag with the number hidden by shadow on a shelf",
+        "Close-up of a hand turning a small dial down on a vintage scale",
+        "Wide shot of a phone lighting up on a nightstand in a dark bedroom",
+        "Overhead shot of a shopping bag and a receipt on a doorstep"
+      ]
+    },
+    {
+      "id": "2026-12-22-automate-it-01",
+      "prompt": "a single envelope sliding out of a neat stack of mail on a wooden desk, lit by a narrow beam from the right",
+      "shots": [
+        "Close-up of a laptop open on a desk with a blank glowing screen and a coffee cup",
+        "Overhead shot of a hand clicking a mouse beside a stack of paper receipts",
+        "Macro shot of a calendar with small marks on the same date each month",
+        "Close-up of a pair of scissors cutting a plastic card in half",
+        "Wide shot of a piggy bank on a bookshelf in warm window light"
+      ]
+    },
+    {
+      "id": "2026-12-22-cyber-sense-01",
+      "prompt": "a smartphone face down on a dark wooden table with a faint glow leaking from its edges, lit from the left",
+      "shots": [
+        "Close-up of a thumb hovering over a phone screen without touching it",
+        "Overhead shot of a phone next to a delivery box on a doorstep",
+        "Macro shot of a magnifying glass over a blank phone screen",
+        "Close-up of a hand dropping a phone into a drawer"
+      ]
+    },
+    {
+      "id": "2026-12-22-ai-at-work-01",
+      "prompt": "a long paper ledger with neat columns on a desk as a pencil moves down it on its own, lit by a narrow beam from the right",
+      "shots": [
+        "Overhead shot of a laptop on a desk beside a printed spreadsheet with highlighted rows",
+        "Close-up of a hand dragging a cursor over a blank grid on a glowing screen",
+        "Macro shot of a mechanical counter clicking up on a dark desk",
+        "Close-up of a red pen checking a few rows on a printed table"
+      ]
+    },
+    {
+      "id": "2026-12-22-niche-names-01",
+      "prompt": "a spool of orange fiber optic cable on a factory floor with a thin beam of light from the right catching its glossy coils",
+      "shots": [
+        "Close-up of bundled fiber optic cables plugged into a data center patch panel",
+        "Wide shot of a cable factory floor with large spools and extrusion machines",
+        "Macro shot of the glowing tip of a single fiber optic strand in the dark",
+        "Low angle shot of a rugged cable run along a steel outdoor tower"
+      ]
+    },
+    {
+      "id": "2026-12-22-niche-names-02",
+      "prompt": "a yellow survey buoy bobbing on a gray sea at dawn, a narrow beam of low sun striking it from the left",
+      "shots": [
+        "Wide shot of a research vessel on open ocean with cranes and cable reels on deck",
+        "Close-up of a coiled orange towed sensor cable on a ship deck",
+        "Overhead shot of crates of marine equipment in a port warehouse",
+        "Macro shot of a waterproof connector on a steel underwater instrument",
+        "Low angle shot of a ship crane lowering a gray instrument into the water"
+      ]
     }
   ]
 }
