@@ -3555,6 +3555,115 @@
         "Macro shot of a waterproof connector on a steel underwater instrument",
         "Low angle shot of a ship crane lowering a gray instrument into the water"
       ]
+    },
+    {
+      "id": "2026-12-23-tech-wire-01",
+      "prompt": "a paper note curling and fading into ash on a dark steel tray, a narrow beam of light from the left",
+      "shots": [
+        "Wide shot of a sealed server room door with a keypad lock in a dim hallway",
+        "Close-up of a hand sliding a sealed envelope into a locked metal box",
+        "Overhead shot of an auditor's checklist on a clipboard beside a laptop",
+        "Macro shot of a paper shredder slot with a sheet half fed in"
+      ]
+    },
+    {
+      "id": "2026-12-23-ai-today-01",
+      "prompt": "a large red emergency stop button on a steel control panel, a narrow beam of light from the right",
+      "shots": [
+        "Wide shot of a quiet research lab at night with rows of dark monitors",
+        "Close-up of a gloved hand flipping a heavy circuit breaker switch down",
+        "Overhead shot of a desk calendar with six weeks crossed out in red",
+        "Macro shot of a gauge needle moving up a dial on a control panel",
+        "Close-up of a padlock on a cabinet of server racks",
+        "Wide shot of a control room with one operator watching a wall of blank screens"
+      ]
+    },
+    {
+      "id": "2026-12-23-biz-wire-01",
+      "prompt": "a thick stack of bound financial reports on a mahogany desk with a pen resting on top, lit from the left",
+      "shots": [
+        "Wide shot of an empty trading floor with rows of desks at dawn",
+        "Close-up of a highlighter marking a footnote on a printed annual report",
+        "Overhead shot of two printed term sheets side by side on a desk",
+        "Low angle shot of glass office towers in a financial district"
+      ]
+    },
+    {
+      "id": "2026-12-23-markets-close-01",
+      "prompt": "a stock ticker paper tape spilling off a desk into a dark room, lit by a single narrow beam from the right",
+      "shots": [
+        "Close-up of a phone lighting up with a blank message on a nightstand at night",
+        "Wide shot of a person alone at a cafe table scrolling a phone",
+        "Macro shot of a falling line drawn in red pencil on graph paper",
+        "Overhead shot of a hand hovering over a laptop trackpad with a coffee cup nearby",
+        "Close-up of a pile of crumpled paper stock certificates on a desk"
+      ]
+    },
+    {
+      "id": "2026-12-23-cyber-sense-01",
+      "prompt": "a magnifying glass resting on a printed directory page beside a phone face down, lit from the left",
+      "shots": [
+        "Close-up of a phone showing a group chat bubble with no readable text",
+        "Overhead shot of a laptop on a desk with a notepad and a pen beside it",
+        "Macro shot of a fingerprint on a glass surface under a desk lamp",
+        "Wide shot of a person at a kitchen table looking at a laptop in the evening"
+      ]
+    },
+    {
+      "id": "2026-12-23-money-mind-01",
+      "prompt": "a small model airplane on a world map spread across a desk, a narrow beam of light from the left across its wings",
+      "shots": [
+        "Wide shot of an airport departure hall at dawn with big windows",
+        "Close-up of a thumb scrolling a blank glowing phone on a suitcase handle",
+        "Overhead shot of a passport and a boarding pass on a wooden table",
+        "Macro shot of a price tag with a red line through it on a travel guide",
+        "Low angle shot of a plane taking off over a palm-lined beach",
+        "Close-up of a hand zipping a small carry-on bag"
+      ]
+    },
+    {
+      "id": "2026-12-23-ai-at-work-01",
+      "prompt": "an open notebook on a meeting table filling with neat lines of ink on its own, lit from the right",
+      "shots": [
+        "Wide shot of a small meeting room with a laptop on a long table",
+        "Close-up of a laptop camera light glowing beside a coffee mug",
+        "Overhead shot of sticky notes arranged in rows on a desk",
+        "Macro shot of a pen resting on a blank checklist",
+        "Close-up of hands typing an email on a laptop keyboard"
+      ]
+    },
+    {
+      "id": "2026-12-23-automate-it-01",
+      "prompt": "a brass rubber stamp pressing a mark onto a stack of blank cards, lit by a narrow beam from the left",
+      "shots": [
+        "Close-up of a finger pressing the slash key on a laptop keyboard",
+        "Overhead shot of a recipe card beside a laptop on a kitchen counter",
+        "Macro shot of a small brass compass on a desk",
+        "Wide shot of a home office desk with a laptop and a window at dusk",
+        "Close-up of a hand dragging a cursor across a blank browser window"
+      ]
+    },
+    {
+      "id": "2026-12-23-niche-names-01",
+      "prompt": "a brass key turning in an old iron lock on a heavy ledger book, lit by a narrow beam from the right",
+      "shots": [
+        "Wide shot of a quiet investment office with wood desks and big windows",
+        "Close-up of a printed mutual fund report fanned on a desk",
+        "Macro shot of a stack of coins growing one coin at a time",
+        "Close-up of a pen signing off a paid stamp on a loan document"
+      ]
+    },
+    {
+      "id": "2026-12-23-niche-names-02",
+      "prompt": "a large asphalt drum mixer at a road plant at dawn with steam rising, lit by low sun from the left",
+      "shots": [
+        "Wide shot of a fresh asphalt highway being paved by a line of machines",
+        "Close-up of hot asphalt pouring from a chute into a dump truck",
+        "Overhead shot of a road construction site with rollers and trucks",
+        "Low angle shot of tall steel storage silos at an asphalt plant",
+        "Macro shot of crushed stone aggregate in a conveyor belt",
+        "Close-up of a worker's gloved hand on a heavy machine lever"
+      ]
     }
   ]
 }
