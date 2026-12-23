@@ -2694,5 +2694,85 @@
   "bytes": 178127,
   "minutes": 7.8,
   "sha1": "cc7452fa0dd35935a6a89c4714d88a87236e4f8e"
+ },
+ "2026-12-23-ai-at-work-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "an open notebook on a meeting table filling with neat lines of ink on its own, lit from the right",
+  "made": "2026-12-23",
+  "bytes": 168289,
+  "minutes": 5.2,
+  "sha1": "155e067235ff8f7c2386283c8d20166890b9d2db"
+ },
+ "2026-12-23-ai-today-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a large red emergency stop button on a steel control panel, a narrow beam of light from the right",
+  "made": "2026-12-23",
+  "bytes": 63371,
+  "minutes": 5.2,
+  "sha1": "ba743f0e7a1f99e2a0ab8b1e06e8f667353d3c04"
+ },
+ "2026-12-23-automate-it-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a brass rubber stamp pressing a mark onto a stack of blank cards, lit by a narrow beam from the left",
+  "made": "2026-12-23",
+  "bytes": 105117,
+  "minutes": 7.7,
+  "sha1": "cd5b18de6a53c57a40666bca7cd07c6d9fe8babb"
+ },
+ "2026-12-23-biz-wire-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a thick stack of bound financial reports on a mahogany desk with a pen resting on top, lit from the left",
+  "made": "2026-12-23",
+  "bytes": 112015,
+  "minutes": 7.7,
+  "sha1": "cbf7989239628c18078d5be61bab7b4f386d3c94"
+ },
+ "2026-12-23-cyber-sense-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a magnifying glass resting on a printed directory page beside a phone face down, lit from the left",
+  "made": "2026-12-23",
+  "bytes": 94367,
+  "minutes": 9.1,
+  "sha1": "b3e839e106ceeb228f1d833042d1dcfcef0fb965"
+ },
+ "2026-12-23-markets-close-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a stock ticker paper tape spilling off a desk into a dark room, lit by a single narrow beam from the right",
+  "made": "2026-12-23",
+  "bytes": 161715,
+  "minutes": 7.8,
+  "sha1": "5b75a06a932b9e58d502e6d142235d39d245bc18"
+ },
+ "2026-12-23-money-mind-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a small model airplane on a world map spread across a desk, a narrow beam of light from the left across its wings",
+  "made": "2026-12-23",
+  "bytes": 222315,
+  "minutes": 5.1,
+  "sha1": "828d191415539860bd98485c120928edf1346e01"
+ },
+ "2026-12-23-niche-names-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a brass key turning in an old iron lock on a heavy ledger book, lit by a narrow beam from the right",
+  "made": "2026-12-23",
+  "bytes": 133668,
+  "minutes": 7.7,
+  "sha1": "3d599f6666a8e6f6a891dcf966d7cecdf4fd0769"
+ },
+ "2026-12-23-niche-names-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a large asphalt drum mixer at a road plant at dawn with steam rising, lit by low sun from the left",
+  "made": "2026-12-23",
+  "bytes": 98662,
+  "minutes": 5.1,
+  "sha1": "256d4434c14605cddec2db998d8aa0f71547044a"
+ },
+ "2026-12-23-tech-wire-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a paper note curling and fading into ash on a dark steel tray, a narrow beam of light from the left",
+  "made": "2026-12-23",
+  "bytes": 61145,
+  "minutes": 9.1,
+  "sha1": "7aaad78e68472c4d6036b2328ba035e1d9343a86"
  }
 }
