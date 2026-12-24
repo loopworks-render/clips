@@ -2774,5 +2774,85 @@
   "bytes": 61145,
   "minutes": 9.1,
   "sha1": "7aaad78e68472c4d6036b2328ba035e1d9343a86"
+ },
+ "2026-12-24-ai-at-work-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "an open notebook and a pencil on a desk beside a small desk clock showing early morning, lit from the right",
+  "made": "2026-12-24",
+  "bytes": 163876,
+  "minutes": 4.4,
+  "sha1": "d376c5668657268252a113eced79613920e79920"
+ },
+ "2026-12-24-ai-explained-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a short row of copper coins on a dark desk beside a thick stack of printed pages, lit by a narrow beam from the left",
+  "made": "2026-12-24",
+  "bytes": 123760,
+  "minutes": 5.4,
+  "sha1": "a4e2e892fc4ebae3192263f2aa4b99408c64bf7d"
+ },
+ "2026-12-24-ai-today-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a single thin paper scroll unrolling across a long dark table, lit by a narrow beam from the left",
+  "made": "2026-12-24",
+  "bytes": 75830,
+  "minutes": 5.3,
+  "sha1": "0cc648741e2c4481d6c325b6e7a9f67ff4799c85"
+ },
+ "2026-12-24-biz-wire-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a new white heat pump unit beside a brick house at dawn, lit by low sun from the left",
+  "made": "2026-12-24",
+  "bytes": 127727,
+  "minutes": 9.4,
+  "sha1": "aaa16dcd433522a4a9d3f9eaf604d74d46523b4e"
+ },
+ "2026-12-24-cyber-sense-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a smartphone face down on a dark desk beside an old corded landline phone, lit by a narrow beam from the left",
+  "made": "2026-12-24",
+  "bytes": 59051,
+  "minutes": 9.3,
+  "sha1": "8bd987b5dd7c77954bc4186151632c1c8efd97f9"
+ },
+ "2026-12-24-model-watch-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a silver laptop open on a wooden desk with a faint glow from its keyboard, lit by a narrow beam from the right",
+  "made": "2026-12-24",
+  "bytes": 79679,
+  "minutes": 7.6,
+  "sha1": "39b3860d984b5a35bc3961fd8aa04797fb06bc00"
+ },
+ "2026-12-24-niche-names-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a glowing aircraft cockpit instrument panel in a dark hangar, a narrow beam of light from the right across the displays",
+  "made": "2026-12-24",
+  "bytes": 162782,
+  "minutes": 4.5,
+  "sha1": "bc7ab447cd715c531f5c9118f08398d4171f7d1c"
+ },
+ "2026-12-24-niche-names-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a factory control cabinet with a small green shield light glowing on its door, lit by a narrow beam from the left",
+  "made": "2026-12-24",
+  "bytes": 119494,
+  "minutes": 9.2,
+  "sha1": "973c27493f0b5daf1a157e06475aa2f019411912"
+ },
+ "2026-12-24-prompt-lab-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a stack of index cards in a wooden tray with one card sticking out crooked, lit by a narrow beam from the left",
+  "made": "2026-12-24",
+  "bytes": 108543,
+  "minutes": 5.5,
+  "sha1": "18350e1af382b32222168ca6acfe21874d5b45ac"
+ },
+ "2026-12-24-tech-wire-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a tiny titanium medical implant resting on a sterile blue cloth, lit by a narrow beam from the right",
+  "made": "2026-12-24",
+  "bytes": 158048,
+  "minutes": 5.4,
+  "sha1": "7cdbe4a15134877fd68d36e98131cd457eb57ed4"
  }
 }
