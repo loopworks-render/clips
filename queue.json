@@ -3664,6 +3664,112 @@
         "Macro shot of crushed stone aggregate in a conveyor belt",
         "Close-up of a worker's gloved hand on a heavy machine lever"
       ]
+    },
+    {
+      "id": "2026-12-24-ai-today-01",
+      "prompt": "a single thin paper scroll unrolling across a long dark table, lit by a narrow beam from the left",
+      "shots": [
+        "Wide shot of a long library aisle with tall shelves of books",
+        "Close-up of a coin balanced on top of a thick stack of printed pages",
+        "Overhead shot of a laptop beside a tall pile of contract folders",
+        "Macro shot of a stopwatch beside a single microchip on a desk"
+      ]
+    },
+    {
+      "id": "2026-12-24-tech-wire-01",
+      "prompt": "a tiny titanium medical implant resting on a sterile blue cloth, lit by a narrow beam from the right",
+      "shots": [
+        "Close-up of a person's ear in soft profile light with no device visible",
+        "Wide shot of a clean hospital operating room with lights dimmed",
+        "Macro shot of a thin coiled electrode wire on a steel tray",
+        "Overhead shot of a small charging coil on a nightstand",
+        "Close-up of a doctor's gloved hands holding a small sealed device box"
+      ]
+    },
+    {
+      "id": "2026-12-24-prompt-lab-01",
+      "prompt": "a stack of index cards in a wooden tray with one card sticking out crooked, lit by a narrow beam from the left",
+      "shots": [
+        "Close-up of a hand holding a paper form with empty boxes beside a laptop",
+        "Overhead shot of a printed invoice next to a red pen and a calculator",
+        "Macro shot of a puzzle piece that does not fit its slot on a table",
+        "Wide shot of a developer desk at night with a laptop and a desk lamp"
+      ]
+    },
+    {
+      "id": "2026-12-24-model-watch-01",
+      "prompt": "a silver laptop open on a wooden desk with a faint glow from its keyboard, lit by a narrow beam from the right",
+      "shots": [
+        "Close-up of a laptop vent with warm air shimmer above it on a desk",
+        "Macro shot of rows of memory chips on a green circuit board",
+        "Overhead shot of a laptop, a notebook and a cup of tea on a desk",
+        "Wide shot of a quiet home office at night with one lamp on"
+      ]
+    },
+    {
+      "id": "2026-12-24-biz-wire-01",
+      "prompt": "a new white heat pump unit beside a brick house at dawn, lit by low sun from the left",
+      "shots": [
+        "Close-up of a gloved hand installing pink attic insulation between wooden beams",
+        "Wide shot of a quiet suburban street of brick homes in winter light",
+        "Overhead shot of a contractor estimate and a pen on a kitchen table",
+        "Close-up of an old gas furnace with its panel open in a basement",
+        "Macro shot of a thermostat dial turned down on a hallway wall"
+      ]
+    },
+    {
+      "id": "2026-12-24-cyber-sense-01",
+      "prompt": "a smartphone face down on a dark desk beside an old corded landline phone, lit by a narrow beam from the left",
+      "shots": [
+        "Close-up of a thumb hovering over a phone without touching the screen",
+        "Overhead shot of a bank statement on a table with a phone number circled",
+        "Macro shot of a small security key plugged into a laptop port",
+        "Close-up of a hand holding a landline receiver to an ear in warm light",
+        "Wide shot of a person at a kitchen table calling on a phone in the evening"
+      ]
+    },
+    {
+      "id": "2026-12-24-ai-at-work-01",
+      "prompt": "an open notebook and a pencil on a desk beside a small desk clock showing early morning, lit from the right",
+      "shots": [
+        "Wide shot of a quiet office with one person at a desk early in the morning",
+        "Close-up of a calendar block colored in for the same hour every week",
+        "Overhead shot of a laptop, headphones and a notebook on a table",
+        "Macro shot of a sand timer next to a laptop keyboard"
+      ]
+    },
+    {
+      "id": "2026-12-24-ai-explained-01",
+      "prompt": "a short row of copper coins on a dark desk beside a thick stack of printed pages, lit by a narrow beam from the left",
+      "shots": [
+        "Overhead shot of a laptop with a calculator and a printed price sheet beside it",
+        "Close-up of a hand stacking small coins into three towers of different heights",
+        "Macro shot of a single word printed on a slip of paper under a magnifier",
+        "Wide shot of a mail room with stacks of envelopes on long tables",
+        "Close-up of a pen ticking a column of numbers on paper"
+      ]
+    },
+    {
+      "id": "2026-12-24-niche-names-01",
+      "prompt": "a glowing aircraft cockpit instrument panel in a dark hangar, a narrow beam of light from the right across the displays",
+      "shots": [
+        "Wide shot of a small business jet parked in a hangar at dawn",
+        "Close-up of a pilot's gloved hand on a throttle lever in a cockpit",
+        "Macro shot of a rugged display bezel with screws on a test bench",
+        "Overhead shot of circuit boards lined up on an electronics assembly line",
+        "Low angle shot of a seaplane on calm water at sunrise",
+        "Close-up of a technician testing a flight display with a probe"
+      ]
+    },
+    {
+      "id": "2026-12-24-niche-names-02",
+      "prompt": "a factory control cabinet with a small green shield light glowing on its door, lit by a narrow beam from the left",
+      "shots": [
+        "Wide shot of an industrial plant floor with control panels and pipes",
+        "Close-up of network cables plugged into a rack switch with small lights",
+        "Overhead shot of a security engineer's desk with a laptop and printed logs",
+        "Macro shot of a padlock icon etched into a metal plate"
+      ]
     }
   ]
 }
