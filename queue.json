@@ -3770,6 +3770,112 @@
         "Overhead shot of a security engineer's desk with a laptop and printed logs",
         "Macro shot of a padlock icon etched into a metal plate"
       ]
+    },
+    {
+      "id": "2026-12-25-cyber-sense-01",
+      "prompt": "a smartphone face up on a dark desk with a progress ring glowing faintly on its screen, lit from the left",
+      "shots": [
+        "Close-up of a thumb tapping a phone settings icon with no readable text",
+        "Overhead shot of an iPhone charging on a nightstand at night",
+        "Macro shot of a padlock clicking shut on a dark table",
+        "Close-up of a phone restarting with a dark screen and a faint glow",
+        "Wide shot of a person holding a phone by a window at dawn"
+      ]
+    },
+    {
+      "id": "2026-12-25-tech-wire-01",
+      "prompt": "two phones lying face down on a cafe table a few inches apart, a thin beam of light between them from the right",
+      "shots": [
+        "Close-up of a person on a crowded subway holding a phone near another rider",
+        "Macro shot of a paper certificate with a broken wax seal on a desk",
+        "Overhead shot of a PDF document icon printed on paper next to a phone",
+        "Wide shot of a dark server corridor with one blinking light",
+        "Close-up of a padlock with its shackle forced open on a steel table",
+        "Close-up of a thumb switching a phone toggle on a blank screen"
+      ]
+    },
+    {
+      "id": "2026-12-25-cloud-101-01",
+      "prompt": "an old brass clock mechanism on a workbench with one extra tiny gear tucked inside, lit by a narrow beam from the left",
+      "shots": [
+        "Wide shot of a row of server racks in a dim data center",
+        "Close-up of a terminal style keyboard with one key worn down",
+        "Macro shot of a magnifying glass over a line of printed code on paper",
+        "Overhead shot of a desk calendar with one date ringed in red",
+        "Close-up of an envelope marked with a wax seal being opened",
+        "Low angle shot of a server room door slightly ajar"
+      ]
+    },
+    {
+      "id": "2026-12-25-biz-wire-01",
+      "prompt": "a pair of dark eyeglasses resting on a stack of legal papers under a wooden gavel, lit by a narrow beam from the right",
+      "shots": [
+        "Wide shot of a courtroom with wooden benches and tall windows",
+        "Close-up of a camera lens built into a glasses frame on a store shelf",
+        "Overhead shot of a court ruling stamped on paper beside a pen",
+        "Close-up of a shop display case with empty eyewear stands"
+      ]
+    },
+    {
+      "id": "2026-12-25-model-watch-01",
+      "prompt": "a thin silver laptop on a wooden table with a tiny glowing chip resting on its closed lid, lit from the left",
+      "shots": [
+        "Close-up of a laptop keyboard with a cup of coffee in soft morning light",
+        "Macro shot of a stack of small memory cards beside a large hard drive",
+        "Overhead shot of a laptop on a train table with a notebook",
+        "Wide shot of a quiet cafe with one person working on a laptop"
+      ]
+    },
+    {
+      "id": "2026-12-25-how-web-works-01",
+      "prompt": "a single envelope passing through two lit mail slots in a dark wall, lit by a narrow beam from the right",
+      "shots": [
+        "Wide shot of a cafe with people on laptops by a big window",
+        "Close-up of a router with small lights on a shelf",
+        "Overhead shot of a sealed envelope with no address beside a phone",
+        "Macro shot of a mask lying on a dark desk beside a keyboard"
+      ]
+    },
+    {
+      "id": "2026-12-25-ai-at-work-01",
+      "prompt": "a work laptop and a personal phone side by side on a desk with a printed contract between them, lit from the left",
+      "shots": [
+        "Close-up of a hand copying a printed page into a laptop at home",
+        "Wide shot of an open office with people at laptops",
+        "Overhead shot of an ID badge lying beside a laptop and a phone",
+        "Macro shot of a red confidential stamp on a paper folder"
+      ]
+    },
+    {
+      "id": "2026-12-25-index-fund-01",
+      "prompt": "a single brass price dial on a wooden desk with its needle stopped at a mark, lit by a narrow beam from the left",
+      "shots": [
+        "Wide shot of an empty trading floor with screens dark at dawn",
+        "Close-up of a finger hovering over a buy button on a blank phone screen",
+        "Macro shot of a ticker tape with no readable numbers curling on a desk",
+        "Overhead shot of a notebook with a price written and circled beside a laptop"
+      ]
+    },
+    {
+      "id": "2026-12-25-focus-mode-01",
+      "prompt": "a single printed newspaper page with most stories covered by plain cards and one left showing, lit from the right",
+      "shots": [
+        "Close-up of a browser bookmark bar with blank tabs on a laptop",
+        "Overhead shot of a cup of coffee beside a laptop and a closed notebook",
+        "Macro shot of a kitchen timer set to ten minutes",
+        "Wide shot of a tidy desk by a window with a laptop closed",
+        "Close-up of a hand closing a laptop lid in warm evening light"
+      ]
+    },
+    {
+      "id": "2026-12-25-ai-today-01",
+      "prompt": "a single large graphics card on a dark workbench with its fans catching a narrow beam of light from the left",
+      "shots": [
+        "Wide shot of a huge data center hall filled with glowing server racks",
+        "Close-up of a robot arm picking up a small part on a factory line",
+        "Overhead shot of a podcast microphone on a desk with headphones",
+        "Macro shot of a silicon wafer reflecting light in a clean room"
+      ]
     }
   ]
 }
