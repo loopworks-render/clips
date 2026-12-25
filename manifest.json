@@ -2854,5 +2854,85 @@
   "bytes": 158048,
   "minutes": 5.4,
   "sha1": "7cdbe4a15134877fd68d36e98131cd457eb57ed4"
+ },
+ "2026-12-25-ai-at-work-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a work laptop and a personal phone side by side on a desk with a printed contract between them, lit from the left",
+  "made": "2026-12-25",
+  "bytes": 107083,
+  "minutes": 4.6,
+  "sha1": "9ae1d9a2a1969ee504c784d9d2003448c6bfbe88"
+ },
+ "2026-12-25-ai-today-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a single large graphics card on a dark workbench with its fans catching a narrow beam of light from the left",
+  "made": "2026-12-25",
+  "bytes": 256055,
+  "minutes": 8.1,
+  "sha1": "7567972e7a9e1b1376afe6d6ac604a18b1e31fcf"
+ },
+ "2026-12-25-biz-wire-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a pair of dark eyeglasses resting on a stack of legal papers under a wooden gavel, lit by a narrow beam from the right",
+  "made": "2026-12-25",
+  "bytes": 97357,
+  "minutes": 5.1,
+  "sha1": "dd634ad27028c79c1e76f09852800582dc602d30"
+ },
+ "2026-12-25-cloud-101-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "an old brass clock mechanism on a workbench with one extra tiny gear tucked inside, lit by a narrow beam from the left",
+  "made": "2026-12-25",
+  "bytes": 96863,
+  "minutes": 5.1,
+  "sha1": "91b6f40d1b4c44862ebc5e3348ca3f063cf7eff8"
+ },
+ "2026-12-25-cyber-sense-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a smartphone face up on a dark desk with a progress ring glowing faintly on its screen, lit from the left",
+  "made": "2026-12-25",
+  "bytes": 69619,
+  "minutes": 4.4,
+  "sha1": "f176dc4ac0de16e4c56e4c0c9d4e1dd80909c530"
+ },
+ "2026-12-25-focus-mode-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a single printed newspaper page with most stories covered by plain cards and one left showing, lit from the right",
+  "made": "2026-12-25",
+  "bytes": 339130,
+  "minutes": 9.2,
+  "sha1": "4c4bc23e4876bb4f5405ecf976fe163d2105df61"
+ },
+ "2026-12-25-how-web-works-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a single envelope passing through two lit mail slots in a dark wall, lit by a narrow beam from the right",
+  "made": "2026-12-25",
+  "bytes": 117382,
+  "minutes": 8.3,
+  "sha1": "520a04901631da7ba4215f2ba4aaf593036930d9"
+ },
+ "2026-12-25-index-fund-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a single brass price dial on a wooden desk with its needle stopped at a mark, lit by a narrow beam from the left",
+  "made": "2026-12-25",
+  "bytes": 101948,
+  "minutes": 4.1,
+  "sha1": "f1e9a91de163fc5ae961d8264f164e88e4d37d9f"
+ },
+ "2026-12-25-model-watch-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a thin silver laptop on a wooden table with a tiny glowing chip resting on its closed lid, lit from the left",
+  "made": "2026-12-25",
+  "bytes": 111855,
+  "minutes": 9.4,
+  "sha1": "c9205f48adf7c4549b9bd3b366ed282dc8cfce0e"
+ },
+ "2026-12-25-tech-wire-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "two phones lying face down on a cafe table a few inches apart, a thin beam of light between them from the right",
+  "made": "2026-12-25",
+  "bytes": 327406,
+  "minutes": 4.3,
+  "sha1": "35b3fd53cbacd6dfd6ecc591b9ac48f9426ba878"
  }
 }
