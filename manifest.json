@@ -2934,5 +2934,85 @@
   "bytes": 327406,
   "minutes": 4.3,
   "sha1": "35b3fd53cbacd6dfd6ecc591b9ac48f9426ba878"
+ },
+ "2026-12-28-ai-today-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a large brass stopwatch on a dark lab bench with a small robot arm paused beside it, lit by a narrow beam from the right",
+  "made": "2026-12-28",
+  "bytes": 93092,
+  "minutes": 4.4,
+  "sha1": "4ec08afb72281421ff066c0dca7d0e95adb46932"
+ },
+ "2026-12-28-biz-wire-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a single server blade sitting on a shipping pallet in a dim warehouse, lit by a narrow beam from the right",
+  "made": "2026-12-28",
+  "bytes": 102725,
+  "minutes": 4.4,
+  "sha1": "be000c26d3d7105e57bd60339a6d96f12f0d3b71"
+ },
+ "2026-12-28-cyber-sense-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a phone face up on a dark nightstand lighting the room with an unexpected alert, lit from the left by the screen glow",
+  "made": "2026-12-28",
+  "bytes": 80520,
+  "minutes": 7.6,
+  "sha1": "6fba044010e4778b32d15e25b90c933ed49a5b92"
+ },
+ "2026-12-28-how-web-works-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a slim laptop open on a wooden table with a tiny glowing battery icon floating above the keyboard, lit from the left",
+  "made": "2026-12-28",
+  "bytes": 140908,
+  "minutes": 9.4,
+  "sha1": "26a0d5c67dd40d09002a19cae397a2ca7a48fd23"
+ },
+ "2026-12-28-markets-close-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a single unsigned document on a polished wooden desk beside a capped fountain pen, lit by a narrow beam from the left",
+  "made": "2026-12-28",
+  "bytes": 92534,
+  "minutes": 7.7,
+  "sha1": "408a8ab57278c9305f6d191829707e95c779941d"
+ },
+ "2026-12-28-mcp-basics-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a single universal plug cable connecting a small robot arm and a sensor on a dark workbench, lit by a narrow beam from the right",
+  "made": "2026-12-28",
+  "bytes": 97959,
+  "minutes": 9.3,
+  "sha1": "92d7376b812cdc4d3982954211453805aae67f44"
+ },
+ "2026-12-28-mental-models-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a single notebook open on a wooden desk with a pencil resting across a half-filled page, lit by a narrow beam from the left",
+  "made": "2026-12-28",
+  "bytes": 86816,
+  "minutes": 5.5,
+  "sha1": "9e51fb4c806696dde3f468ec95652f13ddd1e5e1"
+ },
+ "2026-12-28-money-mind-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a wrapped gift box with its ribbon loosened on a kitchen counter beside a paper receipt, lit by a narrow beam from the right",
+  "made": "2026-12-28",
+  "bytes": 105343,
+  "minutes": 9.3,
+  "sha1": "d9d43d2214b7510350c49594c28b2dec8171b7d7"
+ },
+ "2026-12-28-resume-lab-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a printed job offer letter with an oversized dollar figure lying on a dark table next to a passport, lit by a narrow beam from the right",
+  "made": "2026-12-28",
+  "bytes": 167656,
+  "minutes": 5.9,
+  "sha1": "92fa3a4307348ab69e0047fc37e141cb009499a1"
+ },
+ "2026-12-28-tech-wire-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a heavy old padlock beside a new sleek lock on a steel workbench, lit by a narrow beam from the left",
+  "made": "2026-12-28",
+  "bytes": 61173,
+  "minutes": 4.5,
+  "sha1": "b4346345a202db649b1b1c7eb4a059ffd2bcc858"
  }
 }
