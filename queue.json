@@ -3876,6 +3876,113 @@
         "Overhead shot of a podcast microphone on a desk with headphones",
         "Macro shot of a silicon wafer reflecting light in a clean room"
       ]
+    },
+    {
+      "id": "2026-12-28-tech-wire-01",
+      "prompt": "a heavy old padlock beside a new sleek lock on a steel workbench, lit by a narrow beam from the left",
+      "shots": [
+        "Wide shot of a dim server room with rows of blinking racks",
+        "Close-up of a printed checklist being ticked with a pen",
+        "Macro shot of a network cable clicking into a router port",
+        "Overhead shot of a stack of id badges and certificates on a desk",
+        "Close-up of a circuit board chip under a magnifying lens",
+        "Low angle shot of a locked cage door in a data center"
+      ]
+    },
+    {
+      "id": "2026-12-28-ai-today-01",
+      "prompt": "a large brass stopwatch on a dark lab bench with a small robot arm paused beside it, lit by a narrow beam from the right",
+      "shots": [
+        "Wide shot of an empty research lab at night with screens glowing",
+        "Close-up of a hand pressing a red pause button on a console",
+        "Overhead shot of a wall calendar with fourteen days crossed off",
+        "Macro shot of a gear mechanism slowing to a stop"
+      ]
+    },
+    {
+      "id": "2026-12-28-cyber-sense-01",
+      "prompt": "a phone face up on a dark nightstand lighting the room with an unexpected alert, lit from the left by the screen glow",
+      "shots": [
+        "Close-up of a thumb hovering over a deny button on a blank screen",
+        "Wide shot of an empty university campus at night",
+        "Overhead shot of a laptop with a login page and a phone beside it",
+        "Macro shot of a small security key plugged into a laptop"
+      ]
+    },
+    {
+      "id": "2026-12-28-biz-wire-01",
+      "prompt": "a single server blade sitting on a shipping pallet in a dim warehouse, lit by a narrow beam from the right",
+      "shots": [
+        "Wide shot of container cranes at a busy port at dusk",
+        "Close-up of customs paperwork stamped on a clipboard",
+        "Overhead shot of server boxes stacked on a loading dock",
+        "Macro shot of a glowing graphics chip on a motherboard",
+        "Low angle shot of a courthouse with tall columns"
+      ]
+    },
+    {
+      "id": "2026-12-28-markets-close-01",
+      "prompt": "a single unsigned document on a polished wooden desk beside a capped fountain pen, lit by a narrow beam from the left",
+      "shots": [
+        "Wide shot of the US Capitol dome at dawn",
+        "Close-up of a calendar page with dates being crossed off",
+        "Overhead shot of a stock ticker board blurred with motion",
+        "Macro shot of a silicon wafer under clean room light",
+        "Close-up of a pen hovering over a signature line, never touching",
+        "Low angle shot of a government building with flags"
+      ]
+    },
+    {
+      "id": "2026-12-28-money-mind-01",
+      "prompt": "a wrapped gift box with its ribbon loosened on a kitchen counter beside a paper receipt, lit by a narrow beam from the right",
+      "shots": [
+        "Close-up of a hand peeling a shipping label onto a box",
+        "Wide shot of a store returns counter with a short line",
+        "Overhead shot of a calendar with a date circled in late January",
+        "Macro shot of a barcode on a gift receipt being scanned",
+        "Close-up of a gift card sliding into a wallet"
+      ]
+    },
+    {
+      "id": "2026-12-28-how-web-works-01",
+      "prompt": "a slim laptop open on a wooden table with a tiny glowing battery icon floating above the keyboard, lit from the left",
+      "shots": [
+        "Close-up of a laptop charging cable being unplugged",
+        "Overhead shot of a laptop on a train table with a long window view",
+        "Macro shot of a circuit board with small chips under soft light",
+        "Wide shot of a person working on a laptop in a quiet library"
+      ]
+    },
+    {
+      "id": "2026-12-28-resume-lab-01",
+      "prompt": "a printed job offer letter with an oversized dollar figure lying on a dark table next to a passport, lit by a narrow beam from the right",
+      "shots": [
+        "Close-up of a phone showing a chat bubble with no readable text",
+        "Wide shot of an airport departure hall at night",
+        "Overhead shot of a passport and a plane ticket on a desk",
+        "Macro shot of a red flag pin stuck into a map"
+      ]
+    },
+    {
+      "id": "2026-12-28-mental-models-01",
+      "prompt": "a single notebook open on a wooden desk with a pencil resting across a half-filled page, lit by a narrow beam from the left",
+      "shots": [
+        "Close-up of a pencil moving quickly across paper",
+        "Overhead shot of a messy pile of index cards pushed aside",
+        "Macro shot of a page number being written in a margin",
+        "Wide shot of a quiet library reading room at dusk",
+        "Close-up of a hand flipping to a fresh notebook page"
+      ]
+    },
+    {
+      "id": "2026-12-28-mcp-basics-01",
+      "prompt": "a single universal plug cable connecting a small robot arm and a sensor on a dark workbench, lit by a narrow beam from the right",
+      "shots": [
+        "Wide shot of a factory floor with robot arms working in a row",
+        "Close-up of a tiny temperature sensor board on a fingertip",
+        "Overhead shot of cameras and robots from different makers on a table",
+        "Macro shot of a connector clicking into a port"
+      ]
     }
   ]
 }
