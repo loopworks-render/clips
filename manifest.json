@@ -3014,5 +3014,85 @@
   "bytes": 61173,
   "minutes": 4.5,
   "sha1": "b4346345a202db649b1b1c7eb4a059ffd2bcc858"
+ },
+ "2026-12-29-ai-explained-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a magnifying glass resting on a stack of reports inside a glass walled office, lit by a narrow beam from the right",
+  "made": "2026-12-29",
+  "bytes": 113022,
+  "minutes": 7.7,
+  "sha1": "4e1cdeff00c3d1bc1e7b94ef4a2ea4b9a1628f15"
+ },
+ "2026-12-29-ai-today-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a slim bound book lying open on a dark desk beside a small brass scale, lit by a narrow beam from the right",
+  "made": "2026-12-29",
+  "bytes": 76588,
+  "minutes": 9.2,
+  "sha1": "cc892d74243102bc1a2617151ffedadc4fd606ab"
+ },
+ "2026-12-29-automate-it-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a paper boarding pass on a cafe table beside a phone with a faint glow, lit by a narrow beam from the left",
+  "made": "2026-12-29",
+  "bytes": 259876,
+  "minutes": 7.7,
+  "sha1": "9e2d17c1107253056ee0f099b4df100724cc16cb"
+ },
+ "2026-12-29-brand-lab-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "an old film reel and a worn cookbook on a wooden table under a single theater spotlight from the right",
+  "made": "2026-12-29",
+  "bytes": 167322,
+  "minutes": 4.2,
+  "sha1": "8e104e3324e2f4d5afab64566aaad6b103267cf0"
+ },
+ "2026-12-29-cloud-101-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a sealed cardboard package on a steel shelf with its tamper seal slightly torn, lit by a narrow beam from the left",
+  "made": "2026-12-29",
+  "bytes": 91562,
+  "minutes": 4.6,
+  "sha1": "3cbc6a7b4ba3220bb4818bd3a6b80d301ec27865"
+ },
+ "2026-12-29-how-it-began-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "an old beige computer and a tiny modern board side by side on a workbench running the same glowing terminal, lit from the right",
+  "made": "2026-12-29",
+  "bytes": 139046,
+  "minutes": 6.3,
+  "sha1": "b8628fa40ce5f8ab0b90e44ebe9189667590a9c7"
+ },
+ "2026-12-29-model-watch-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a large brass speed gauge on a dark workbench with its needle held back by a small clamp, lit from the left",
+  "made": "2026-12-29",
+  "bytes": 123117,
+  "minutes": 7.7,
+  "sha1": "ce7c145a82c2036491dae0990fad6b15f0fc78d7"
+ },
+ "2026-12-29-model-watch-02": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a single graphics chip on a dark workbench with thousands of tiny points of light reflected across its surface, lit from the left",
+  "made": "2026-12-29",
+  "bytes": 145112,
+  "minutes": 5.0,
+  "sha1": "6543f613cff17e61a4d1ed405578168a398df7fd"
+ },
+ "2026-12-29-python-bits-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a laptop on a wooden desk with a neat stack of labeled folders beside it, lit by a narrow beam from the right",
+  "made": "2026-12-29",
+  "bytes": 89170,
+  "minutes": 7.8,
+  "sha1": "b57bc86980768c6dfdece53c322098879b6cf19e"
+ },
+ "2026-12-29-sheet-logic-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a single spreadsheet printout on a desk with most rows covered by paper strips and a few left showing, lit by a narrow beam from the left",
+  "made": "2026-12-29",
+  "bytes": 177018,
+  "minutes": 7.7,
+  "sha1": "e0fe12bb71e8fb8938c084aa1d91150c2a2333ac"
  }
 }
