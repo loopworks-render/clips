@@ -3983,6 +3983,113 @@
         "Overhead shot of cameras and robots from different makers on a table",
         "Macro shot of a connector clicking into a port"
       ]
+    },
+    {
+      "id": "2026-12-29-cloud-101-01",
+      "prompt": "a sealed cardboard package on a steel shelf with its tamper seal slightly torn, lit by a narrow beam from the left",
+      "shots": [
+        "Wide shot of a dark server room with one rack door open",
+        "Close-up of a terminal style keyboard being typed on in the dark",
+        "Macro shot of a wax seal cracked on an envelope",
+        "Overhead shot of a checklist with two items ticked",
+        "Close-up of a key ring with old keys being swapped for new ones"
+      ]
+    },
+    {
+      "id": "2026-12-29-brand-lab-01",
+      "prompt": "an old film reel and a worn cookbook on a wooden table under a single theater spotlight from the right",
+      "shots": [
+        "Close-up of a vintage film projector flickering in the dark",
+        "Wide shot of an empty old movie theater with red seats",
+        "Overhead shot of yellowed sheet music spread on a piano",
+        "Macro shot of a book spine with faded gold lettering",
+        "Close-up of a padlock falling open on a stack of old books"
+      ]
+    },
+    {
+      "id": "2026-12-29-automate-it-01",
+      "prompt": "a paper boarding pass on a cafe table beside a phone with a faint glow, lit by a narrow beam from the left",
+      "shots": [
+        "Wide shot of an airport departure board at dawn",
+        "Close-up of a phone buzzing on a desk with a blank screen",
+        "Overhead shot of a calendar with a trip circled",
+        "Low angle shot of a plane taking off at sunset"
+      ]
+    },
+    {
+      "id": "2026-12-29-ai-today-01",
+      "prompt": "a slim bound book lying open on a dark desk beside a small brass scale, lit by a narrow beam from the right",
+      "shots": [
+        "Close-up of a pen crossing out a long paragraph on paper",
+        "Wide shot of a quiet library with tall shelves",
+        "Overhead shot of a thin document beside a thick old one",
+        "Macro shot of several small robots standing in a row on a table"
+      ]
+    },
+    {
+      "id": "2026-12-29-model-watch-01",
+      "prompt": "a large brass speed gauge on a dark workbench with its needle held back by a small clamp, lit from the left",
+      "shots": [
+        "Wide shot of a data center hall with racks dimmed",
+        "Close-up of a hand turning a dial down on a console",
+        "Overhead shot of a calendar with six weeks shaded",
+        "Macro shot of a chip under a magnifying lens"
+      ]
+    },
+    {
+      "id": "2026-12-29-ai-explained-01",
+      "prompt": "a magnifying glass resting on a stack of reports inside a glass walled office, lit by a narrow beam from the right",
+      "shots": [
+        "Wide shot of a glass office with one person reviewing papers",
+        "Close-up of an id badge clipped to a lanyard on a desk",
+        "Overhead shot of a printed report with highlighted lines",
+        "Macro shot of a stamp pressing onto a document",
+        "Low angle shot of a government building at dusk",
+        "Close-up of a gavel resting on a wooden block"
+      ]
+    },
+    {
+      "id": "2026-12-29-model-watch-02",
+      "prompt": "a single graphics chip on a dark workbench with thousands of tiny points of light reflected across its surface, lit from the left",
+      "shots": [
+        "Close-up of code scrolling on a dim monitor with no readable text",
+        "Wide shot of an engineer at a desk late at night in an office",
+        "Macro shot of a circuit board with glowing traces",
+        "Overhead shot of a notebook full of hand drawn diagrams"
+      ]
+    },
+    {
+      "id": "2026-12-29-how-it-began-01",
+      "prompt": "an old beige computer and a tiny modern board side by side on a workbench running the same glowing terminal, lit from the right",
+      "shots": [
+        "Close-up of a floppy disk being inserted into an old drive",
+        "Wide shot of a cluttered hobbyist workshop with old computers",
+        "Overhead shot of a stack of printed code listings",
+        "Macro shot of a modern single board computer",
+        "Close-up of a game console circuit board",
+        "Low angle shot of server racks with a single green light"
+      ]
+    },
+    {
+      "id": "2026-12-29-sheet-logic-01",
+      "prompt": "a single spreadsheet printout on a desk with most rows covered by paper strips and a few left showing, lit by a narrow beam from the left",
+      "shots": [
+        "Close-up of a finger scrolling through a long list on a laptop",
+        "Overhead shot of a messy desk with highlighted printouts",
+        "Macro shot of a coffee mug beside a laptop keyboard",
+        "Wide shot of a tidy desk with one clean spreadsheet on screen"
+      ]
+    },
+    {
+      "id": "2026-12-29-python-bits-01",
+      "prompt": "a laptop on a wooden desk with a neat stack of labeled folders beside it, lit by a narrow beam from the right",
+      "shots": [
+        "Close-up of hands typing on a laptop keyboard",
+        "Overhead shot of nested paper folders on a desk",
+        "Macro shot of a file tab with a blank label",
+        "Wide shot of a home office at night with one lamp on",
+        "Close-up of a cup of tea beside a closed laptop"
+      ]
     }
   ]
 }
