@@ -1,0 +1,51 @@
+10 reels got stills
+
+stills shard 1 of 10: 1 reels; 4 cores on x86_64; 512x896, 1 steps, 2 per shot
+model loaded in 1s
+2026-12-29-cloud-101-01: 10 stills, strip 296 KB
+made 10 stills, 20.8s each on average
+
+stills shard 2 of 10: 1 reels; 4 cores on x86_64; 512x896, 1 steps, 2 per shot
+model loaded in 1s
+2026-12-29-brand-lab-01: 10 stills, strip 350 KB
+made 10 stills, 20.0s each on average
+
+stills shard 3 of 10: 1 reels; 4 cores on x86_64; 512x896, 1 steps, 2 per shot
+model loaded in 1s
+2026-12-29-automate-it-01: 8 stills, strip 245 KB
+made 8 stills, 41.3s each on average
+
+stills shard 4 of 10: 1 reels; 4 cores on x86_64; 512x896, 1 steps, 2 per shot
+model loaded in 1s
+2026-12-29-ai-today-01: 8 stills, strip 267 KB
+made 8 stills, 27.5s each on average
+
+stills shard 5 of 10: 1 reels; 4 cores on x86_64; 512x896, 1 steps, 2 per shot
+model loaded in 1s
+2026-12-29-model-watch-01: 8 stills, strip 277 KB
+made 8 stills, 36.5s each on average
+
+stills shard 6 of 10: 1 reels; 4 cores on x86_64; 512x896, 1 steps, 2 per shot
+model loaded in 1s
+2026-12-29-ai-explained-01: 12 stills, strip 344 KB
+made 12 stills, 24.2s each on average
+
+stills shard 7 of 10: 1 reels; 4 cores on x86_64; 512x896, 1 steps, 2 per shot
+model loaded in 1s
+2026-12-29-model-watch-02: 8 stills, strip 384 KB
+made 8 stills, 34.5s each on average
+
+stills shard 8 of 10: 1 reels; 4 cores on x86_64; 512x896, 1 steps, 2 per shot
+model loaded in 1s
+2026-12-29-how-it-began-01: 12 stills, strip 529 KB
+made 12 stills, 41.9s each on average
+
+stills shard 9 of 10: 1 reels; 4 cores on x86_64; 512x896, 1 steps, 2 per shot
+model loaded in 1s
+2026-12-29-sheet-logic-01: 8 stills, strip 251 KB
+made 8 stills, 41.5s each on average
+
+stills shard 10 of 10: 1 reels; 4 cores on x86_64; 512x896, 1 steps, 2 per shot
+model loaded in 1s
+2026-12-29-python-bits-01: 10 stills, strip 251 KB
+made 10 stills, 21.9s each on average
