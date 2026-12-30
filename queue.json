@@ -4090,6 +4090,112 @@
         "Wide shot of a home office at night with one lamp on",
         "Close-up of a cup of tea beside a closed laptop"
       ]
+    },
+    {
+      "id": "2026-12-30-tech-wire-01",
+      "prompt": "a single brass key lying on a glowing server keyboard in a dark data center aisle, lit by a narrow beam from the left",
+      "shots": [
+        "Wide shot of a dim server hall with racks fading into darkness",
+        "Close-up of an employee badge dropped on a concrete floor",
+        "Overhead shot of a laptop showing a blank sign in box",
+        "Macro shot of code reflected in a pair of glasses",
+        "Low angle shot of a security camera on a data center wall"
+      ]
+    },
+    {
+      "id": "2026-12-30-cyber-sense-01",
+      "prompt": "an old steel padlock rusted open on a server rack shelf beside a glowing terminal, lit by a narrow beam from the right",
+      "shots": [
+        "Close-up of a terminal prompt blinking in a dark room",
+        "Wide shot of a university computer lab with rows of desks",
+        "Overhead shot of a sticky note reading update on a laptop",
+        "Macro shot of a server power button being pressed",
+        "Close-up of a calendar page from the year 2000 next to a new one"
+      ]
+    },
+    {
+      "id": "2026-12-30-biz-wire-01",
+      "prompt": "a bank vault door standing slightly open in a dark marble hall, lit by a narrow beam from the left",
+      "shots": [
+        "Wide shot of an empty bank lobby at night",
+        "Close-up of a phone banking app with a blank screen",
+        "Overhead shot of a bank statement with a line circled in red",
+        "Macro shot of an ATM keypad glowing in the dark"
+      ]
+    },
+    {
+      "id": "2026-12-30-model-watch-01",
+      "prompt": "two glass jars on a lab bench, one full of paper slips and one less than two thirds full, lit by a narrow beam from the right",
+      "shots": [
+        "Close-up of a fuel gauge needle dropping slowly",
+        "Wide shot of an office with developers at laptops",
+        "Overhead shot of a receipt with numbers circled",
+        "Macro shot of a stopwatch beside a laptop keyboard"
+      ]
+    },
+    {
+      "id": "2026-12-30-how-web-works-01",
+      "prompt": "a small black streaming box under a TV in a dark living room with a single blinking light, lit by the glow of the screen from the left",
+      "shots": [
+        "Close-up of a router with blinking lights on a shelf",
+        "Wide shot of a living room at night with a TV glowing",
+        "Overhead shot of a remote control beside a cheap streaming box",
+        "Macro shot of an ethernet cable plugged into a router",
+        "Close-up of a hand unplugging a small device from a wall",
+        "Low angle shot of city apartment windows lit at night"
+      ]
+    },
+    {
+      "id": "2026-12-30-automate-it-01",
+      "prompt": "a phone resting on an open phrasebook at a cafe table with a coffee cup, lit by a narrow beam from the right",
+      "shots": [
+        "Close-up of a person speaking quietly into a phone",
+        "Wide shot of a busy outdoor market abroad",
+        "Overhead shot of flash cards spread on a desk",
+        "Macro shot of earbuds on a notebook",
+        "Close-up of a hand writing new words in a small notebook"
+      ]
+    },
+    {
+      "id": "2026-12-30-cloud-101-01",
+      "prompt": "a ring of keys hanging from a hook on an open glass door in a dark office, lit by a narrow beam from the left",
+      "shots": [
+        "Close-up of code scrolling on a laptop screen in a dark room",
+        "Wide shot of a government building lobby at night",
+        "Overhead shot of a laptop with a red warning banner",
+        "Macro shot of a key being cut in half by pliers"
+      ]
+    },
+    {
+      "id": "2026-12-30-credit-score-01",
+      "prompt": "a driver license card frozen inside a clear block of ice on a dark table, lit by a narrow beam from the right",
+      "shots": [
+        "Close-up of a wallet opened on a desk with cards inside",
+        "Wide shot of a car dealership office with a desk",
+        "Overhead shot of a laptop with three browser tabs and a coffee",
+        "Macro shot of a padlock on a small metal box"
+      ]
+    },
+    {
+      "id": "2026-12-30-sql-60-01",
+      "prompt": "a spreadsheet printout with a few empty cells filled in by hand in pencil on a desk, lit by a narrow beam from the left",
+      "shots": [
+        "Close-up of a cursor blinking in an empty database cell",
+        "Wide shot of an analyst at a desk with two monitors",
+        "Overhead shot of a report with gaps highlighted",
+        "Macro shot of a pencil filling in a blank box"
+      ]
+    },
+    {
+      "id": "2026-12-30-sheet-logic-01",
+      "prompt": "a stack of index cards on a desk with duplicates pushed aside into a small pile, lit by a narrow beam from the right",
+      "shots": [
+        "Close-up of a hand sorting paper cards into order",
+        "Overhead shot of a laptop with a clean list on screen",
+        "Macro shot of a highlighter crossing out a duplicate line",
+        "Wide shot of a tidy desk with one notebook",
+        "Close-up of a coffee mug beside a laptop"
+      ]
     }
   ]
 }
