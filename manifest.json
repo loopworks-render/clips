@@ -3094,5 +3094,85 @@
   "bytes": 177018,
   "minutes": 7.7,
   "sha1": "e0fe12bb71e8fb8938c084aa1d91150c2a2333ac"
+ },
+ "2026-12-30-automate-it-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a phone resting on an open phrasebook at a cafe table with a coffee cup, lit by a narrow beam from the right",
+  "made": "2026-12-30",
+  "bytes": 143636,
+  "minutes": 9.4,
+  "sha1": "efa9695913f4514ed6cd0a2d3d86b5810101537c"
+ },
+ "2026-12-30-biz-wire-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a bank vault door standing slightly open in a dark marble hall, lit by a narrow beam from the left",
+  "made": "2026-12-30",
+  "bytes": 115379,
+  "minutes": 4.6,
+  "sha1": "204eb3f9648ed2c7fb10586c8a10abeacd09a5b1"
+ },
+ "2026-12-30-cloud-101-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a ring of keys hanging from a hook on an open glass door in a dark office, lit by a narrow beam from the left",
+  "made": "2026-12-30",
+  "bytes": 180240,
+  "minutes": 9.4,
+  "sha1": "fcfb079cf4c745da2f65593cf29cd2e3ce890ce7"
+ },
+ "2026-12-30-credit-score-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a driver license card frozen inside a clear block of ice on a dark table, lit by a narrow beam from the right",
+  "made": "2026-12-30",
+  "bytes": 187342,
+  "minutes": 5.1,
+  "sha1": "608b257b204bd3fe9456dd7d5b6614d8baf3dd7c"
+ },
+ "2026-12-30-cyber-sense-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "an old steel padlock rusted open on a server rack shelf beside a glowing terminal, lit by a narrow beam from the right",
+  "made": "2026-12-30",
+  "bytes": 101943,
+  "minutes": 10.0,
+  "sha1": "a0668a1e4a1fceb1a7271665ed5e76ae8bf0729d"
+ },
+ "2026-12-30-how-web-works-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a small black streaming box under a TV in a dark living room with a single blinking light, lit by the glow of the screen from the left",
+  "made": "2026-12-30",
+  "bytes": 110742,
+  "minutes": 5.3,
+  "sha1": "400d88df89f4c010b9a51c0f60db6e7d23be960e"
+ },
+ "2026-12-30-model-watch-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "two glass jars on a lab bench, one full of paper slips and one less than two thirds full, lit by a narrow beam from the right",
+  "made": "2026-12-30",
+  "bytes": 70761,
+  "minutes": 5.4,
+  "sha1": "f08cb7be69b11f1742bf9cfadffc7c9f0db2e34a"
+ },
+ "2026-12-30-sheet-logic-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a stack of index cards on a desk with duplicates pushed aside into a small pile, lit by a narrow beam from the right",
+  "made": "2026-12-30",
+  "bytes": 77384,
+  "minutes": 9.4,
+  "sha1": "7ea2b850f8589c30ae45499e42e267869a4fc0cc"
+ },
+ "2026-12-30-sql-60-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a spreadsheet printout with a few empty cells filled in by hand in pencil on a desk, lit by a narrow beam from the left",
+  "made": "2026-12-30",
+  "bytes": 238881,
+  "minutes": 5.0,
+  "sha1": "d9c3e74623fe298d1169442a71cbbee3961020ba"
+ },
+ "2026-12-30-tech-wire-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a single brass key lying on a glowing server keyboard in a dark data center aisle, lit by a narrow beam from the left",
+  "made": "2026-12-30",
+  "bytes": 130365,
+  "minutes": 9.3,
+  "sha1": "a9df8fd267062f619ab84e68de8b1cbd41e30d89"
  }
 }
