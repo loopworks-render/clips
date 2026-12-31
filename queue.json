@@ -4196,6 +4196,113 @@
         "Wide shot of a tidy desk with one notebook",
         "Close-up of a coffee mug beside a laptop"
       ]
+    },
+    {
+      "id": "2026-12-31-macro-101-01",
+      "prompt": "a large stone central bank building at dusk with a single lit window, lit by a low beam from the left",
+      "shots": [
+        "Close-up of a calculator showing interest on a desk",
+        "Wide shot of a boardroom table with empty chairs",
+        "Overhead shot of a credit card statement with the rate circled",
+        "Macro shot of a gavel resting beside stacked coins"
+      ]
+    },
+    {
+      "id": "2026-12-31-cloud-101-01",
+      "prompt": "a row of old brass locks on a workbench with the smallest ones tagged for removal, lit by a narrow beam from the right",
+      "shots": [
+        "Close-up of a browser padlock icon on a blank screen",
+        "Wide shot of a data center corridor with blue light",
+        "Overhead shot of a desk calendar with 2027 circled",
+        "Macro shot of a key being filed down on a grinder",
+        "Close-up of a printed certificate being stamped",
+        "Low angle shot of server racks with green status lights"
+      ]
+    },
+    {
+      "id": "2026-12-31-how-web-works-01",
+      "prompt": "a single small bird figurine perched on a laptop keyboard in a dim room, lit by the screen glow from the left",
+      "shots": [
+        "Close-up of a cursor clicking a download button with no readable text",
+        "Wide shot of a developer at a desk late at night",
+        "Overhead shot of three laptops side by side on a table",
+        "Macro shot of a graphics card fan spinning"
+      ]
+    },
+    {
+      "id": "2026-12-31-ai-explained-01",
+      "prompt": "a row of wooden letter tiles on a table with one tile lifting slightly ahead of the others, lit by a narrow beam from the right",
+      "shots": [
+        "Close-up of scrabble tiles being arranged by hand",
+        "Wide shot of a library with long tables and lamps",
+        "Overhead shot of a notebook with arrows connecting words",
+        "Macro shot of a glowing chip on a circuit board",
+        "Close-up of dominoes falling in a line",
+        "Low angle shot of a chalkboard covered in faint diagrams"
+      ]
+    },
+    {
+      "id": "2026-12-31-cyber-sense-01",
+      "prompt": "a small hardware wallet device lying on a dark table beside an empty open safe, lit by a narrow beam from the left",
+      "shots": [
+        "Close-up of a hand writing words on a small card under a lamp",
+        "Wide shot of a trading screen room at night with dim monitors",
+        "Overhead shot of coins scattered on a dark desk",
+        "Macro shot of a USB device plugged into a laptop"
+      ]
+    },
+    {
+      "id": "2026-12-31-biz-wire-01",
+      "prompt": "a single compact electric car parked behind a closed chain link gate at a port at dusk, lit from the right",
+      "shots": [
+        "Wide shot of car carrier ships at a port",
+        "Close-up of a car dashboard screen glowing with no readable text",
+        "Overhead shot of rows of new cars in a lot",
+        "Macro shot of a car modem chip on a circuit board",
+        "Low angle shot of the US Capitol at dusk"
+      ]
+    },
+    {
+      "id": "2026-12-31-markets-close-01",
+      "prompt": "a printed bar chart pinned to a cork board in a quiet office with one bar dipping, lit by a narrow beam from the left",
+      "shots": [
+        "Close-up of a grocery receipt with prices circled",
+        "Wide shot of a busy city street at morning rush hour",
+        "Overhead shot of a newspaper business section on a desk",
+        "Macro shot of a calculator display",
+        "Close-up of a help wanted sign in a shop window"
+      ]
+    },
+    {
+      "id": "2026-12-31-tech-wire-01",
+      "prompt": "a single shopping cart standing in a supermarket aisle with half empty shelves, lit by one overhead light from the right",
+      "shots": [
+        "Close-up of a handwritten price tag on a shelf",
+        "Wide shot of a quiet supermarket checkout area",
+        "Overhead shot of a delivery van parked and idle",
+        "Macro shot of a barcode scanner turned off"
+      ]
+    },
+    {
+      "id": "2026-12-31-model-watch-01",
+      "prompt": "a magnifying glass lying over a printed page of code with one line glowing, lit by a narrow beam from the left",
+      "shots": [
+        "Close-up of a security researcher's hands on a keyboard",
+        "Wide shot of a security operations room with screens dimmed",
+        "Overhead shot of a printed bug report with a red mark",
+        "Macro shot of a cracked padlock on steel"
+      ]
+    },
+    {
+      "id": "2026-12-31-automate-it-01",
+      "prompt": "a laptop on a desk at night with a soft progress glow and a mug beside it, lit by a narrow beam from the right",
+      "shots": [
+        "Close-up of a laptop restarting with a dark screen",
+        "Overhead shot of a desk with a laptop and a closed planner",
+        "Macro shot of a power button glowing on a laptop",
+        "Wide shot of a home office at night with the lights off",
+        "Close-up of a clock on a nightstand at 3 AM"
+      ]
     }
   ]
 }
