@@ -3174,5 +3174,85 @@
   "bytes": 130365,
   "minutes": 9.3,
   "sha1": "a9df8fd267062f619ab84e68de8b1cbd41e30d89"
+ },
+ "2026-12-31-ai-explained-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a row of wooden letter tiles on a table with one tile lifting slightly ahead of the others, lit by a narrow beam from the right",
+  "made": "2026-12-31",
+  "bytes": 91833,
+  "minutes": 7.7,
+  "sha1": "f8018256001ccacbaac880f1156d355ab4cf311a"
+ },
+ "2026-12-31-automate-it-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a laptop on a desk at night with a soft progress glow and a mug beside it, lit by a narrow beam from the right",
+  "made": "2026-12-31",
+  "bytes": 54359,
+  "minutes": 7.7,
+  "sha1": "9bd7edb19445553c96073d44aa906118dcad7204"
+ },
+ "2026-12-31-biz-wire-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a single compact electric car parked behind a closed chain link gate at a port at dusk, lit from the right",
+  "made": "2026-12-31",
+  "bytes": 168351,
+  "minutes": 4.5,
+  "sha1": "7da1bf8a4d05b9dd4408b6a98e38571b9e687048"
+ },
+ "2026-12-31-cloud-101-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a row of old brass locks on a workbench with the smallest ones tagged for removal, lit by a narrow beam from the right",
+  "made": "2026-12-31",
+  "bytes": 152916,
+  "minutes": 9.4,
+  "sha1": "d191a6155e922d50c8f312af7deff661827f6d40"
+ },
+ "2026-12-31-cyber-sense-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a small hardware wallet device lying on a dark table beside an empty open safe, lit by a narrow beam from the left",
+  "made": "2026-12-31",
+  "bytes": 61159,
+  "minutes": 9.4,
+  "sha1": "93b945aed5dd7657d846dd54196d14cc41c892a4"
+ },
+ "2026-12-31-how-web-works-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a single small bird figurine perched on a laptop keyboard in a dim room, lit by the screen glow from the left",
+  "made": "2026-12-31",
+  "bytes": 79204,
+  "minutes": 4.3,
+  "sha1": "3d7319b821d552a4e44b922326a7237935699c37"
+ },
+ "2026-12-31-macro-101-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a large stone central bank building at dusk with a single lit window, lit by a low beam from the left",
+  "made": "2026-12-31",
+  "bytes": 154782,
+  "minutes": 7.8,
+  "sha1": "cad96bffb53627954dc8bb4f81f9437fd2f1259e"
+ },
+ "2026-12-31-markets-close-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a printed bar chart pinned to a cork board in a quiet office with one bar dipping, lit by a narrow beam from the left",
+  "made": "2026-12-31",
+  "bytes": 120476,
+  "minutes": 4.4,
+  "sha1": "adbcf6d0387176a0a7b1bf59ffde3ed6af958704"
+ },
+ "2026-12-31-model-watch-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a magnifying glass lying over a printed page of code with one line glowing, lit by a narrow beam from the left",
+  "made": "2026-12-31",
+  "bytes": 97160,
+  "minutes": 9.3,
+  "sha1": "6cb686de020e3abc9fc7cc493f221526a3250715"
+ },
+ "2026-12-31-tech-wire-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a single shopping cart standing in a supermarket aisle with half empty shelves, lit by one overhead light from the right",
+  "made": "2026-12-31",
+  "bytes": 192740,
+  "minutes": 7.8,
+  "sha1": "1fa14676cee9573166d15ef4e181bf74a54323ef"
  }
 }
