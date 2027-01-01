@@ -3254,5 +3254,85 @@
   "bytes": 192740,
   "minutes": 7.8,
   "sha1": "1fa14676cee9573166d15ef4e181bf74a54323ef"
+ },
+ "2027-01-01-ai-at-work-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a desk phone and a laptop with a chat window glowing on a dark office desk, lit by a narrow beam from the left",
+  "made": "2027-01-01",
+  "bytes": 53648,
+  "minutes": 5.2,
+  "sha1": "dcde62a4296d8174a6c290fdca49741e91bb11b9"
+ },
+ "2027-01-01-automate-it-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a glass sheet photo print separated into three floating transparent layers on a desk, lit by a narrow beam from the right",
+  "made": "2027-01-01",
+  "bytes": 61997,
+  "minutes": 4.8,
+  "sha1": "6031982a30fcba05f840b6aa95d92bef2f9602aa"
+ },
+ "2027-01-01-credit-score-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a printed credit report on a desk under a magnifying glass with one line highlighted, lit by a narrow beam from the right",
+  "made": "2027-01-01",
+  "bytes": 121907,
+  "minutes": 7.7,
+  "sha1": "5028e92dd99b9bc3ead9ee45a2f73b844272514e"
+ },
+ "2027-01-01-focus-mode-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "an empty wooden chair facing a tall window with soft morning light and no phone in sight, lit from the left",
+  "made": "2027-01-01",
+  "bytes": 90908,
+  "minutes": 7.7,
+  "sha1": "60f6a8e3db18893e2f130308d57d8c18d44e02eb"
+ },
+ "2027-01-01-how-web-works-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a row of small switches on a dark control panel all set to off, with one hand hovering nearby, lit by a narrow beam from the right",
+  "made": "2027-01-01",
+  "bytes": 94431,
+  "minutes": 4.4,
+  "sha1": "7e6034586b5ac1044780de08cee7bde15cfce199"
+ },
+ "2027-01-01-model-watch-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a towering stack of hard drives in a dim server room with one drive glowing at the top, lit by a narrow beam from the right",
+  "made": "2027-01-01",
+  "bytes": 112753,
+  "minutes": 9.3,
+  "sha1": "2744e8d63d117216c1ebf3adddd495e9e7305f9f"
+ },
+ "2027-01-01-paycheck-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a paycheck stub and a few dollar bills on a kitchen table in morning light, lit by a narrow beam from the left",
+  "made": "2027-01-01",
+  "bytes": 166551,
+  "minutes": 5.6,
+  "sha1": "b80be373ecd598acfbb8e666719ac84368a87508"
+ },
+ "2027-01-01-rent-or-own-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a single lit apartment window in a dark building with faint smoke in the distant sky, lit from the left",
+  "made": "2027-01-01",
+  "bytes": 126346,
+  "minutes": 4.9,
+  "sha1": "ef1a34e9620d2eb733c1f72e8b24aa67ea22677d"
+ },
+ "2027-01-01-roth-ira-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a small piggy bank beside a baby's tiny shoes on a wooden dresser in soft light, lit by a narrow beam from the left",
+  "made": "2027-01-01",
+  "bytes": 120948,
+  "minutes": 7.5,
+  "sha1": "b15f6b6a222c0bbad24858337c33f4e1a9fb6d1e"
+ },
+ "2027-01-01-tax-truths-01": {
+  "model": "ByteDance/AnimateDiff-Lightning 4 step + emilianJR/epiCRealism",
+  "prompt": "a neat folder of tax forms on a kitchen table beside a laptop and a pen, lit by a narrow beam from the left",
+  "made": "2027-01-01",
+  "bytes": 287803,
+  "minutes": 9.2,
+  "sha1": "c0d0955a2b54298913ffe28448bc1bfe455c097e"
  }
 }
