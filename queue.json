@@ -4303,6 +4303,113 @@
         "Wide shot of a home office at night with the lights off",
         "Close-up of a clock on a nightstand at 3 AM"
       ]
+    },
+    {
+      "id": "2027-01-01-paycheck-01",
+      "prompt": "a paycheck stub and a few dollar bills on a kitchen table in morning light, lit by a narrow beam from the left",
+      "shots": [
+        "Close-up of a time clock punching a card",
+        "Wide shot of a coffee shop worker behind the counter at dawn",
+        "Overhead shot of a pay stub with the hourly rate circled",
+        "Macro shot of coins stacked on a wooden counter",
+        "Close-up of a calendar showing January 1"
+      ]
+    },
+    {
+      "id": "2027-01-01-model-watch-01",
+      "prompt": "a towering stack of hard drives in a dim server room with one drive glowing at the top, lit by a narrow beam from the right",
+      "shots": [
+        "Wide shot of a GPU cluster with rows of blinking lights",
+        "Close-up of a download progress bar on a dark monitor with no readable text",
+        "Overhead shot of a server rack with its door open",
+        "Macro shot of a chip die under bright lab light"
+      ]
+    },
+    {
+      "id": "2027-01-01-ai-at-work-01",
+      "prompt": "a desk phone and a laptop with a chat window glowing on a dark office desk, lit by a narrow beam from the left",
+      "shots": [
+        "Close-up of a person holding a phone on speaker, waiting",
+        "Wide shot of a call center with empty headsets on desks",
+        "Overhead shot of a watch next to a phone on a desk",
+        "Macro shot of a headset microphone"
+      ]
+    },
+    {
+      "id": "2027-01-01-how-web-works-01",
+      "prompt": "a row of small switches on a dark control panel all set to off, with one hand hovering nearby, lit by a narrow beam from the right",
+      "shots": [
+        "Close-up of a phone settings screen with toggles and no readable text",
+        "Wide shot of a courthouse in California at dawn",
+        "Overhead shot of a laptop with a form open beside a coffee",
+        "Macro shot of a shield-shaped lock icon engraved in metal"
+      ]
+    },
+    {
+      "id": "2027-01-01-tax-truths-01",
+      "prompt": "a neat folder of tax forms on a kitchen table beside a laptop and a pen, lit by a narrow beam from the left",
+      "shots": [
+        "Close-up of a W-2 envelope being opened",
+        "Overhead shot of receipts sorted into small piles",
+        "Macro shot of a calculator beside a pay stub",
+        "Wide shot of a home office with a lamp on in January",
+        "Close-up of a phone showing a bank app with a blank screen"
+      ]
+    },
+    {
+      "id": "2027-01-01-rent-or-own-01",
+      "prompt": "a single lit apartment window in a dark building with faint smoke in the distant sky, lit from the left",
+      "shots": [
+        "Close-up of a lease document with a pen resting on it",
+        "Wide shot of a neighborhood street at dusk with hazy air",
+        "Overhead shot of rent receipts clipped together",
+        "Macro shot of keys hanging on a door hook"
+      ]
+    },
+    {
+      "id": "2027-01-01-automate-it-01",
+      "prompt": "a glass sheet photo print separated into three floating transparent layers on a desk, lit by a narrow beam from the right",
+      "shots": [
+        "Close-up of a hand placing a product on a white backdrop",
+        "Overhead shot of printed photos cut into pieces on a table",
+        "Macro shot of a camera lens reflecting a studio light",
+        "Wide shot of a small home studio with a lamp and a laptop",
+        "Close-up of a tablet stylus tracing an outline",
+        "Low angle shot of a large print on a gallery wall"
+      ]
+    },
+    {
+      "id": "2027-01-01-focus-mode-01",
+      "prompt": "an empty wooden chair facing a tall window with soft morning light and no phone in sight, lit from the left",
+      "shots": [
+        "Close-up of a phone face down in a drawer being closed",
+        "Wide shot of clouds moving over a quiet field",
+        "Overhead shot of a cup of tea on a windowsill",
+        "Macro shot of a kitchen timer ticking",
+        "Close-up of hands resting still on a lap"
+      ]
+    },
+    {
+      "id": "2027-01-01-credit-score-01",
+      "prompt": "a printed credit report on a desk under a magnifying glass with one line highlighted, lit by a narrow beam from the right",
+      "shots": [
+        "Close-up of a finger tracing lines on a printed report",
+        "Wide shot of a quiet home office on a winter morning",
+        "Overhead shot of three envelopes on a desk",
+        "Macro shot of a highlighter on paper"
+      ]
+    },
+    {
+      "id": "2027-01-01-roth-ira-01",
+      "prompt": "a small piggy bank beside a baby's tiny shoes on a wooden dresser in soft light, lit by a narrow beam from the left",
+      "shots": [
+        "Close-up of a parent signing a form at a kitchen table",
+        "Wide shot of a nursery at night with a nightlight",
+        "Overhead shot of a birth certificate and a folder",
+        "Macro shot of coins dropping into a slot",
+        "Close-up of a calendar with 2028 circled",
+        "Low angle shot of a growing plant on a windowsill"
+      ]
     }
   ]
 }
